@@ -38,6 +38,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             prefs[ZEN] = next.zenMode
             prefs[BLIND] = next.blindMode
             prefs[MUSICAL] = next.musicalFeedback
+            prefs[TILE_THEME] = next.tileTheme.name
         }
     }
 
@@ -63,6 +64,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             zenMode = this[ZEN] ?: d.zenMode,
             blindMode = this[BLIND] ?: d.blindMode,
             musicalFeedback = this[MUSICAL] ?: d.musicalFeedback,
+            tileTheme = enumOr(this[TILE_THEME], d.tileTheme),
         )
     }
 
@@ -85,6 +87,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val ZEN = booleanPreferencesKey("zen_mode")
         val BLIND = booleanPreferencesKey("blind_mode")
         val MUSICAL = booleanPreferencesKey("musical_feedback")
+        val TILE_THEME = stringPreferencesKey("tile_theme")
     }
 }
 

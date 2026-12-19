@@ -1,6 +1,7 @@
 package id.rosdie.puzzle.data.datastore
 
 import id.rosdie.puzzle.domain.model.Difficulty
+import id.rosdie.puzzle.domain.model.TileTheme
 
 enum class ThemeMode { LIGHT, DARK, SYSTEM }
 
@@ -33,6 +34,8 @@ data class AppSettings(
     val blindMode: Boolean = false,
     /** Nada klik naik mengikuti kemajuan papan (tangga pentatonik). */
     val musicalFeedback: Boolean = true,
+    /** Tema warna tile angka. */
+    val tileTheme: TileTheme = TileTheme.CLASSIC,
 ) {
     companion object {
         const val MIN_AI_SPEED_MS = 50

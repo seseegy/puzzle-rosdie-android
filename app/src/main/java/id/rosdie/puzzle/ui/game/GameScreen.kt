@@ -5,7 +5,6 @@ import id.rosdie.puzzle.ui.components.ThinBar
 import id.rosdie.puzzle.ui.theme.TabularNumbers
 import id.rosdie.puzzle.ui.theme.NumberFont
 import id.rosdie.puzzle.ui.theme.ButtonShape
-import id.rosdie.puzzle.ui.theme.tileBlue
 import id.rosdie.puzzle.ui.components.Tag
 import id.rosdie.puzzle.ui.components.AppCard
 import id.rosdie.puzzle.ui.components.SecondaryButton
@@ -32,7 +31,10 @@ import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.StarForecast
 import id.rosdie.puzzle.domain.engine.SeedCode
 import id.rosdie.puzzle.domain.model.StarRating
+import id.rosdie.puzzle.domain.model.TileTheme
+import id.rosdie.puzzle.domain.model.TileThemes
 import id.rosdie.puzzle.domain.solver.PuzzleSolver
+import id.rosdie.puzzle.ui.theme.LocalDarkTheme
 import id.rosdie.puzzle.domain.solver.SolveMode
 import id.rosdie.puzzle.ui.components.ControlButton
 import id.rosdie.puzzle.ui.components.PrimaryButton
@@ -232,6 +234,7 @@ fun GameScreen(
                     settings.animationSpeed.stiffnessFactor,
                     peeking,
                     BlindMode.shouldHideNumbers(settings.blindMode, state.moves, state.isFinished),
+                    settings.tileTheme,
                     viewModel,
                     onBack,
                     m,
@@ -257,7 +260,7 @@ fun GameScreen(
                         Hud(state, zenMode = settings.zenMode, blindMode = settings.blindMode)
                         if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty)
                         ControlDock(state, viewModel) { importer.pickFromGallery() }
-                        if (state.showReference) ReferenceStrip(state, image) { peeking = it }
+                        if (state.showReference) ReferenceStrip(state, image, tileTheme = settings.tileTheme) { peeking = it }
                         AiCard(state, viewModel)
                         SeedCard(state, ::shareSeed)
                     }
@@ -276,7 +279,7 @@ fun GameScreen(
                     if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty, content)
                     boardArea(content)
                     ControlDock(state, viewModel, content) { importer.pickFromGallery() }
-                    if (state.showReference) ReferenceStrip(state, image, content) { peeking = it }
+                    if (state.showReference) ReferenceStrip(state, image, content, settings.tileTheme) { peeking = it }
                     AiCard(state, viewModel, content)
                     SeedCard(state, ::shareSeed, content)
                     Spacer(Modifier.height(8.dp))
@@ -535,6 +538,7 @@ private fun BoardArea(
     stiffness: Float,
     peeking: Boolean,
     hideNumbers: Boolean,
+    tileTheme: TileTheme,
     vm: GameViewModel,
     onExit: () -> Unit,
     modifier: Modifier,
@@ -549,6 +553,7 @@ private fun BoardArea(
             stiffnessFactor = stiffness,
             markCorrect = true,
             hideNumbers = hideNumbers,
+            tileTheme = tileTheme,
             onTap = vm::onTileTap,
             onSwipe = vm::onSwipe,
             onDragCommit = vm::onDragCommit,
@@ -562,7 +567,7 @@ private fun BoardArea(
             exit = if (reduceMotion) fadeOut(tween(0)) else fadeOut(),
             modifier = Modifier.matchParentSize(),
         ) {
-            TargetPreview(state.size, if (state.config.mode == GameMode.IMAGE) image else null, Modifier.fillMaxSize())
+            TargetPreview(state.size, if (state.config.mode == GameMode.IMAGE) image else null, Modifier.fillMaxSize(), tileTheme)
         }
         if (state.status == GameStatus.PAUSED) {
             Column(
@@ -687,12 +692,12 @@ private fun AiCard(state: GameUiState, vm: GameViewModel, modifier: Modifier = M
  * target di atas papan; untuk TalkBack, ketuk dua kali untuk menyalakan/mematikan.
  */
 @Composable
-private fun ReferenceStrip(state: GameUiState, image: ImageBitmap?, modifier: Modifier = Modifier, onPeek: (Boolean) -> Unit) {
+private fun ReferenceStrip(state: GameUiState, image: ImageBitmap?, modifier: Modifier = Modifier, tileTheme: TileTheme = TileTheme.CLASSIC, onPeek: (Boolean) -> Unit) {
     var peekOn by remember { mutableStateOf(false) }
     val peekLabel = stringResource(R.string.reference_peek_a11y)
     AppCard(modifier.fillMaxWidth()) {
         Row(Modifier.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            TargetPreview(state.size, if (state.config.mode == GameMode.IMAGE) image else null, Modifier.size(64.dp))
+            TargetPreview(state.size, if (state.config.mode == GameMode.IMAGE) image else null, Modifier.size(64.dp), tileTheme)
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
                 Text(stringResource(R.string.reference_title), style = MaterialTheme.typography.titleSmall)
@@ -741,7 +746,7 @@ private fun ReferenceStrip(state: GameUiState, image: ImageBitmap?, modifier: Mo
 
 /** Susunan target: gambar utuh atau grid angka 1..N. */
 @Composable
-fun TargetPreview(size: Int, image: ImageBitmap?, modifier: Modifier = Modifier) {
+fun TargetPreview(size: Int, image: ImageBitmap?, modifier: Modifier = Modifier, tileTheme: TileTheme = TileTheme.CLASSIC) {
     val label = stringResource(R.string.a11y_reference)
     if (image != null) {
         Image(
@@ -751,7 +756,7 @@ fun TargetPreview(size: Int, image: ImageBitmap?, modifier: Modifier = Modifier)
             modifier = modifier.clip(RoundedCornerShape(12.dp)),
         )
     } else {
-        MiniNumberGrid(size, modifier.clearAndSetSemantics { contentDescription = label })
+        MiniNumberGrid(size, modifier.clearAndSetSemantics { contentDescription = label }, tileTheme)
     }
 }
 
@@ -760,14 +765,16 @@ fun TargetPreview(size: Int, image: ImageBitmap?, modifier: Modifier = Modifier)
  * (PuzzleBoard penuh terlalu padat di ukuran sekecil itu).
  */
 @Composable
-private fun MiniNumberGrid(size: Int, modifier: Modifier) {
+private fun MiniNumberGrid(size: Int, modifier: Modifier, tileTheme: TileTheme = TileTheme.CLASSIC) {
     val c = MaterialTheme.colorScheme
     val measurer = rememberTextMeasurer()
-    val blue = tileBlue()
+    val dark = LocalDarkTheme.current
+    val blue = Color(TileThemes.tileArgb(tileTheme, dark))
+    val tileText = Color(TileThemes.textArgb(tileTheme, dark))
     Canvas(modifier.clip(RoundedCornerShape(12.dp)).background(c.surfaceContainerHighest).padding(3.dp)) {
         val cell = this.size.width / size
         val gap = cell * 0.08f
-        val style = TextStyle(color = Color.White, fontSize = cappedFontSize(cell * 0.45f, this), fontFamily = NumberFont, fontWeight = FontWeight.SemiBold)
+        val style = TextStyle(color = tileText, fontSize = cappedFontSize(cell * 0.45f, this), fontFamily = NumberFont, fontWeight = FontWeight.SemiBold)
         for (i in 0 until size * size - 1) {
             val x = (i % size) * cell
             val y = (i / size) * cell

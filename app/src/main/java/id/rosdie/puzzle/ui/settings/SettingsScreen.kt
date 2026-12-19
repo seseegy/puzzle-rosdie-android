@@ -74,6 +74,9 @@ import id.rosdie.puzzle.data.datastore.AnimationSpeed
 import id.rosdie.puzzle.data.datastore.ClickSound
 import id.rosdie.puzzle.data.datastore.ThemeMode
 import id.rosdie.puzzle.domain.model.Difficulty
+import id.rosdie.puzzle.domain.model.TileTheme
+import id.rosdie.puzzle.domain.model.TileThemes
+import id.rosdie.puzzle.ui.theme.LocalDarkTheme
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.BackTopBar
 import id.rosdie.puzzle.ui.components.Label
@@ -166,6 +169,23 @@ fun SettingsScreen(
             SectionCard(stringResource(R.string.settings_appearance), m, icon = AppIcons.Palette) {
                 Label(stringResource(R.string.settings_theme))
                 ThemePicker(s.themeMode) { t -> viewModel.update { it.copy(themeMode = t) } }
+                Label(stringResource(R.string.settings_tile_theme))
+                SegmentedSelector(
+                    options = TileTheme.entries.toList(),
+                    selected = s.tileTheme,
+                    onSelect = { t -> viewModel.update { it.copy(tileTheme = t) } },
+                    label = {
+                        stringResource(
+                            when (it) {
+                                TileTheme.CLASSIC -> R.string.tile_theme_classic
+                                TileTheme.NEON -> R.string.tile_theme_neon
+                                TileTheme.PASTEL -> R.string.tile_theme_pastel
+                                TileTheme.MONO -> R.string.tile_theme_mono
+                            },
+                        )
+                    },
+                )
+                TileThemePreview(s.tileTheme)
                 SwitchRow(
                     AppIcons.Palette,
                     stringResource(R.string.settings_dynamic),
@@ -307,6 +327,30 @@ fun SettingsScreen(
             onDismiss = { showLicenses = false },
             icon = AppIcons.Info,
         )
+    }
+}
+
+/** Pratinjau empat tile dengan warna tema terpilih. */
+@Composable
+private fun TileThemePreview(theme: TileTheme) {
+    val dark = LocalDarkTheme.current
+    Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        for (n in 1..4) {
+            Box(
+                Modifier
+                    .weight(1f)
+                    .aspectRatio(1f)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(Color(TileThemes.tileArgb(theme, dark))),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    n.toString(),
+                    color = Color(TileThemes.textArgb(theme, dark)),
+                    style = MaterialTheme.typography.titleLarge,
+                )
+            }
+        }
     }
 }
 

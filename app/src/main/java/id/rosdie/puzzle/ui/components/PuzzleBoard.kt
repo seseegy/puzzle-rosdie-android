@@ -68,10 +68,12 @@ import androidx.compose.ui.zIndex
 import id.rosdie.puzzle.R
 import id.rosdie.puzzle.ui.theme.NumberFont
 import id.rosdie.puzzle.ui.theme.CardShape
-import id.rosdie.puzzle.ui.theme.tileBlue
 import id.rosdie.puzzle.domain.engine.PuzzleEngine
 import id.rosdie.puzzle.domain.model.Direction
 import id.rosdie.puzzle.domain.model.PuzzleState
+import id.rosdie.puzzle.domain.model.TileTheme
+import id.rosdie.puzzle.domain.model.TileThemes
+import id.rosdie.puzzle.ui.theme.LocalDarkTheme
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.abs
@@ -99,6 +101,7 @@ fun PuzzleBoard(
     markCorrect: Boolean = false,
     /** Mode Buta: angka tile disembunyikan (titik penanda di tengah tile). */
     hideNumbers: Boolean = false,
+    tileTheme: TileTheme = TileTheme.CLASSIC,
     onTap: (Int) -> Unit = {},
     onSwipe: (Direction) -> Unit = {},
     onDragCommit: (Int) -> Unit = {},
@@ -334,7 +337,7 @@ fun PuzzleBoard(
                             if (image != null) {
                                 ImageTile(image, v, n, showNumbersOnImage && !hideNumbers && tileDp >= 40.dp, badgeSize)
                             } else {
-                                NumberTile(v, numberSize, markCorrect && correct, tileDp, hideNumbers)
+                                NumberTile(v, numberSize, markCorrect && correct, tileDp, hideNumbers, tileTheme)
                             }
                             if (v == hintTile) HintGlow(tileShape)
                         }
@@ -358,8 +361,10 @@ private suspend fun animateBack(
 }
 
 @Composable
-private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSize: Dp, hideNumber: Boolean = false) {
-    val base = tileBlue()
+private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSize: Dp, hideNumber: Boolean = false, tileTheme: TileTheme = TileTheme.CLASSIC) {
+    val dark = LocalDarkTheme.current
+    val base = Color(TileThemes.tileArgb(tileTheme, dark))
+    val textColor = Color(TileThemes.textArgb(tileTheme, dark))
     Box(
         Modifier
             .fillMaxSize()
@@ -375,7 +380,7 @@ private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSiz
                     .padding(tileSize * 0.09f)
                     .size(tileSize * 0.09f)
                     .graphicsLayer { scaleX = dot; scaleY = dot; alpha = dot }
-                    .background(Color.White.copy(alpha = 0.9f), RoundedCornerShape(50)),
+                    .background(textColor.copy(alpha = 0.9f), RoundedCornerShape(50)),
             )
         }
         if (hideNumber) {
@@ -383,12 +388,12 @@ private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSiz
             Box(
                 Modifier
                     .size(tileSize * 0.16f)
-                    .background(Color.White.copy(alpha = 0.85f), RoundedCornerShape(50)),
+                    .background(textColor.copy(alpha = 0.85f), RoundedCornerShape(50)),
             )
         } else {
             Text(
                 text = value.toString(),
-                color = Color.White,
+                color = textColor,
                 fontFamily = NumberFont,
                 fontWeight = FontWeight.SemiBold,
                 fontSize = fontSize,
