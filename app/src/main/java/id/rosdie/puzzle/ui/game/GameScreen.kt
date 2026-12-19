@@ -27,6 +27,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.text.style.TextOverflow
+import id.rosdie.puzzle.domain.model.BlindMode
 import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.StarForecast
 import id.rosdie.puzzle.domain.engine.SeedCode
@@ -225,7 +226,16 @@ fun GameScreen(
         ) {
             val landscape = maxWidth > maxHeight && maxWidth > 560.dp
             val boardArea: @Composable (Modifier) -> Unit = { m ->
-                BoardArea(state, image, settings.animationSpeed.stiffnessFactor, peeking, viewModel, onBack, m)
+                BoardArea(
+                    state,
+                    image,
+                    settings.animationSpeed.stiffnessFactor,
+                    peeking,
+                    BlindMode.shouldHideNumbers(settings.blindMode, state.moves, state.isFinished),
+                    viewModel,
+                    onBack,
+                    m,
+                )
             }
             if (landscape) {
                 Row(
@@ -244,7 +254,7 @@ fun GameScreen(
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(12.dp),
                     ) {
-                        Hud(state, zenMode = settings.zenMode)
+                        Hud(state, zenMode = settings.zenMode, blindMode = settings.blindMode)
                         if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty)
                         ControlDock(state, viewModel) { importer.pickFromGallery() }
                         if (state.showReference) ReferenceStrip(state, image) { peeking = it }
@@ -262,7 +272,7 @@ fun GameScreen(
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     val content = Modifier.widthIn(max = 560.dp).fillMaxWidth()
-                    Hud(state, content, settings.zenMode)
+                    Hud(state, content, settings.zenMode, settings.blindMode)
                     if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty, content)
                     boardArea(content)
                     ControlDock(state, viewModel, content) { importer.pickFromGallery() }
@@ -438,7 +448,7 @@ private fun GameTopBar(
  * yang sudah benar. Di mode tantangan, langkah/waktu diganti sisa dan berubah merah saat menipis.
  */
 @Composable
-private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Boolean = false) {
+private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Boolean = false, blindMode: Boolean = false) {
     val total = state.board.cellCount - 1
     val placed = placedCount(state.board)
     Column(modifier.fillMaxWidth()) {
@@ -471,6 +481,14 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
         ThinBar(placed / total.toFloat(), MaterialTheme.colorScheme.primary, Modifier.fillMaxWidth())
         Spacer(Modifier.height(6.dp))
         StarForecastRow(state)
+        if (BlindMode.isActive(blindMode, state.moves, state.isFinished)) {
+            Spacer(Modifier.height(4.dp))
+            Text(
+                stringResource(R.string.blind_active),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
     }
 }
 
@@ -516,6 +534,7 @@ private fun BoardArea(
     image: ImageBitmap?,
     stiffness: Float,
     peeking: Boolean,
+    hideNumbers: Boolean,
     vm: GameViewModel,
     onExit: () -> Unit,
     modifier: Modifier,
@@ -529,6 +548,7 @@ private fun BoardArea(
             hintIndex = (state.hint as? HintUi.Tile)?.index,
             stiffnessFactor = stiffness,
             markCorrect = true,
+            hideNumbers = hideNumbers,
             onTap = vm::onTileTap,
             onSwipe = vm::onSwipe,
             onDragCommit = vm::onDragCommit,

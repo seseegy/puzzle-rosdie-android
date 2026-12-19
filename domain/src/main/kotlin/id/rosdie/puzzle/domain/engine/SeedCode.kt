@@ -33,9 +33,11 @@ object SeedCode {
      * bukan kode yang valid. Teks angka murni diterima sebagai seed mentah.
      */
     fun parse(text: String): Long? {
-        val cleaned = text.trim().uppercase().replace("-", "").replace(" ", "")
-        if (cleaned.isEmpty()) return null
-        cleaned.toLongOrNull()?.let { return it }
+        val trimmed = text.trim()
+        if (trimmed.isEmpty()) return null
+        // Angka mentah dicek sebelum tanda hubung dibuang, agar "-5" tetap -5.
+        trimmed.toLongOrNull()?.let { return it }
+        val cleaned = trimmed.uppercase().replace("-", "").replace(" ", "")
         val payload = if (cleaned.startsWith(PREFIX)) cleaned.removePrefix(PREFIX) else cleaned
         if (payload.length != PAYLOAD_CHARS + 1) return null
         var value = 0L

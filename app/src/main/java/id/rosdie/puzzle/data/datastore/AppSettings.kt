@@ -29,6 +29,8 @@ data class AppSettings(
     val winCelebration: Boolean = true,
     /** Mode Zen: sembunyikan timer dan penghitung langkah selama bermain. */
     val zenMode: Boolean = false,
+    /** Mode Buta: sembunyikan angka tile setelah langkah pertama. */
+    val blindMode: Boolean = false,
 ) {
     companion object {
         const val MIN_AI_SPEED_MS = 50

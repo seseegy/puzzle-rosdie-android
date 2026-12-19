@@ -100,6 +100,7 @@
     <string name="anim_fast">Cepat</string>
     <string name="anim_normal">Normal</string>
     <string name="anim_slow">Lambat</string>
+    <string name="blind_active">Mode Buta aktif: angka disembunyikan</string>
     <string name="builtin_bloom">Taman Bunga</string>
     <string name="builtin_mosaic">Mozaik</string>
     <string name="builtin_night">Kota Malam</string>
@@ -253,6 +254,8 @@
     <string name="settings_appearance">Tampilan</string>
     <string name="settings_author">Pembuat</string>
     <string name="settings_author_value">Rosdie</string>
+    <string name="settings_blind">Mode Buta</string>
+    <string name="settings_blind_desc">Sembunyikan angka tile setelah langkah pertama</string>
     <string name="settings_celebration">Perayaan menang</string>
     <string name="settings_celebration_desc">Fanfare singkat dan getar pola menang</string>
     <string name="settings_click_sound">Bunyi klik</string>

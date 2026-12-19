@@ -36,6 +36,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             prefs[AI_SPEED] = next.aiSpeedMs.coerceIn(AppSettings.MIN_AI_SPEED_MS, AppSettings.MAX_AI_SPEED_MS)
             prefs[CELEBRATION] = next.winCelebration
             prefs[ZEN] = next.zenMode
+            prefs[BLIND] = next.blindMode
         }
     }
 
@@ -59,6 +60,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             aiSpeedMs = this[AI_SPEED] ?: d.aiSpeedMs,
             winCelebration = this[CELEBRATION] ?: d.winCelebration,
             zenMode = this[ZEN] ?: d.zenMode,
+            blindMode = this[BLIND] ?: d.blindMode,
         )
     }
 
@@ -79,6 +81,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val AI_SPEED = intPreferencesKey("ai_speed_ms")
         val CELEBRATION = booleanPreferencesKey("win_celebration")
         val ZEN = booleanPreferencesKey("zen_mode")
+        val BLIND = booleanPreferencesKey("blind_mode")
     }
 }
 

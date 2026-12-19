@@ -97,6 +97,8 @@ fun PuzzleBoard(
     stiffnessFactor: Float = 1f,
     showNumbersOnImage: Boolean = true,
     markCorrect: Boolean = false,
+    /** Mode Buta: angka tile disembunyikan (titik penanda di tengah tile). */
+    hideNumbers: Boolean = false,
     onTap: (Int) -> Unit = {},
     onSwipe: (Direction) -> Unit = {},
     onDragCommit: (Int) -> Unit = {},
@@ -330,9 +332,9 @@ fun PuzzleBoard(
                                 },
                         ) {
                             if (image != null) {
-                                ImageTile(image, v, n, showNumbersOnImage && tileDp >= 40.dp, badgeSize)
+                                ImageTile(image, v, n, showNumbersOnImage && !hideNumbers && tileDp >= 40.dp, badgeSize)
                             } else {
-                                NumberTile(v, numberSize, markCorrect && correct, tileDp)
+                                NumberTile(v, numberSize, markCorrect && correct, tileDp, hideNumbers)
                             }
                             if (v == hintTile) HintGlow(tileShape)
                         }
@@ -356,7 +358,7 @@ private suspend fun animateBack(
 }
 
 @Composable
-private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSize: Dp) {
+private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSize: Dp, hideNumber: Boolean = false) {
     val base = tileBlue()
     Box(
         Modifier
@@ -376,13 +378,22 @@ private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSiz
                     .background(Color.White.copy(alpha = 0.9f), RoundedCornerShape(50)),
             )
         }
-        Text(
-            text = value.toString(),
-            color = Color.White,
-            fontFamily = NumberFont,
-            fontWeight = FontWeight.SemiBold,
-            fontSize = fontSize,
-        )
+        if (hideNumber) {
+            // Mode Buta: titik penanda di tengah menggantikan angka.
+            Box(
+                Modifier
+                    .size(tileSize * 0.16f)
+                    .background(Color.White.copy(alpha = 0.85f), RoundedCornerShape(50)),
+            )
+        } else {
+            Text(
+                text = value.toString(),
+                color = Color.White,
+                fontFamily = NumberFont,
+                fontWeight = FontWeight.SemiBold,
+                fontSize = fontSize,
+            )
+        }
     }
 }
 
