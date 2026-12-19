@@ -143,6 +143,9 @@ fun SettingsScreen(
                 SwitchRow(AppIcons.VisibilityOff, stringResource(R.string.settings_blind), stringResource(R.string.settings_blind_desc), s.blindMode) { v ->
                     viewModel.update { it.copy(blindMode = v) }
                 }
+                SwitchRow(AppIcons.Numbers, stringResource(R.string.settings_image_numbers), stringResource(R.string.settings_image_numbers_desc), s.imageNumbers) { v ->
+                    viewModel.update { it.copy(imageNumbers = v) }
+                }
                 Label(stringResource(R.string.settings_animation))
                 SegmentedSelector(
                     options = AnimationSpeed.entries.toList(),

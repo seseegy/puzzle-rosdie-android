@@ -281,6 +281,8 @@
     <string name="settings_dynamic_unsupported">Requires Android 12 or newer</string>
     <string name="settings_game">Game</string>
     <string name="settings_haptic_strength">Vibration strength</string>
+    <string name="settings_image_numbers">Numbers on image tiles</string>
+    <string name="settings_image_numbers_desc">Show a small number in the corner of image-mode tiles</string>
     <string name="settings_haptics">Vibration</string>
     <string name="settings_language">Language</string>
     <string name="settings_musical">Musical pitch</string>

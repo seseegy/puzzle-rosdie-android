@@ -70,6 +70,7 @@ import id.rosdie.puzzle.ui.theme.NumberFont
 import id.rosdie.puzzle.ui.theme.CardShape
 import id.rosdie.puzzle.domain.engine.PuzzleEngine
 import id.rosdie.puzzle.domain.model.Direction
+import id.rosdie.puzzle.domain.model.ImageOverlay
 import id.rosdie.puzzle.domain.model.PuzzleState
 import id.rosdie.puzzle.domain.model.TileTheme
 import id.rosdie.puzzle.domain.model.TileThemes
@@ -335,7 +336,7 @@ fun PuzzleBoard(
                                 },
                         ) {
                             if (image != null) {
-                                ImageTile(image, v, n, showNumbersOnImage && !hideNumbers && tileDp >= 40.dp, badgeSize)
+                                ImageTile(image, v, n, ImageOverlay.shouldShowNumber(showNumbersOnImage, tileDp.value, hideNumbers), badgeSize)
                             } else {
                                 NumberTile(v, numberSize, markCorrect && correct, tileDp, hideNumbers, tileTheme)
                             }

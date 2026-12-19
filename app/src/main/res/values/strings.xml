@@ -282,6 +282,8 @@
     <string name="settings_dynamic_unsupported">Butuh Android 12 atau lebih baru</string>
     <string name="settings_game">Permainan</string>
     <string name="settings_haptic_strength">Intensitas getar</string>
+    <string name="settings_image_numbers">Nomor di tile gambar</string>
+    <string name="settings_image_numbers_desc">Tampilkan nomor kecil di pojok tile mode gambar</string>
     <string name="settings_haptics">Getar</string>
     <string name="settings_language">Bahasa</string>
     <string name="settings_musical">Nada musikal</string>

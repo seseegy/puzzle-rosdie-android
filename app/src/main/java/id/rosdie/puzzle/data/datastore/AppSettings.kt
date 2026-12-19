@@ -36,6 +36,8 @@ data class AppSettings(
     val musicalFeedback: Boolean = true,
     /** Tema warna tile angka. */
     val tileTheme: TileTheme = TileTheme.CLASSIC,
+    /** Nomor kecil di pojok tile mode gambar. */
+    val imageNumbers: Boolean = true,
 ) {
     companion object {
         const val MIN_AI_SPEED_MS = 50
