@@ -64,7 +64,7 @@ data class WinSummary(
 @Immutable
 data class AiSummary(val aiMoves: Int, val playerMoves: Int, val optimal: Boolean)
 
-enum class GameMessage { UNSOLVABLE, HINT_FAILED, IMAGE_MISSING, SAVED_GAME_MISSING }
+enum class GameMessage { UNSOLVABLE, HINT_FAILED, IMAGE_MISSING, SAVED_GAME_MISSING, INVALID_SEED }
 
 @Immutable
 data class GameUiState(
@@ -86,6 +86,8 @@ data class GameUiState(
     val lossReason: LossReason? = null,
     val aiSummary: AiSummary? = null,
     val message: GameMessage? = null,
+    /** Seed acakan papan ini untuk kode seed yang bisa dibagikan. Null pada permainan pulihan. */
+    val seed: Long? = null,
 ) {
     val size: Int get() = config.size
 

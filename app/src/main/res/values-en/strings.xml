@@ -205,6 +205,7 @@
     <string name="mode_numbers">Numbers</string>
     <string name="msg_hint_failed">No hint is available for this position.</string>
     <string name="msg_image_missing">Image not found. The puzzle switched to number mode.</string>
+    <string name="msg_invalid_seed">That seed code is not valid. A random puzzle has started.</string>
     <string name="msg_saved_missing">No saved game was found. A new puzzle has started.</string>
     <string name="msg_unsolvable">This position cannot be solved (inversion rule).</string>
     <string name="nav_gallery">Image Gallery</string>
@@ -230,6 +231,13 @@
     <string name="reference_peek_a11y">Show or hide the reference over the board</string>
     <string name="reference_show">Show reference</string>
     <string name="reference_title">Reference</string>
+    <string name="seed_body">Share this code so another player gets the exact same scramble.</string>
+    <string name="seed_entry_body">Enter a seed code to play the exact same scramble.</string>
+    <string name="seed_entry_error">That seed code is not valid.</string>
+    <string name="seed_entry_hint">RSD-…</string>
+    <string name="seed_entry_label">Seed code (optional)</string>
+    <string name="seed_share_text">Play the same Puzzle Rosdie scramble as me! Seed code: %1$s</string>
+    <string name="seed_title">Seed Code</string>
     <string name="settings_about">About</string>
     <string name="settings_animation">Animation speed</string>
     <string name="settings_animation_note">Sets the speed of tile movement and screen transitions. When system animations are off, motion is kept to a minimum.</string>

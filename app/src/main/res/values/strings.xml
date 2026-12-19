@@ -206,6 +206,7 @@
     <string name="mode_numbers">Angka</string>
     <string name="msg_hint_failed">Hint tidak tersedia untuk posisi ini.</string>
     <string name="msg_image_missing">Gambar tidak ditemukan. Puzzle beralih ke mode angka.</string>
+    <string name="msg_invalid_seed">Kode seed tidak valid. Puzzle acak dimulai.</string>
     <string name="msg_saved_missing">Permainan tersimpan tidak ditemukan. Puzzle baru dimulai.</string>
     <string name="msg_unsolvable">Posisi ini tidak bisa diselesaikan (aturan inversi).</string>
     <string name="nav_gallery">Galeri Gambar</string>
@@ -231,6 +232,13 @@
     <string name="reference_peek_a11y">Tampilkan atau sembunyikan acuan di atas papan</string>
     <string name="reference_show">Tampilkan acuan</string>
     <string name="reference_title">Acuan</string>
+    <string name="seed_body">Bagikan kode ini agar pemain lain mendapat acakan yang sama persis.</string>
+    <string name="seed_entry_body">Isi kode seed untuk memainkan acakan yang sama persis.</string>
+    <string name="seed_entry_error">Kode seed tidak valid.</string>
+    <string name="seed_entry_hint">RSD-…</string>
+    <string name="seed_entry_label">Kode seed (opsional)</string>
+    <string name="seed_share_text">Mainkan acakan Puzzle Rosdie yang sama denganku! Kode seed: %1$s</string>
+    <string name="seed_title">Kode Seed</string>
     <string name="settings_about">Tentang</string>
     <string name="settings_animation">Kecepatan animasi</string>
     <string name="settings_animation_note">Mengatur kecepatan gerakan tile dan transisi layar. Bila animasi sistem dimatikan, gerakan dibuat seminimal mungkin.</string>

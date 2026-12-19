@@ -21,6 +21,7 @@ import id.rosdie.puzzle.data.repository.SavedGame
 import id.rosdie.puzzle.data.repository.TimeSource
 import id.rosdie.puzzle.data.repository.UndoEntry
 import id.rosdie.puzzle.domain.engine.PuzzleEngine
+import id.rosdie.puzzle.domain.engine.SeedCode
 import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.Difficulty
@@ -108,7 +109,7 @@ class GameViewModel(
                     val saved = games.loadSavedGame()
                     if (saved != null && saved.config.dailyDate == today) restore(saved) else startDaily(today)
                 }
-                else -> startNew(route.toConfig())
+                else -> startRoute(route)
             }
         }
     }
@@ -117,10 +118,28 @@ class GameViewModel(
 
     private fun startDaily(dateKey: Int) {
         val config = GameConfig(PuzzleEngine.DAILY_SIZE, GameMode.NUMBERS, null, ChallengeType.NORMAL, dateKey)
-        startNew(config, PuzzleEngine.dailyPuzzle(dateKey))
+        startNew(config, PuzzleEngine.dailyPuzzle(dateKey), seed = PuzzleEngine.dailySeed(dateKey))
     }
 
-    private fun startNew(requested: GameConfig, board: PuzzleState? = null) {
+    /** Mulai permainan dari rute: kode seed valid menghasilkan acakan yang sama persis. */
+    fun startRoute(route: GameRoute) {
+        abandonIfNeeded()
+        val config = route.toConfig()
+        val seedText = route.seedCode?.trim().orEmpty()
+        if (seedText.isEmpty()) {
+            startNew(config)
+            return
+        }
+        val seed = SeedCode.parse(seedText)
+        if (seed == null) {
+            startNew(config)
+            _state.update { it.copy(message = GameMessage.INVALID_SEED) }
+        } else {
+            startNew(config, seed = seed)
+        }
+    }
+
+    private fun startNew(requested: GameConfig, board: PuzzleState? = null, seed: Long? = null) {
         cancelBackgroundWork()
         val config = if (requested.mode == GameMode.IMAGE && requested.imageId == null) {
             requested.copy(imageId = BuiltInImage.SUNSET.imageId)
@@ -128,7 +147,8 @@ class GameViewModel(
             requested
         }
         sessionId = UUID.randomUUID().toString()
-        val start = board ?: PuzzleEngine.shuffle(config.size, seeds())
+        val usedSeed = seed ?: seeds()
+        val start = board ?: PuzzleEngine.shuffle(config.size, usedSeed)
         undoStack.clear()
         accumulatedMs = 0
         runningSinceMs = null
@@ -149,6 +169,7 @@ class GameViewModel(
                 win = null,
                 lossReason = null,
                 aiSummary = null,
+                seed = if (board != null) seed else usedSeed,
             )
         }
         loadImage(config)
@@ -184,6 +205,7 @@ class GameViewModel(
                 win = null,
                 lossReason = null,
                 aiSummary = null,
+                seed = null,
             )
         }
         if (status == GameStatus.PLAYING) startClock()

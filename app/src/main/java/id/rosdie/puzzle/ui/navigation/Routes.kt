@@ -20,6 +20,8 @@ data class GameRoute(
     val mode: String = GameMode.NUMBERS.name,
     val imageId: String? = null,
     val challenge: String = ChallengeType.NORMAL.name,
+    /** Kode seed dari SeedCode untuk acakan yang sama persis, null untuk acakan bebas. */
+    val seedCode: String? = null,
 ) {
     fun toConfig(): GameConfig = GameConfig(
         size = size,
@@ -30,11 +32,12 @@ data class GameRoute(
     )
 
     companion object {
-        fun newGame(config: GameConfig) = GameRoute(
+        fun newGame(config: GameConfig, seedCode: String? = null) = GameRoute(
             size = config.size,
             mode = config.mode.name,
             imageId = config.imageId,
             challenge = config.challenge.name,
+            seedCode = seedCode,
         )
     }
 }

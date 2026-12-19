@@ -29,6 +29,7 @@ import androidx.compose.ui.semantics.role
 import androidx.compose.ui.text.style.TextOverflow
 import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.StarForecast
+import id.rosdie.puzzle.domain.engine.SeedCode
 import id.rosdie.puzzle.domain.model.StarRating
 import id.rosdie.puzzle.domain.solver.PuzzleSolver
 import id.rosdie.puzzle.domain.solver.SolveMode
@@ -152,6 +153,7 @@ fun GameScreen(
                 GameMessage.HINT_FAILED -> R.string.msg_hint_failed
                 GameMessage.IMAGE_MISSING -> R.string.msg_image_missing
                 GameMessage.SAVED_GAME_MISSING -> R.string.msg_saved_missing
+                GameMessage.INVALID_SEED -> R.string.msg_invalid_seed
             },
         )
         LaunchedEffect(msg) {
@@ -171,6 +173,16 @@ fun GameScreen(
     val shareTitle = stringResource(R.string.action_share)
     fun share() {
         val text = shareText ?: return
+        val send = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_TEXT, text)
+        }
+        context.startActivity(Intent.createChooser(send, shareTitle))
+    }
+
+    val seedShareText = state.seed?.let { stringResource(R.string.seed_share_text, SeedCode.encode(it)) }
+    fun shareSeed() {
+        val text = seedShareText ?: return
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(Intent.EXTRA_TEXT, text)
@@ -237,6 +249,7 @@ fun GameScreen(
                         ControlDock(state, viewModel) { importer.pickFromGallery() }
                         if (state.showReference) ReferenceStrip(state, image) { peeking = it }
                         AiCard(state, viewModel)
+                        SeedCard(state, ::shareSeed)
                     }
                 }
             } else {
@@ -255,6 +268,7 @@ fun GameScreen(
                     ControlDock(state, viewModel, content) { importer.pickFromGallery() }
                     if (state.showReference) ReferenceStrip(state, image, content) { peeking = it }
                     AiCard(state, viewModel, content)
+                    SeedCard(state, ::shareSeed, content)
                     Spacer(Modifier.height(8.dp))
                 }
             }
@@ -267,7 +281,7 @@ fun GameScreen(
             initial = state.config,
             onStart = {
                 showSetup = false
-                viewModel.newGame(it)
+                viewModel.startRoute(it)
             },
             onDismiss = { showSetup = false },
         )
@@ -602,6 +616,23 @@ private fun ControlDock(state: GameUiState, vm: GameViewModel, modifier: Modifie
             )
             ControlButton(AppIcons.AddPhoto, stringResource(R.string.action_upload), onUpload, Modifier.weight(1f), enabled = !state.aiBusy && !state.config.isDaily)
         }
+    }
+}
+
+/** Kode seed papan ini: bagikan agar pemain lain mendapat acakan yang sama persis. */
+@Composable
+private fun SeedCard(state: GameUiState, onShareSeed: () -> Unit, modifier: Modifier = Modifier) {
+    val seed = state.seed ?: return
+    SectionCard(title = stringResource(R.string.seed_title), modifier = modifier.fillMaxWidth()) {
+        Text(SeedCode.encode(seed), style = MaterialTheme.typography.titleMedium.merge(TabularNumbers))
+        Spacer(Modifier.height(4.dp))
+        Text(
+            stringResource(R.string.seed_body),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.height(10.dp))
+        SecondaryButton(stringResource(R.string.action_share), onShareSeed, Modifier.fillMaxWidth(), icon = AppIcons.Share)
     }
 }
 

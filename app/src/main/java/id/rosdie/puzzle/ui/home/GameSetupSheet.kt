@@ -29,6 +29,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
@@ -54,8 +55,10 @@ import id.rosdie.puzzle.data.repository.GameConfig
 import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.Difficulty
+import id.rosdie.puzzle.domain.engine.SeedCode
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.ui.components.AppIcons
+import id.rosdie.puzzle.ui.navigation.GameRoute
 import id.rosdie.puzzle.ui.components.BuiltInThumb
 import id.rosdie.puzzle.ui.components.PrimaryButton
 import id.rosdie.puzzle.ui.components.SegmentedSelector
@@ -80,7 +83,7 @@ fun difficultyLabel(size: Int): String = stringResource(
 fun GameSetupSheet(
     container: AppContainer,
     initial: GameConfig,
-    onStart: (GameConfig) -> Unit,
+    onStart: (GameRoute) -> Unit,
     onDismiss: () -> Unit,
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
@@ -88,6 +91,8 @@ fun GameSetupSheet(
     var imageId by remember { mutableStateOf(initial.imageId ?: BuiltInImage.SUNSET.imageId) }
     var size by remember { mutableIntStateOf(initial.size) }
     var challenge by remember { mutableStateOf(initial.challenge) }
+    var seedText by remember { mutableStateOf("") }
+    val seedValid = seedText.isBlank() || SeedCode.isValid(seedText)
     val custom by container.images.customImages.collectAsStateWithLifecycle(emptyList())
     val importer = rememberImageImport(container) { img ->
         imageId = ImageIds.custom(img.id)
@@ -180,10 +185,32 @@ fun GameSetupSheet(
             }
 
             Spacer(Modifier.height(20.dp))
+            Label(stringResource(R.string.seed_entry_label))
+            OutlinedTextField(
+                value = seedText,
+                onValueChange = { seedText = it },
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = true,
+                isError = !seedValid,
+                placeholder = { Text(stringResource(R.string.seed_entry_hint)) },
+                supportingText = {
+                    Text(stringResource(if (seedValid) R.string.seed_entry_body else R.string.seed_entry_error))
+                },
+            )
+
+            Spacer(Modifier.height(20.dp))
             PrimaryButton(
                 text = stringResource(R.string.action_start),
                 icon = AppIcons.Play,
-                onClick = { onStart(GameConfig(size, mode, imageId.takeIf { mode == GameMode.IMAGE }, challenge, null)) },
+                onClick = {
+                    onStart(
+                        GameRoute.newGame(
+                            GameConfig(size, mode, imageId.takeIf { mode == GameMode.IMAGE }, challenge, null),
+                            seedCode = seedText.trim().takeIf { it.isNotEmpty() },
+                        ),
+                    )
+                },
+                enabled = seedValid,
                 modifier = Modifier.fillMaxWidth(),
             )
             Spacer(Modifier.height(16.dp))

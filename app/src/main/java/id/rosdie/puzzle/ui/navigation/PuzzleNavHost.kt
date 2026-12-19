@@ -72,7 +72,7 @@ fun PuzzleNavHost(
         composable<HomeRoute> {
             HomeScreen(
                 container = container,
-                onPlay = { nav.navigate(GameRoute.newGame(it)) },
+                onPlay = { nav.navigate(it) },
                 onResume = { nav.navigate(GameRoute(resume = true)) },
                 onDaily = { nav.navigate(GameRoute(daily = true)) },
                 onGallery = { nav.navigate(GalleryRoute) },

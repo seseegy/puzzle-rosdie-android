@@ -61,6 +61,7 @@ import id.rosdie.puzzle.data.images.BuiltInImage
 import id.rosdie.puzzle.data.repository.Achievement
 import id.rosdie.puzzle.data.repository.DateKeys
 import id.rosdie.puzzle.data.repository.GameConfig
+import id.rosdie.puzzle.ui.navigation.GameRoute
 import id.rosdie.puzzle.data.repository.SavedGame
 import id.rosdie.puzzle.data.repository.StatsSummary
 import id.rosdie.puzzle.domain.model.ChallengeType
@@ -82,7 +83,7 @@ import java.util.TimeZone
 @Composable
 fun HomeScreen(
     container: AppContainer,
-    onPlay: (GameConfig) -> Unit,
+    onPlay: (GameRoute) -> Unit,
     onResume: () -> Unit,
     onDaily: () -> Unit,
     onGallery: () -> Unit,
