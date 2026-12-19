@@ -109,6 +109,13 @@
     <string name="calendar_done">Daily Puzzle completed</string>
     <string name="calendar_next">Next month</string>
     <string name="calendar_prev">Previous month</string>
+    <string name="challenge_code_body">Share this code: the exact same board, solved in at most %1$s.</string>
+    <string name="challenge_code_title">Challenge Code</string>
+    <string name="challenge_entry_body">Paste a challenge code to play its board and move target. This code overrides the choices above.</string>
+    <string name="challenge_entry_error">That challenge code is not valid.</string>
+    <string name="challenge_entry_hint">RSDC-…</string>
+    <string name="challenge_entry_label">Challenge code (optional)</string>
+    <string name="challenge_share_text">Beat my Puzzle Rosdie challenge! Challenge code: %1$s</string>
     <string name="challenge_normal">Classic</string>
     <string name="challenge_normal_desc">No move or time limit</string>
     <string name="challenge_target">Move Target</string>
@@ -216,6 +223,7 @@
     <string name="mode_numbers">Numbers</string>
     <string name="msg_hint_failed">No hint is available for this position.</string>
     <string name="msg_image_missing">Image not found. The puzzle switched to number mode.</string>
+    <string name="msg_invalid_challenge">That challenge code is not valid. A random puzzle has started.</string>
     <string name="msg_invalid_seed">That seed code is not valid. A random puzzle has started.</string>
     <string name="msg_saved_missing">No saved game was found. A new puzzle has started.</string>
     <string name="msg_unsolvable">This position cannot be solved (inversion rule).</string>

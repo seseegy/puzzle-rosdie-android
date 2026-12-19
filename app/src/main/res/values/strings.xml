@@ -110,6 +110,13 @@
     <string name="calendar_done">Puzzle Harian selesai</string>
     <string name="calendar_next">Bulan berikutnya</string>
     <string name="calendar_prev">Bulan sebelumnya</string>
+    <string name="challenge_code_body">Bagikan kode ini: papan yang sama persis, selesai dalam maksimal %1$s.</string>
+    <string name="challenge_code_title">Kode Tantangan</string>
+    <string name="challenge_entry_body">Tempel kode tantangan untuk memainkan papan dan target langkahnya. Kode ini mengabaikan pilihan di atas.</string>
+    <string name="challenge_entry_error">Kode tantangan tidak valid.</string>
+    <string name="challenge_entry_hint">RSDC-…</string>
+    <string name="challenge_entry_label">Kode tantangan (opsional)</string>
+    <string name="challenge_share_text">Kalahkan tantanganku di Puzzle Rosdie! Kode tantangan: %1$s</string>
     <string name="challenge_normal">Biasa</string>
     <string name="challenge_normal_desc">Tanpa batas langkah atau waktu</string>
     <string name="challenge_target">Target Langkah</string>
@@ -217,6 +224,7 @@
     <string name="mode_numbers">Angka</string>
     <string name="msg_hint_failed">Hint tidak tersedia untuk posisi ini.</string>
     <string name="msg_image_missing">Gambar tidak ditemukan. Puzzle beralih ke mode angka.</string>
+    <string name="msg_invalid_challenge">Kode tantangan tidak valid. Puzzle acak dimulai.</string>
     <string name="msg_invalid_seed">Kode seed tidak valid. Puzzle acak dimulai.</string>
     <string name="msg_saved_missing">Permainan tersimpan tidak ditemukan. Puzzle baru dimulai.</string>
     <string name="msg_unsolvable">Posisi ini tidak bisa diselesaikan (aturan inversi).</string>

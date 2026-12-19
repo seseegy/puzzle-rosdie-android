@@ -27,6 +27,7 @@ import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.text.style.TextOverflow
 import id.rosdie.puzzle.domain.model.BlindMode
+import id.rosdie.puzzle.domain.model.ChallengeCode
 import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.StarForecast
 import id.rosdie.puzzle.domain.engine.SeedCode
@@ -157,6 +158,7 @@ fun GameScreen(
                 GameMessage.IMAGE_MISSING -> R.string.msg_image_missing
                 GameMessage.SAVED_GAME_MISSING -> R.string.msg_saved_missing
                 GameMessage.INVALID_SEED -> R.string.msg_invalid_seed
+                GameMessage.INVALID_CHALLENGE -> R.string.msg_invalid_challenge
             },
         )
         LaunchedEffect(msg) {
@@ -176,6 +178,27 @@ fun GameScreen(
     val shareTitle = stringResource(R.string.action_share)
     fun share() {
         val text = shareText ?: return
+        val send = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_TEXT, text)
+        }
+        context.startActivity(Intent.createChooser(send, shareTitle))
+    }
+
+    val challengeShareText = if (state.loading) {
+        null
+    } else {
+        stringResource(
+            R.string.challenge_share_text,
+            ChallengeCode.encode(
+                state.size,
+                state.initial.toList(),
+                state.challengeTargetMoves ?: ChallengeCode.suggestedTargetMoves(state.size, state.initial.toList()),
+            ),
+        )
+    }
+    fun shareChallenge() {
+        val text = challengeShareText ?: return
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(Intent.EXTRA_TEXT, text)
@@ -263,6 +286,7 @@ fun GameScreen(
                         if (state.showReference) ReferenceStrip(state, image, tileTheme = settings.tileTheme) { peeking = it }
                         AiCard(state, viewModel)
                         SeedCard(state, ::shareSeed)
+                        ChallengeCard(state, ::shareChallenge)
                     }
                 }
             } else {
@@ -282,6 +306,7 @@ fun GameScreen(
                     if (state.showReference) ReferenceStrip(state, image, content, settings.tileTheme) { peeking = it }
                     AiCard(state, viewModel, content)
                     SeedCard(state, ::shareSeed, content)
+                    ChallengeCard(state, ::shareChallenge, content)
                     Spacer(Modifier.height(8.dp))
                 }
             }
@@ -471,7 +496,7 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             val remainingMoves = state.remainingMoves
             if (remainingMoves != null) {
-                val target = ChallengeRules.targetMoves(state.size)
+                val target = state.challengeTargetMoves ?: ChallengeRules.targetMoves(state.size)
                 HudValue(stringResource(R.string.stat_moves_left), remainingMoves.toString(), warning = remainingMoves <= target / 10)
             } else {
                 HudValue(stringResource(R.string.stat_moves), state.moves.toString())
@@ -680,6 +705,25 @@ private fun SeedCard(state: GameUiState, onShareSeed: () -> Unit, modifier: Modi
         )
         Spacer(Modifier.height(10.dp))
         SecondaryButton(stringResource(R.string.action_share), onShareSeed, Modifier.fillMaxWidth(), icon = AppIcons.Share)
+    }
+}
+
+/** Kode tantangan untuk papan awal ini: papan persis plus target langkah. */
+@Composable
+private fun ChallengeCard(state: GameUiState, onShareChallenge: () -> Unit, modifier: Modifier = Modifier) {
+    if (state.loading) return
+    val target = state.challengeTargetMoves ?: ChallengeCode.suggestedTargetMoves(state.size, state.initial.toList())
+    val code = ChallengeCode.encode(state.size, state.initial.toList(), target)
+    SectionCard(title = stringResource(R.string.challenge_code_title), modifier = modifier.fillMaxWidth()) {
+        Text(code, style = MaterialTheme.typography.titleMedium.merge(TabularNumbers))
+        Spacer(Modifier.height(4.dp))
+        Text(
+            stringResource(R.string.challenge_code_body, pluralStringResource(R.plurals.moves_count, target, target)),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.height(10.dp))
+        SecondaryButton(stringResource(R.string.action_share), onShareChallenge, Modifier.fillMaxWidth(), icon = AppIcons.Share)
     }
 }
 

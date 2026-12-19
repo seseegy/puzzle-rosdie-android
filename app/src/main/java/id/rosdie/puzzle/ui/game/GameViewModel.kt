@@ -22,6 +22,7 @@ import id.rosdie.puzzle.data.repository.TimeSource
 import id.rosdie.puzzle.data.repository.UndoEntry
 import id.rosdie.puzzle.domain.engine.PuzzleEngine
 import id.rosdie.puzzle.domain.engine.SeedCode
+import id.rosdie.puzzle.domain.model.ChallengeCode
 import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.Difficulty
@@ -126,6 +127,23 @@ class GameViewModel(
     fun startRoute(route: GameRoute) {
         abandonIfNeeded()
         val config = route.toConfig()
+        val challengeText = route.challengeCode?.trim().orEmpty()
+        if (challengeText.isNotEmpty()) {
+            val data = ChallengeCode.decode(challengeText)
+            if (data == null) {
+                startNew(config, passAndPlay = route.passAndPlay)
+                _state.update { it.copy(message = GameMessage.INVALID_CHALLENGE) }
+            } else {
+                val challengeConfig = config.copy(size = data.size, challenge = ChallengeType.TARGET_MOVES, dailyDate = null)
+                startNew(
+                    challengeConfig,
+                    board = PuzzleState.of(data.size, data.tiles),
+                    passAndPlay = route.passAndPlay,
+                    challengeTargetMoves = data.targetMoves,
+                )
+            }
+            return
+        }
         val seedText = route.seedCode?.trim().orEmpty()
         if (seedText.isEmpty()) {
             startNew(config, passAndPlay = route.passAndPlay)
@@ -140,7 +158,13 @@ class GameViewModel(
         }
     }
 
-    private fun startNew(requested: GameConfig, board: PuzzleState? = null, seed: Long? = null, passAndPlay: Boolean = false) {
+    private fun startNew(
+        requested: GameConfig,
+        board: PuzzleState? = null,
+        seed: Long? = null,
+        passAndPlay: Boolean = false,
+        challengeTargetMoves: Int? = null,
+    ) {
         cancelBackgroundWork()
         val config = if (requested.mode == GameMode.IMAGE && requested.imageId == null) {
             requested.copy(imageId = BuiltInImage.SUNSET.imageId)
@@ -175,6 +199,7 @@ class GameViewModel(
                 currentPlayer = PassAndPlay.PLAYER_ONE,
                 player1Moves = 0,
                 player2Moves = 0,
+                challengeTargetMoves = challengeTargetMoves,
             )
         }
         loadImage(config)
@@ -215,6 +240,7 @@ class GameViewModel(
                 currentPlayer = PassAndPlay.PLAYER_ONE,
                 player1Moves = 0,
                 player2Moves = 0,
+                challengeTargetMoves = null,
             )
         }
         if (status == GameStatus.PLAYING) startClock()
@@ -320,7 +346,8 @@ class GameViewModel(
         val s = _state.value
         when {
             s.board.isSolved -> onPlayerWin()
-            s.config.challenge == ChallengeType.TARGET_MOVES && s.moves >= ChallengeRules.targetMoves(s.size) ->
+            s.config.challenge == ChallengeType.TARGET_MOVES &&
+                s.moves >= (s.challengeTargetMoves ?: ChallengeRules.targetMoves(s.size)) ->
                 onLose(LossReason.OUT_OF_MOVES)
             else -> scheduleSave()
         }

@@ -68,7 +68,7 @@ data class WinSummary(
 @Immutable
 data class AiSummary(val aiMoves: Int, val playerMoves: Int, val optimal: Boolean)
 
-enum class GameMessage { UNSOLVABLE, HINT_FAILED, IMAGE_MISSING, SAVED_GAME_MISSING, INVALID_SEED }
+enum class GameMessage { UNSOLVABLE, HINT_FAILED, IMAGE_MISSING, SAVED_GAME_MISSING, INVALID_SEED, INVALID_CHALLENGE }
 
 @Immutable
 data class GameUiState(
@@ -97,6 +97,8 @@ data class GameUiState(
     val currentPlayer: Int = 1,
     val player1Moves: Int = 0,
     val player2Moves: Int = 0,
+    /** Target langkah khusus dari kode tantangan. Null memakai target standar. */
+    val challengeTargetMoves: Int? = null,
 ) {
     val size: Int get() = config.size
 
@@ -110,7 +112,7 @@ data class GameUiState(
 
     val remainingMoves: Int?
         get() = if (config.challenge == ChallengeType.TARGET_MOVES) {
-            (ChallengeRules.targetMoves(size) - moves).coerceAtLeast(0)
+            ((challengeTargetMoves ?: ChallengeRules.targetMoves(size)) - moves).coerceAtLeast(0)
         } else {
             null
         }

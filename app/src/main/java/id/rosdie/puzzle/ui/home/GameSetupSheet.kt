@@ -57,6 +57,7 @@ import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.engine.SeedCode
+import id.rosdie.puzzle.domain.model.ChallengeCode
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.navigation.GameRoute
@@ -94,7 +95,9 @@ fun GameSetupSheet(
     var challenge by remember { mutableStateOf(initial.challenge) }
     var seedText by remember { mutableStateOf("") }
     var passAndPlay by remember { mutableStateOf(false) }
+    var challengeText by remember { mutableStateOf("") }
     val seedValid = seedText.isBlank() || SeedCode.isValid(seedText)
+    val challengeValid = challengeText.isBlank() || ChallengeCode.isValid(challengeText)
     val custom by container.images.customImages.collectAsStateWithLifecycle(emptyList())
     val importer = rememberImageImport(container) { img ->
         imageId = ImageIds.custom(img.id)
@@ -214,6 +217,21 @@ fun GameSetupSheet(
             )
 
             Spacer(Modifier.height(20.dp))
+            Label(stringResource(R.string.challenge_entry_label))
+            OutlinedTextField(
+                value = challengeText,
+                onValueChange = { challengeText = it },
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = false,
+                maxLines = 3,
+                isError = !challengeValid,
+                placeholder = { Text(stringResource(R.string.challenge_entry_hint)) },
+                supportingText = {
+                    Text(stringResource(if (challengeValid) R.string.challenge_entry_body else R.string.challenge_entry_error))
+                },
+            )
+
+            Spacer(Modifier.height(20.dp))
             PrimaryButton(
                 text = stringResource(R.string.action_start),
                 icon = AppIcons.Play,
@@ -223,10 +241,11 @@ fun GameSetupSheet(
                             GameConfig(size, mode, imageId.takeIf { mode == GameMode.IMAGE }, challenge, null),
                             seedCode = seedText.trim().takeIf { it.isNotEmpty() },
                             passAndPlay = passAndPlay,
+                            challengeCode = challengeText.trim().takeIf { it.isNotEmpty() },
                         ),
                     )
                 },
-                enabled = seedValid,
+                enabled = seedValid && challengeValid,
                 modifier = Modifier.fillMaxWidth(),
             )
             Spacer(Modifier.height(16.dp))
