@@ -200,6 +200,7 @@ fun SettingsScreen(
                                     ClickSound.SOFT -> R.string.click_soft
                                     ClickSound.WOOD -> R.string.click_wood
                                     ClickSound.POP -> R.string.click_pop
+                                    ClickSound.RETRO -> R.string.click_retro
                                 },
                             )
                         },

@@ -1,5 +1,6 @@
 package id.rosdie.puzzle.feedback
 
+import id.rosdie.puzzle.domain.model.RetroSound
 import java.io.ByteArrayOutputStream
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
@@ -18,6 +19,7 @@ object SoundSynth {
         CLICK_SOFT("click_soft.wav"),
         CLICK_WOOD("click_wood.wav"),
         CLICK_POP("click_pop.wav"),
+        CLICK_RETRO("click_retro.wav"),
         INVALID("invalid.wav"),
         AI_STEP("ai_step.wav"),
         WIN("win.wav"),
@@ -33,6 +35,7 @@ object SoundSynth {
             val f = 520 + 900 * t / 0.06
             sin(2 * PI * f * t) * exp(-t * 60)
         }
+        Sound.CLICK_RETRO -> tone(RetroSound.DURATION_SECONDS, amp = 0.5) { t -> RetroSound.sampleAt(t) }
         Sound.INVALID -> tone(0.11, amp = 0.45) { t ->
             (sin(2 * PI * 170 * t) + 0.35 * sin(2 * PI * 340 * t)) * exp(-t * 28)
         }

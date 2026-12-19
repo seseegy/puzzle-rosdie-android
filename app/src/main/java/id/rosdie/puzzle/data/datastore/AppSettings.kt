@@ -5,7 +5,7 @@ import id.rosdie.puzzle.domain.model.Difficulty
 enum class ThemeMode { LIGHT, DARK, SYSTEM }
 
 /** Tiga varian bunyi klik yang disintesis sendiri. */
-enum class ClickSound { SOFT, WOOD, POP }
+enum class ClickSound { SOFT, WOOD, POP, RETRO }
 
 enum class AnimationSpeed(val stiffnessFactor: Float) {
     SLOW(0.5f),

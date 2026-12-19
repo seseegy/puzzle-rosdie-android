@@ -53,6 +53,7 @@ class SoundPlayer(
             ClickSound.SOFT -> SoundSynth.Sound.CLICK_SOFT
             ClickSound.WOOD -> SoundSynth.Sound.CLICK_WOOD
             ClickSound.POP -> SoundSynth.Sound.CLICK_POP
+            ClickSound.RETRO -> SoundSynth.Sound.CLICK_RETRO
         },
     )
 
@@ -61,6 +62,7 @@ class SoundPlayer(
             ClickSound.SOFT -> SoundSynth.Sound.CLICK_SOFT
             ClickSound.WOOD -> SoundSynth.Sound.CLICK_WOOD
             ClickSound.POP -> SoundSynth.Sound.CLICK_POP
+            ClickSound.RETRO -> SoundSynth.Sound.CLICK_RETRO
         },
         force = true,
     )
@@ -71,6 +73,7 @@ class SoundPlayer(
             ClickSound.SOFT -> SoundSynth.Sound.CLICK_SOFT
             ClickSound.WOOD -> SoundSynth.Sound.CLICK_WOOD
             ClickSound.POP -> SoundSynth.Sound.CLICK_POP
+            ClickSound.RETRO -> SoundSynth.Sound.CLICK_RETRO
         },
         rate = rate.coerceIn(0.5f, 2f),
     )
