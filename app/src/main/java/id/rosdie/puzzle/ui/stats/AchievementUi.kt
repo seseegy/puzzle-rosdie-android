@@ -20,6 +20,10 @@ data class AchievementUi(@param:StringRes val title: Int, @param:StringRes val d
             Achievement.IMAGE_WIN -> AchievementUi(R.string.ach_image_win, R.string.ach_image_win_desc, AppIcons.Image)
             Achievement.CHALLENGE_WIN -> AchievementUi(R.string.ach_challenge_win, R.string.ach_challenge_win_desc, AppIcons.Timer)
             Achievement.SPEED_3X3 -> AchievementUi(R.string.ach_speed_3x3, R.string.ach_speed_3x3_desc, AppIcons.Speed)
+            Achievement.SPEED_DEMON -> AchievementUi(R.string.ach_speed_demon, R.string.ach_speed_demon_desc, AppIcons.Speed)
+            Achievement.PERFECTIONIST -> AchievementUi(R.string.ach_perfectionist, R.string.ach_perfectionist_desc, AppIcons.Star)
+            Achievement.MARATHON -> AchievementUi(R.string.ach_marathon, R.string.ach_marathon_desc, AppIcons.Flag)
+            Achievement.NIGHT_OWL -> AchievementUi(R.string.ach_night_owl, R.string.ach_night_owl_desc, AppIcons.Timer)
         }
     }
 }

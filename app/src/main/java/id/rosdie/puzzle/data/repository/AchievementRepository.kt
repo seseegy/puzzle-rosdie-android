@@ -5,7 +5,9 @@ import id.rosdie.puzzle.data.local.AchievementEntity
 import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.GameOutcome
+import id.rosdie.puzzle.domain.model.AchievementExtras
 import id.rosdie.puzzle.domain.model.GameResult
+import id.rosdie.puzzle.domain.model.WinFacts
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 
@@ -21,7 +23,11 @@ enum class Achievement(val id: String) {
     TEN_WINS("ten_wins"),
     IMAGE_WIN("image_win"),
     CHALLENGE_WIN("challenge_win"),
-    SPEED_3X3("speed_3x3");
+    SPEED_3X3("speed_3x3"),
+    SPEED_DEMON("speed_demon"),
+    PERFECTIONIST("perfectionist"),
+    MARATHON("marathon"),
+    NIGHT_OWL("night_owl");
 
     companion object {
         fun byId(id: String): Achievement? = entries.firstOrNull { it.id == id }
@@ -48,8 +54,27 @@ object AchievementRules {
         if (wins.any { it.mode == GameMode.IMAGE }) out += Achievement.IMAGE_WIN
         if (wins.any { it.challengeType != ChallengeType.NORMAL }) out += Achievement.CHALLENGE_WIN
         if (wins.any { it.gridSize == 3 && it.timeSeconds <= SPEED_3X3_SECONDS }) out += Achievement.SPEED_3X3
+        val facts = wins.map {
+            WinFacts(
+                gridSize = it.gridSize,
+                moves = it.moves,
+                timeSeconds = it.timeSeconds,
+                stars = it.stars,
+                usedAi = it.usedAi,
+                usedHint = it.usedHint,
+                playedAtMs = it.playedAt,
+                localHour = localHourOf(it.playedAt),
+            )
+        }
+        if (AchievementExtras.speedDemon(facts)) out += Achievement.SPEED_DEMON
+        if (AchievementExtras.perfectionist(facts)) out += Achievement.PERFECTIONIST
+        if (AchievementExtras.marathon(facts)) out += Achievement.MARATHON
+        if (AchievementExtras.nightOwl(facts)) out += Achievement.NIGHT_OWL
         return out
     }
+
+    private fun localHourOf(epochMs: Long): Int =
+        java.util.Calendar.getInstance().apply { timeInMillis = epochMs }.get(java.util.Calendar.HOUR_OF_DAY)
 }
 
 class AchievementRepository(private val dao: AchievementDao, private val time: TimeSource) {
