@@ -66,9 +66,11 @@ import id.rosdie.puzzle.ui.gallery.rememberImageImport
 @Composable
 fun difficultyLabel(size: Int): String = stringResource(
     when (size) {
+        2 -> R.string.difficulty_kids
         3 -> R.string.difficulty_easy
         4 -> R.string.difficulty_normal
-        else -> R.string.difficulty_hard
+        5 -> R.string.difficulty_hard
+        else -> R.string.difficulty_expert
     },
 )
 

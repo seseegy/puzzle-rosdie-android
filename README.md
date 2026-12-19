@@ -10,7 +10,7 @@ Puzzle Rosdie. Tanpa WebView, tanpa iklan, tanpa akun, tanpa server, tanpa pelac
 
 ## Fitur
 
-- **Permainan**: mode angka dan gambar; Mudah 3×3, Normal 4×4, Sulit 5×5; acakan random walk
+- **Permainan**: mode angka dan gambar; Anak 2×2, Mudah 3×3, Normal 4×4, Sulit 5×5, Ahli 6×6; acakan random walk
   1000–2000 langkah dari posisi selesai (tanpa langkah balik, diulang bila hasilnya selesai), jadi
   selalu solvable. Ketuk (termasuk geser seluruh barisan), swipe, dan seret tile dengan animasi spring.
   Undo (50 aksi), Pause (papan disembunyikan, timer berhenti), Reset, Acak, Hint, Upload gambar,

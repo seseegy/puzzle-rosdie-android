@@ -4,7 +4,9 @@ import id.rosdie.puzzle.data.repository.Achievement
 import id.rosdie.puzzle.data.repository.AchievementRules
 import id.rosdie.puzzle.data.repository.DateKeys
 import id.rosdie.puzzle.data.repository.StatsCalculator
+import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.ChallengeType
+import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.GameOutcome
 import id.rosdie.puzzle.domain.model.GameResult
@@ -55,6 +57,11 @@ class PureLogicTest {
         assertEquals(3, StarRating.stars(3, 20)); assertEquals(2, StarRating.stars(3, 21)); assertEquals(2, StarRating.stars(3, 40)); assertEquals(1, StarRating.stars(3, 41))
         assertEquals(3, StarRating.stars(4, 200)); assertEquals(2, StarRating.stars(4, 400)); assertEquals(1, StarRating.stars(4, 401))
         assertEquals(3, StarRating.stars(5, 500)); assertEquals(2, StarRating.stars(5, 800)); assertEquals(1, StarRating.stars(5, 801))
+        assertEquals(3, StarRating.stars(2, 5)); assertEquals(2, StarRating.stars(2, 10)); assertEquals(1, StarRating.stars(2, 11))
+        assertEquals(3, StarRating.stars(6, 900)); assertEquals(2, StarRating.stars(6, 1400)); assertEquals(1, StarRating.stars(6, 1401))
+        assertEquals(10, ChallengeRules.targetMoves(2)); assertEquals(1400, ChallengeRules.targetMoves(6))
+        assertEquals(30L, ChallengeRules.timeLimitSeconds(2)); assertEquals(25 * 60L, ChallengeRules.timeLimitSeconds(6))
+        assertEquals(Difficulty.KIDS, Difficulty.fromSize(2)); assertEquals(Difficulty.EXPERT, Difficulty.fromSize(6))
     }
 
     @Test

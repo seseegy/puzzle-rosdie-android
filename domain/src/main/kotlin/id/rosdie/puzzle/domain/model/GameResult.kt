@@ -36,9 +36,11 @@ data class GameResult(
 /** Rating bintang berdasarkan jumlah langkah saja. */
 object StarRating {
     private val thresholds = mapOf(
+        2 to (5 to 10),
         3 to (20 to 40),
         4 to (200 to 400),
         5 to (500 to 800),
+        6 to (900 to 1400),
     )
 
     fun thresholdsFor(gridSize: Int): Pair<Int, Int> =
@@ -60,9 +62,11 @@ object ChallengeRules {
     fun targetMoves(gridSize: Int): Int = StarRating.thresholdsFor(gridSize).second
 
     fun timeLimitSeconds(gridSize: Int): Long = when (gridSize) {
+        2 -> 30L
         3 -> 90L
         4 -> 6 * 60L
         5 -> 15 * 60L
+        6 -> 25 * 60L
         else -> throw IllegalArgumentException("Ukuran grid tidak didukung: $gridSize")
     }
 }

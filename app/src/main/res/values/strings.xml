@@ -121,7 +121,9 @@
     <string name="delete_step2_confirm">Ya, hapus permanen</string>
     <string name="delete_step2_title">Yakin?</string>
     <string name="difficulty_easy">Mudah</string>
+    <string name="difficulty_expert">Ahli</string>
     <string name="difficulty_hard">Sulit</string>
+    <string name="difficulty_kids">Anak</string>
     <string name="difficulty_normal">Normal</string>
     <string name="duration_hm">%1$d j %2$d m</string>
     <string name="gallery_add_camera">Kamera</string>

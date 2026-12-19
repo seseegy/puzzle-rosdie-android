@@ -120,7 +120,9 @@
     <string name="delete_step2_confirm">Yes, delete permanently</string>
     <string name="delete_step2_title">Are you sure?</string>
     <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_expert">Expert</string>
     <string name="difficulty_hard">Hard</string>
+    <string name="difficulty_kids">Kids</string>
     <string name="difficulty_normal">Normal</string>
     <string name="duration_hm">%1$dh %2$dm</string>
     <string name="gallery_add_camera">Camera</string>
