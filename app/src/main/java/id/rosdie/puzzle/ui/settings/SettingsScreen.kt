@@ -134,6 +134,9 @@ fun SettingsScreen(
                 SwitchRow(AppIcons.Visibility, stringResource(R.string.settings_reference), stringResource(R.string.settings_reference_desc), s.showReference) { v ->
                     viewModel.update { it.copy(showReference = v) }
                 }
+                SwitchRow(AppIcons.VisibilityOff, stringResource(R.string.settings_zen), stringResource(R.string.settings_zen_desc), s.zenMode) { v ->
+                    viewModel.update { it.copy(zenMode = v) }
+                }
                 Label(stringResource(R.string.settings_animation))
                 SegmentedSelector(
                     options = AnimationSpeed.entries.toList(),

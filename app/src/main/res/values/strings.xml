@@ -256,6 +256,8 @@
     <string name="settings_privacy">Aplikasi ini tidak meminta izin internet atau media. Gambar dipilih lewat Photo Picker.</string>
     <string name="settings_reference">Panel acuan</string>
     <string name="settings_reference_desc">Tampilkan susunan target saat mulai bermain</string>
+    <string name="settings_zen">Mode Zen</string>
+    <string name="settings_zen_desc">Sembunyikan timer dan penghitung langkah selama bermain</string>
     <string name="settings_sound">Suara</string>
     <string name="settings_sound_haptics">Suara &amp; Getar</string>
     <string name="settings_theme">Tema</string>

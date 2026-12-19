@@ -229,7 +229,7 @@ fun GameScreen(
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(12.dp),
                     ) {
-                        Hud(state)
+                        Hud(state, zenMode = settings.zenMode)
                         if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty)
                         ControlDock(state, viewModel) { importer.pickFromGallery() }
                         if (state.showReference) ReferenceStrip(state, image) { peeking = it }
@@ -246,7 +246,7 @@ fun GameScreen(
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     val content = Modifier.widthIn(max = 560.dp).fillMaxWidth()
-                    Hud(state, content)
+                    Hud(state, content, settings.zenMode)
                     if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty, content)
                     boardArea(content)
                     ControlDock(state, viewModel, content) { importer.pickFromGallery() }
@@ -421,10 +421,19 @@ private fun GameTopBar(
  * yang sudah benar. Di mode tantangan, langkah/waktu diganti sisa dan berubah merah saat menipis.
  */
 @Composable
-private fun Hud(state: GameUiState, modifier: Modifier = Modifier) {
+private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Boolean = false) {
     val total = state.board.cellCount - 1
     val placed = placedCount(state.board)
     Column(modifier.fillMaxWidth()) {
+        if (zenMode) {
+            // Mode Zen: hanya kemajuan papan, tanpa timer dan penghitung langkah.
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
+                HudValue(stringResource(R.string.stat_placed), "$placed/$total · ${state.board.progressPercent}%")
+            }
+            Spacer(Modifier.height(8.dp))
+            ThinBar(placed / total.toFloat(), MaterialTheme.colorScheme.primary, Modifier.fillMaxWidth())
+            return@Column
+        }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             val remainingMoves = state.remainingMoves
             if (remainingMoves != null) {

@@ -27,6 +27,8 @@ data class AppSettings(
     val aiSpeedMs: Int = DEFAULT_AI_SPEED_MS,
     /** Fanfare + pola getar menang. */
     val winCelebration: Boolean = true,
+    /** Mode Zen: sembunyikan timer dan penghitung langkah selama bermain. */
+    val zenMode: Boolean = false,
 ) {
     companion object {
         const val MIN_AI_SPEED_MS = 50
