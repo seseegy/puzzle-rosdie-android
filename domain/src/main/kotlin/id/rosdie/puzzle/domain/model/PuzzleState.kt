@@ -29,6 +29,36 @@ class PuzzleState private constructor(
             return cells[cells.size - 1] == 0
         }
 
+    /** Jumlah tile bernomor yang sudah di posisi rumahnya. */
+    val correctCount: Int
+        get() {
+            var count = 0
+            for (i in 0 until cells.size - 1) if (cells[i] == i + 1) count++
+            return count
+        }
+
+    /** Kemajuan papan dalam persen (0..100) dari tile yang sudah benar. */
+    val progressPercent: Int
+        get() = if (cells.size <= 1) 100 else correctCount * 100 / (cells.size - 1)
+
+    /** Baris yang seluruh selnya sudah di posisi rumah (baris terakhir termasuk kotak kosong). */
+    fun completedRows(): List<Int> {
+        val rows = mutableListOf<Int>()
+        for (r in 0 until size) {
+            var complete = true
+            for (c in 0 until size) {
+                val i = r * size + c
+                val expected = if (i == cells.size - 1) 0 else i + 1
+                if (cells[i] != expected) {
+                    complete = false
+                    break
+                }
+            }
+            if (complete) rows.add(r)
+        }
+        return rows
+    }
+
     /** Menukar kotak kosong dengan sel [index] (harus bertetangga, dicek oleh engine). */
     internal fun swapBlankWith(index: Int): PuzzleState {
         val next = cells.copyOf()

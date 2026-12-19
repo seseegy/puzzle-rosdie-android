@@ -439,7 +439,7 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier) {
             } else {
                 HudValue(stringResource(R.string.stat_time), formatClock(state.elapsedMs))
             }
-            HudValue(stringResource(R.string.stat_placed), "$placed/$total", alignEnd = true)
+            HudValue(stringResource(R.string.stat_placed), "$placed/$total · ${state.board.progressPercent}%", alignEnd = true)
         }
         Spacer(Modifier.height(8.dp))
         ThinBar(placed / total.toFloat(), MaterialTheme.colorScheme.primary, Modifier.fillMaxWidth())

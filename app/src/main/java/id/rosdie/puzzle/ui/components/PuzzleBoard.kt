@@ -169,6 +169,15 @@ fun PuzzleBoard(
                     .fillMaxSize()
                     .drawBehind {
                         if (hidden) return@drawBehind
+                        // Baris selesai: strip cahaya lembut di belakang tile baris itu.
+                        for (r in board.completedRows()) {
+                            drawRoundRect(
+                                color = colors.primary.copy(alpha = 0.10f),
+                                topLeft = Offset(0f, r * cellPx),
+                                size = Size(size.width, cellPx),
+                                cornerRadius = CornerRadius(corner.toPx()),
+                            )
+                        }
                         // Kotak kosong: border putus-putus + titik penanda.
                         val o = offsetFor(board.blankIndex)
                         val inset = 2.dp.toPx()
