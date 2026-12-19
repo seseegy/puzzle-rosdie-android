@@ -6,6 +6,7 @@ import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
 import id.rosdie.puzzle.data.datastore.AppSettings
+import id.rosdie.puzzle.domain.model.MusicalFeedback
 import kotlinx.coroutines.flow.StateFlow
 
 /** Getar halus per gerakan, getar pendek saat tidak valid, pola khusus saat menang. */
@@ -62,6 +63,10 @@ class Haptics(context: Context, private val settings: StateFlow<AppSettings>) {
 /** Umpan balik permainan (bunyi + getar). Antarmuka agar ViewModel bisa diuji tanpa perangkat. */
 interface GameFeedback {
     fun move()
+
+    /** Langkah pemain dengan kemajuan papan, untuk nada klik musikal. */
+    fun moveProgress(correctCount: Int, totalTiles: Int) = move()
+
     fun invalid()
     fun aiStep()
     fun win()
@@ -83,6 +88,15 @@ class DeviceFeedback(
 ) : GameFeedback {
     override fun move() {
         sound.click(); haptics.move()
+    }
+
+    override fun moveProgress(correctCount: Int, totalTiles: Int) {
+        if (settings.value.musicalFeedback) {
+            sound.clickPitched(MusicalFeedback.rateFor(correctCount, totalTiles))
+        } else {
+            sound.click()
+        }
+        haptics.move()
     }
 
     override fun invalid() {

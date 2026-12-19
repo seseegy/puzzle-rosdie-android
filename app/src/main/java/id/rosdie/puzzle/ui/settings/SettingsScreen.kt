@@ -204,6 +204,9 @@ fun SettingsScreen(
                             )
                         },
                     )
+                    SwitchRow(AppIcons.Volume, stringResource(R.string.settings_musical), stringResource(R.string.settings_musical_desc), s.musicalFeedback) { v ->
+                        viewModel.update { it.copy(musicalFeedback = v) }
+                    }
                 }
                 SwitchRow(AppIcons.Vibration, stringResource(R.string.settings_haptics), null, s.hapticsEnabled) { v ->
                     viewModel.update { it.copy(hapticsEnabled = v) }

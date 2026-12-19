@@ -277,7 +277,7 @@ class GameViewModel(
             )
         }
         startClock()
-        feedback.move()
+        feedback.moveProgress(after.correctCount, after.cellCount - 1)
         afterMove()
     }
 

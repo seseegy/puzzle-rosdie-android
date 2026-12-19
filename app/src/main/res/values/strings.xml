@@ -271,6 +271,8 @@
     <string name="settings_haptic_strength">Intensitas getar</string>
     <string name="settings_haptics">Getar</string>
     <string name="settings_language">Bahasa</string>
+    <string name="settings_musical">Nada musikal</string>
+    <string name="settings_musical_desc">Nada klik naik seiring tile mencapai posisi benar</string>
     <string name="settings_licenses">Lisensi open source</string>
     <string name="settings_privacy">Aplikasi ini tidak meminta izin internet atau media. Gambar dipilih lewat Photo Picker.</string>
     <string name="settings_reference">Panel acuan</string>

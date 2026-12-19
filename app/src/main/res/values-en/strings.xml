@@ -270,6 +270,8 @@
     <string name="settings_haptic_strength">Vibration strength</string>
     <string name="settings_haptics">Vibration</string>
     <string name="settings_language">Language</string>
+    <string name="settings_musical">Musical pitch</string>
+    <string name="settings_musical_desc">The click pitch rises as more tiles reach home</string>
     <string name="settings_licenses">Open source licenses</string>
     <string name="settings_privacy">This app does not request internet or media permissions. Images are chosen with the Photo Picker.</string>
     <string name="settings_reference">Reference panel</string>

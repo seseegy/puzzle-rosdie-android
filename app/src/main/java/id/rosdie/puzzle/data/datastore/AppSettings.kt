@@ -31,6 +31,8 @@ data class AppSettings(
     val zenMode: Boolean = false,
     /** Mode Buta: sembunyikan angka tile setelah langkah pertama. */
     val blindMode: Boolean = false,
+    /** Nada klik naik mengikuti kemajuan papan (tangga pentatonik). */
+    val musicalFeedback: Boolean = true,
 ) {
     companion object {
         const val MIN_AI_SPEED_MS = 50

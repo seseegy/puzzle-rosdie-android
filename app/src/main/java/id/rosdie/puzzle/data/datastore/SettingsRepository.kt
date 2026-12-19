@@ -37,6 +37,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             prefs[CELEBRATION] = next.winCelebration
             prefs[ZEN] = next.zenMode
             prefs[BLIND] = next.blindMode
+            prefs[MUSICAL] = next.musicalFeedback
         }
     }
 
@@ -61,6 +62,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             winCelebration = this[CELEBRATION] ?: d.winCelebration,
             zenMode = this[ZEN] ?: d.zenMode,
             blindMode = this[BLIND] ?: d.blindMode,
+            musicalFeedback = this[MUSICAL] ?: d.musicalFeedback,
         )
     }
 
@@ -82,6 +84,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val CELEBRATION = booleanPreferencesKey("win_celebration")
         val ZEN = booleanPreferencesKey("zen_mode")
         val BLIND = booleanPreferencesKey("blind_mode")
+        val MUSICAL = booleanPreferencesKey("musical_feedback")
     }
 }
 

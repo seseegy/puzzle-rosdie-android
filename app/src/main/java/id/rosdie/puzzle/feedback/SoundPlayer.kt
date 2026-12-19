@@ -65,17 +65,27 @@ class SoundPlayer(
         force = true,
     )
 
+    /** Klik dengan nada mengikuti kemajuan papan (rate 1.0..2.0 dari MusicalFeedback). */
+    fun clickPitched(rate: Float) = play(
+        when (settings.value.clickSound) {
+            ClickSound.SOFT -> SoundSynth.Sound.CLICK_SOFT
+            ClickSound.WOOD -> SoundSynth.Sound.CLICK_WOOD
+            ClickSound.POP -> SoundSynth.Sound.CLICK_POP
+        },
+        rate = rate.coerceIn(0.5f, 2f),
+    )
+
     fun invalid() = play(SoundSynth.Sound.INVALID)
     fun aiStep() = play(SoundSynth.Sound.AI_STEP)
     fun win() = play(SoundSynth.Sound.WIN)
     fun lose() = play(SoundSynth.Sound.LOSE)
 
-    private fun play(sound: SoundSynth.Sound, force: Boolean = false) {
+    private fun play(sound: SoundSynth.Sound, force: Boolean = false, rate: Float = 1f) {
         val s = settings.value
         if (!s.soundEnabled && !force) return
         val id = synchronized(ids) { ids[sound] } ?: return
         if (synchronized(loaded) { id !in loaded }) return
         val v = s.soundVolume.coerceIn(0f, 1f)
-        pool.play(id, v, v, 1, 0, 1f)
+        pool.play(id, v, v, 1, 0, rate)
     }
 }
