@@ -28,6 +28,8 @@ import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.text.style.TextOverflow
 import id.rosdie.puzzle.domain.model.ChallengeRules
+import id.rosdie.puzzle.domain.model.StarForecast
+import id.rosdie.puzzle.domain.model.StarRating
 import id.rosdie.puzzle.domain.solver.PuzzleSolver
 import id.rosdie.puzzle.domain.solver.SolveMode
 import id.rosdie.puzzle.ui.components.ControlButton
@@ -37,6 +39,7 @@ import id.rosdie.puzzle.ui.components.SegmentedSelector
 import id.rosdie.puzzle.ui.components.ResultDialog
 import id.rosdie.puzzle.ui.components.ResultStat
 import id.rosdie.puzzle.ui.components.SectionCard
+import id.rosdie.puzzle.ui.components.StarRow
 import id.rosdie.puzzle.ui.components.Tone
 import id.rosdie.puzzle.ui.home.challengeName
 import androidx.compose.foundation.Image
@@ -452,6 +455,32 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
         }
         Spacer(Modifier.height(8.dp))
         ThinBar(placed / total.toFloat(), MaterialTheme.colorScheme.primary, Modifier.fillMaxWidth())
+        Spacer(Modifier.height(6.dp))
+        StarForecastRow(state)
+    }
+}
+
+/** Prakiraan bintang langsung: bintang terbaik yang masih bisa dicapai dari posisi ini. */
+@Composable
+private fun StarForecastRow(state: GameUiState) {
+    val (three, two) = StarRating.thresholdsFor(state.size)
+    val remaining = StarForecast.estimatedRemainingMoves(state.size, state.board.toList())
+    val forecast = StarForecast.forecastStars(state.moves, remaining, three, two)
+    val left = StarForecast.movesLeftForThreeStars(state.moves, remaining, three)
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Text(
+            stringResource(R.string.star_forecast),
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.width(8.dp))
+        StarRow(forecast, size = 16)
+        Spacer(Modifier.width(8.dp))
+        Text(
+            if (left >= 0) stringResource(R.string.star_forecast_spare, left) else stringResource(R.string.star_forecast_over, -left),
+            style = MaterialTheme.typography.labelMedium,
+            color = if (left >= 0) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.error,
+        )
     }
 }
 

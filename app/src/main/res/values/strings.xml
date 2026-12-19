@@ -275,6 +275,9 @@
     <string name="stat_seconds_per_move">Detik/langkah</string>
     <string name="stat_time">Waktu</string>
     <string name="stat_time_left">Sisa waktu</string>
+    <string name="star_forecast">Prakiraan bintang</string>
+    <string name="star_forecast_over">%1$d langkah melewati ritme 3 bintang</string>
+    <string name="star_forecast_spare">%1$d langkah tersisa untuk 3 bintang</string>
     <string name="stats_achievements">Pencapaian (%1$d/%2$d)</string>
     <string name="stats_avg_moves">Rata-rata langkah</string>
     <string name="stats_avg_time">Rata-rata waktu</string>
