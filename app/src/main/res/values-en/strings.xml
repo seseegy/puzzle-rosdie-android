@@ -9,6 +9,7 @@
     <string name="a11y_tile">Tile %1$d, row %2$d, column %3$d</string>
     <string name="a11y_tile_correct">In the correct position</string>
     <string name="a11y_week_chart">7-day chart: %1$s, %2$s</string>
+    <string name="a11y_heatmap">%1$s active, %2$s in 30 days</string>
     <string name="ach_challenge_win">Challenger</string>
     <string name="ach_challenge_win_desc">Win a Move Target or Time Race</string>
     <string name="ach_custom_image">Personal Gallery</string>
@@ -309,6 +310,9 @@
     <string name="stats_avg_time">Average time</string>
     <string name="stats_daily_calendar">Daily Puzzle calendar</string>
     <string name="stats_games_wins">Played / won</string>
+    <string name="stats_heatmap">Last 30 days</string>
+    <string name="stats_heatmap_less">Less</string>
+    <string name="stats_heatmap_more">More</string>
     <string name="stats_games_wins_value">%1$d / %2$d</string>
     <string name="stats_last7">Last 7 days</string>
     <string name="stats_legend_games">Played</string>

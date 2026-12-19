@@ -57,6 +57,7 @@ import id.rosdie.puzzle.data.repository.Achievement
 import id.rosdie.puzzle.data.repository.DateKeys
 import id.rosdie.puzzle.data.repository.DayActivity
 import id.rosdie.puzzle.data.repository.StatsSummary
+import id.rosdie.puzzle.domain.model.StatsHeatmap
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.BackTopBar
 import id.rosdie.puzzle.ui.components.formatDecimal
@@ -91,6 +92,7 @@ fun StatsScreen(onBack: () -> Unit, viewModel: StatsViewModel = viewModel(factor
                 if (stats.hasGames) {
                     PerGridCard(stats, m)
                     WeekChartCard(stats.last7Days, m)
+                    HeatmapCard(stats.last30Days, m)
                 }
                 CalendarCard(state, viewModel::shiftMonth, m)
             }
@@ -244,6 +246,78 @@ private fun WeekChartCard(days: List<DayActivity>, modifier: Modifier) {
             Spacer(Modifier.size(12.dp))
             Box(Modifier.size(10.dp).background(track, CircleShape))
             Text(" " + stringResource(R.string.stats_legend_games), style = MaterialTheme.typography.labelSmall)
+        }
+    }
+}
+
+/** Peta panas 30 hari: satu sel per hari, intensitas dari jumlah permainan. */
+@Composable
+private fun HeatmapCard(days: List<DayActivity>, modifier: Modifier) {
+    val gamesPerDay = days.map { it.games }
+    val levels = StatsHeatmap.levels(gamesPerDay)
+    val active = StatsHeatmap.activeDays(gamesPerDay)
+    val total = StatsHeatmap.totalGames(gamesPerDay)
+    val summary = stringResource(
+        R.string.a11y_heatmap,
+        pluralStringResource(R.plurals.days_count, active, active),
+        pluralStringResource(R.plurals.games_count, total, total),
+    )
+    StatCardShell(stringResource(R.string.stats_heatmap), modifier, AppIcons.Calendar, Tone.PRIMARY) {
+        if (total == 0) {
+            Text(stringResource(R.string.stats_no_week), color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
+            return@StatCardShell
+        }
+        val labels = stringArrayResource(R.array.days_short)
+        Row(Modifier.fillMaxWidth()) {
+            labels.forEach {
+                Text(it, Modifier.weight(1f), textAlign = TextAlign.Center, style = MaterialTheme.typography.labelSmall)
+            }
+        }
+        Spacer(Modifier.height(4.dp))
+        val primary = MaterialTheme.colorScheme.primary
+        val track = MaterialTheme.colorScheme.surfaceContainerHighest
+        val lead = if (days.isEmpty()) 0 else DateKeys.dayOfWeekMondayFirst(days.first().epochDay)
+        val cells = lead + days.size
+        val rows = (cells + 6) / 7
+        Column(Modifier.semantics { contentDescription = summary }) {
+            for (r in 0 until rows) {
+                Row(Modifier.fillMaxWidth()) {
+                    for (c in 0 until 7) {
+                        val index = r * 7 + c - lead
+                        Box(Modifier.weight(1f).aspectRatio(1f).padding(2.dp)) {
+                            if (index in days.indices) {
+                                val level = levels[index]
+                                val color = if (level == 0) track else primary.copy(alpha = 0.25f + 0.25f * (level - 1))
+                                Box(
+                                    Modifier
+                                        .fillMaxSize()
+                                        .background(color, androidx.compose.foundation.shape.RoundedCornerShape(6.dp))
+                                        .then(
+                                            if (index == days.lastIndex) {
+                                                Modifier.border(2.dp, MaterialTheme.colorScheme.onSurface, androidx.compose.foundation.shape.RoundedCornerShape(6.dp))
+                                            } else {
+                                                Modifier
+                                            },
+                                        ),
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        Spacer(Modifier.height(6.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(R.string.stats_heatmap_less), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Spacer(Modifier.size(6.dp))
+            for (level in 0..StatsHeatmap.MAX_LEVEL) {
+                val color = if (level == 0) track else primary.copy(alpha = 0.25f + 0.25f * (level - 1))
+                Box(Modifier.size(12.dp).background(color, androidx.compose.foundation.shape.RoundedCornerShape(3.dp)))
+                Spacer(Modifier.size(3.dp))
+            }
+            Text(stringResource(R.string.stats_heatmap_more), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Spacer(Modifier.weight(1f))
+            Text(summary, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }

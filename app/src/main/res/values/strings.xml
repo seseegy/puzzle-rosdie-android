@@ -10,6 +10,7 @@
     <string name="a11y_tile">Tile %1$d, baris %2$d, kolom %3$d</string>
     <string name="a11y_tile_correct">Sudah di posisi benar</string>
     <string name="a11y_week_chart">Grafik 7 hari: %1$s, %2$s</string>
+    <string name="a11y_heatmap">%1$s aktif, %2$s dalam 30 hari</string>
     <string name="ach_challenge_win">Penantang</string>
     <string name="ach_challenge_win_desc">Menangkan Target Langkah atau Lomba Waktu</string>
     <string name="ach_custom_image">Galeri Pribadi</string>
@@ -310,6 +311,9 @@
     <string name="stats_avg_time">Rata-rata waktu</string>
     <string name="stats_daily_calendar">Kalender Puzzle Harian</string>
     <string name="stats_games_wins">Main / menang</string>
+    <string name="stats_heatmap">30 hari terakhir</string>
+    <string name="stats_heatmap_less">Sedikit</string>
+    <string name="stats_heatmap_more">Banyak</string>
     <string name="stats_games_wins_value">%1$d / %2$d</string>
     <string name="stats_last7">7 hari terakhir</string>
     <string name="stats_legend_games">Dimainkan</string>

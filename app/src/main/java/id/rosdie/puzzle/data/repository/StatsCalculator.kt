@@ -20,6 +20,7 @@ data class StatsSummary(
     val totalWins: Int,
     val perGrid: List<GridStats>,
     val last7Days: List<DayActivity>,
+    val last30Days: List<DayActivity>,
     val dailyCompleted: Set<Int>,
     val currentStreak: Int,
     val bestStreak: Int,
@@ -57,6 +58,11 @@ object StatsCalculator {
             val list = byDay[day].orEmpty()
             DayActivity(day, list.size, list.count { it.outcome == GameOutcome.WON })
         }
+        val last30 = (29 downTo 0).map { back ->
+            val day = todayEpochDay - back
+            val list = byDay[day].orEmpty()
+            DayActivity(day, list.size, list.count { it.outcome == GameOutcome.WON })
+        }
         val daily = wins.mapNotNull { it.dailyDate }.toSet()
         val todayKey = DateKeys.keyFromEpochDay(todayEpochDay)
         val (current, best) = streaks(daily, todayEpochDay)
@@ -65,6 +71,7 @@ object StatsCalculator {
             totalWins = wins.size,
             perGrid = perGrid,
             last7Days = last7,
+            last30Days = last30,
             dailyCompleted = daily,
             currentStreak = current,
             bestStreak = best,
