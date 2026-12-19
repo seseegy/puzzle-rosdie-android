@@ -28,6 +28,7 @@ import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.model.Direction
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.GameOutcome
+import id.rosdie.puzzle.domain.model.PassAndPlay
 import id.rosdie.puzzle.domain.model.GameResult
 import id.rosdie.puzzle.domain.model.PuzzleState
 import id.rosdie.puzzle.domain.model.StarRating
@@ -127,19 +128,19 @@ class GameViewModel(
         val config = route.toConfig()
         val seedText = route.seedCode?.trim().orEmpty()
         if (seedText.isEmpty()) {
-            startNew(config)
+            startNew(config, passAndPlay = route.passAndPlay)
             return
         }
         val seed = SeedCode.parse(seedText)
         if (seed == null) {
-            startNew(config)
+            startNew(config, passAndPlay = route.passAndPlay)
             _state.update { it.copy(message = GameMessage.INVALID_SEED) }
         } else {
-            startNew(config, seed = seed)
+            startNew(config, seed = seed, passAndPlay = route.passAndPlay)
         }
     }
 
-    private fun startNew(requested: GameConfig, board: PuzzleState? = null, seed: Long? = null) {
+    private fun startNew(requested: GameConfig, board: PuzzleState? = null, seed: Long? = null, passAndPlay: Boolean = false) {
         cancelBackgroundWork()
         val config = if (requested.mode == GameMode.IMAGE && requested.imageId == null) {
             requested.copy(imageId = BuiltInImage.SUNSET.imageId)
@@ -170,6 +171,10 @@ class GameViewModel(
                 lossReason = null,
                 aiSummary = null,
                 seed = if (board != null) seed else usedSeed,
+                passAndPlay = passAndPlay,
+                currentPlayer = PassAndPlay.PLAYER_ONE,
+                player1Moves = 0,
+                player2Moves = 0,
             )
         }
         loadImage(config)
@@ -206,6 +211,10 @@ class GameViewModel(
                 lossReason = null,
                 aiSummary = null,
                 seed = null,
+                passAndPlay = false,
+                currentPlayer = PassAndPlay.PLAYER_ONE,
+                player1Moves = 0,
+                player2Moves = 0,
             )
         }
         if (status == GameStatus.PLAYING) startClock()
@@ -274,6 +283,11 @@ class GameViewModel(
                 status = GameStatus.PLAYING,
                 canUndo = true,
                 hint = HintUi.None,
+                player1Moves = if (it.passAndPlay && it.currentPlayer == PassAndPlay.PLAYER_ONE) it.player1Moves + dirs.size else it.player1Moves,
+                player2Moves = if (it.passAndPlay && it.currentPlayer == PassAndPlay.PLAYER_TWO) it.player2Moves + dirs.size else it.player2Moves,
+                // Giliran berganti setelah aksi; gerakan penyelesaian tidak mengganti giliran,
+                // jadi currentPlayer tetap pemenang.
+                currentPlayer = if (it.passAndPlay && !after.isSolved) PassAndPlay.nextPlayer(it.currentPlayer) else it.currentPlayer,
             )
         }
         startClock()
@@ -293,6 +307,9 @@ class GameViewModel(
                 moves = it.moves + entry.count,
                 canUndo = undoStack.isNotEmpty(),
                 hint = HintUi.None,
+                // Undo tidak mengganti giliran; langkah undo dibebankan ke pemain yang menekan undo.
+                player1Moves = if (it.passAndPlay && it.currentPlayer == PassAndPlay.PLAYER_ONE) it.player1Moves + entry.count else it.player1Moves,
+                player2Moves = if (it.passAndPlay && it.currentPlayer == PassAndPlay.PLAYER_TWO) it.player2Moves + entry.count else it.player2Moves,
             )
         }
         feedback.move()
@@ -329,6 +346,9 @@ class GameViewModel(
                 win = null,
                 lossReason = null,
                 aiSummary = null,
+                currentPlayer = PassAndPlay.PLAYER_ONE,
+                player1Moves = 0,
+                player2Moves = 0,
             )
         }
         persistScope.launch { games.clearSavedGame(sessionId) }
@@ -339,7 +359,7 @@ class GameViewModel(
         val s = _state.value
         if (s.config.isDaily) return
         abandonIfNeeded()
-        startNew(s.config)
+        startNew(s.config, passAndPlay = s.passAndPlay)
     }
 
     /** Mengganti kesulitan langsung membuat puzzle baru. */
@@ -347,13 +367,13 @@ class GameViewModel(
         val s = _state.value
         if (s.config.isDaily || s.size == size) return
         abandonIfNeeded()
-        startNew(s.config.copy(size = size))
+        startNew(s.config.copy(size = size), passAndPlay = s.passAndPlay)
         updateSettings { it.copy(difficulty = Difficulty.fromSize(size)) }
     }
 
     fun newGame(config: GameConfig) {
         abandonIfNeeded()
-        startNew(config.copy(dailyDate = null))
+        startNew(config.copy(dailyDate = null), passAndPlay = _state.value.passAndPlay)
     }
 
     fun togglePause() {
@@ -560,6 +580,9 @@ class GameViewModel(
                             newTimeRecord = comparison.newTimeRecord,
                             newAchievements = unlocked,
                             isDaily = result.dailyDate != null,
+                            winnerPlayer = if (s.passAndPlay) s.currentPlayer else null,
+                            player1Moves = s.player1Moves,
+                            player2Moves = s.player2Moves,
                         ),
                     )
                 }

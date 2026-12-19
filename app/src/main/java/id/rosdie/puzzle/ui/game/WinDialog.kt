@@ -48,6 +48,19 @@ fun WinDialog(
         celebrate = celebrate,
     ) {
         StarRow(win.stars, size = 44)
+        if (win.winnerPlayer != null) {
+            Spacer(Modifier.height(10.dp))
+            Text(
+                stringResource(R.string.pass_winner, win.winnerPlayer),
+                style = MaterialTheme.typography.titleMedium,
+                textAlign = TextAlign.Center,
+            )
+            Spacer(Modifier.height(8.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                ResultStat(stringResource(R.string.player_label, 1), win.player1Moves.toString(), Modifier.weight(1f))
+                ResultStat(stringResource(R.string.player_label, 2), win.player2Moves.toString(), Modifier.weight(1f))
+            }
+        }
         Spacer(Modifier.height(16.dp))
         val none = stringResource(R.string.value_none)
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {

@@ -228,6 +228,9 @@
     <string name="nav_stats">Stats &amp; Achievements</string>
     <string name="nav_stats_sub">Achievements %1$d/%2$d</string>
     <string name="no_games_yet">No games yet</string>
+    <string name="pass_score">Player 1: %1$d · Player 2: %2$d</string>
+    <string name="pass_turn">Player %1$d to move</string>
+    <string name="pass_winner">Player %1$d wins!</string>
     <string name="paused_body">The board is hidden while paused. The timer is stopped.</string>
     <string name="paused_title">Paused</string>
     <string name="phase_analyzing">Analyzing puzzle</string>
@@ -292,7 +295,10 @@
     <string name="settings_volume">Volume</string>
     <string name="setup_challenge">Game type</string>
     <string name="setup_difficulty">Difficulty</string>
+    <string name="player_label">Player %1$d</string>
     <string name="setup_mode">Mode</string>
+    <string name="setup_pass_and_play">Two players</string>
+    <string name="setup_pass_and_play_desc">Two players take turns sliding tiles on the same board. The player who solves the puzzle wins.</string>
     <string name="setup_title">New puzzle</string>
     <string name="share_text">I solved Puzzle Rosdie %1$s in %2$s and %3$s!</string>
     <string name="stat_moves">Moves</string>

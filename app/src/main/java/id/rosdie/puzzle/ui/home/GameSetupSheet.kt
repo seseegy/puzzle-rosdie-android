@@ -31,6 +31,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
@@ -92,6 +93,7 @@ fun GameSetupSheet(
     var size by remember { mutableIntStateOf(initial.size) }
     var challenge by remember { mutableStateOf(initial.challenge) }
     var seedText by remember { mutableStateOf("") }
+    var passAndPlay by remember { mutableStateOf(false) }
     val seedValid = seedText.isBlank() || SeedCode.isValid(seedText)
     val custom by container.images.customImages.collectAsStateWithLifecycle(emptyList())
     val importer = rememberImageImport(container) { img ->
@@ -185,6 +187,19 @@ fun GameSetupSheet(
             }
 
             Spacer(Modifier.height(20.dp))
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(stringResource(R.string.setup_pass_and_play), style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        stringResource(R.string.setup_pass_and_play_desc),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Switch(checked = passAndPlay, onCheckedChange = { passAndPlay = it })
+            }
+
+            Spacer(Modifier.height(20.dp))
             Label(stringResource(R.string.seed_entry_label))
             OutlinedTextField(
                 value = seedText,
@@ -207,6 +222,7 @@ fun GameSetupSheet(
                         GameRoute.newGame(
                             GameConfig(size, mode, imageId.takeIf { mode == GameMode.IMAGE }, challenge, null),
                             seedCode = seedText.trim().takeIf { it.isNotEmpty() },
+                            passAndPlay = passAndPlay,
                         ),
                     )
                 },

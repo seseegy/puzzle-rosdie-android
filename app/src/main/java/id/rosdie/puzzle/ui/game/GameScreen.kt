@@ -462,6 +462,10 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
             }
             Spacer(Modifier.height(8.dp))
             ThinBar(placed / total.toFloat(), MaterialTheme.colorScheme.primary, Modifier.fillMaxWidth())
+            if (state.passAndPlay) {
+                Spacer(Modifier.height(6.dp))
+                PassAndPlayRow(state)
+            }
             return@Column
         }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
@@ -492,6 +496,24 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
+        if (state.passAndPlay) {
+            Spacer(Modifier.height(4.dp))
+            PassAndPlayRow(state)
+        }
+    }
+}
+
+/** Giliran dan langkah tiap pemain pada mode dua pemain. */
+@Composable
+private fun PassAndPlayRow(state: GameUiState) {
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Tag(stringResource(R.string.pass_turn, state.currentPlayer))
+        Spacer(Modifier.width(8.dp))
+        Text(
+            stringResource(R.string.pass_score, state.player1Moves, state.player2Moves),
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
     }
 }
 

@@ -229,6 +229,9 @@
     <string name="nav_stats">Statistik &amp; Pencapaian</string>
     <string name="nav_stats_sub">Pencapaian %1$d/%2$d</string>
     <string name="no_games_yet">Belum ada permainan</string>
+    <string name="pass_score">Pemain 1: %1$d · Pemain 2: %2$d</string>
+    <string name="pass_turn">Giliran Pemain %1$d</string>
+    <string name="pass_winner">Pemain %1$d menang!</string>
     <string name="paused_body">Papan disembunyikan selama jeda. Timer berhenti.</string>
     <string name="paused_title">Jeda</string>
     <string name="phase_analyzing">Menganalisis puzzle</string>
@@ -293,7 +296,10 @@
     <string name="settings_volume">Volume</string>
     <string name="setup_challenge">Jenis permainan</string>
     <string name="setup_difficulty">Kesulitan</string>
+    <string name="player_label">Pemain %1$d</string>
     <string name="setup_mode">Mode</string>
+    <string name="setup_pass_and_play">Dua pemain</string>
+    <string name="setup_pass_and_play_desc">Dua pemain bergantian menggeser tile di papan yang sama. Pemain yang menyelesaikan puzzle menang.</string>
     <string name="setup_title">Puzzle baru</string>
     <string name="share_text">Aku menyelesaikan Puzzle Rosdie %1$s dalam %2$s dan %3$s!</string>
     <string name="stat_moves">Langkah</string>

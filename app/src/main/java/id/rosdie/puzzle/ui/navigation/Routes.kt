@@ -22,6 +22,8 @@ data class GameRoute(
     val challenge: String = ChallengeType.NORMAL.name,
     /** Kode seed dari SeedCode untuk acakan yang sama persis, null untuk acakan bebas. */
     val seedCode: String? = null,
+    /** Dua pemain bergantian di satu papan. */
+    val passAndPlay: Boolean = false,
 ) {
     fun toConfig(): GameConfig = GameConfig(
         size = size,
@@ -32,12 +34,13 @@ data class GameRoute(
     )
 
     companion object {
-        fun newGame(config: GameConfig, seedCode: String? = null) = GameRoute(
+        fun newGame(config: GameConfig, seedCode: String? = null, passAndPlay: Boolean = false) = GameRoute(
             size = config.size,
             mode = config.mode.name,
             imageId = config.imageId,
             challenge = config.challenge.name,
             seedCode = seedCode,
+            passAndPlay = passAndPlay,
         )
     }
 }

@@ -56,6 +56,10 @@ data class WinSummary(
     val newTimeRecord: Boolean,
     val newAchievements: List<Achievement>,
     val isDaily: Boolean,
+    /** Pemenang mode dua pemain (1 atau 2), null untuk permainan biasa. */
+    val winnerPlayer: Int? = null,
+    val player1Moves: Int = 0,
+    val player2Moves: Int = 0,
 ) {
     val movesPerMinute: Double? get() = if (timeMs >= 1000) moves / (timeMs / 60_000.0) else null
     val secondsPerMove: Double? get() = if (moves > 0) timeMs / 1000.0 / moves else null
@@ -88,6 +92,11 @@ data class GameUiState(
     val message: GameMessage? = null,
     /** Seed acakan papan ini untuk kode seed yang bisa dibagikan. Null pada permainan pulihan. */
     val seed: Long? = null,
+    /** Dua pemain bergantian: giliran dan langkah tiap pemain. */
+    val passAndPlay: Boolean = false,
+    val currentPlayer: Int = 1,
+    val player1Moves: Int = 0,
+    val player2Moves: Int = 0,
 ) {
     val size: Int get() = config.size
 
