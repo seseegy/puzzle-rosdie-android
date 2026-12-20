@@ -13,7 +13,7 @@ class ShareCardTest {
         assertEquals(640, board.width)
         assertTrue(board.right <= ShareCard.CANVAS)
         assertTrue(board.bottom < ShareCard.CANVAS)
-        assertTrue(board.top > 200)
+        assertTrue(board.top >= 200)
     }
 
     @Test

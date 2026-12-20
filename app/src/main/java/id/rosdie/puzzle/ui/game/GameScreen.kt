@@ -688,7 +688,6 @@ private fun StarForecastRow(state: GameUiState) {
     }
 }
 
-@Composable
 /** Baris balapan hantu: papan mini hantu dan kemajuannya. */
 @Composable
 private fun GhostRow(state: GameUiState, tileTheme: TileTheme) {
@@ -744,6 +743,7 @@ private fun GhostMiniBoard(tiles: List<Int>, size: Int, tileTheme: TileTheme, mo
     }
 }
 
+@Composable
 private fun HudValue(label: String, value: String, warning: Boolean = false, alignEnd: Boolean = false) {
     val c = MaterialTheme.colorScheme
     Column(

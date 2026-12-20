@@ -416,7 +416,7 @@ class GameViewModel(
         _state.update {
             it.copy(
                 board = after,
-                history = (it.history + after.toList()).takeLast(MAX_HISTORY),
+                history = (it.history + listOf(after.toList())).takeLast(MAX_HISTORY),
                 moves = it.moves + dirs.size,
                 status = GameStatus.PLAYING,
                 canUndo = true,
@@ -444,7 +444,7 @@ class GameViewModel(
         _state.update {
             it.copy(
                 board = PuzzleState.of(it.size, entry.tiles),
-                history = (it.history + entry.tiles).takeLast(MAX_HISTORY),
+                history = (it.history + listOf(entry.tiles)).takeLast(MAX_HISTORY),
                 moves = it.moves + entry.count,
                 canUndo = undoStack.isNotEmpty(),
                 hint = HintUi.None,
@@ -798,7 +798,7 @@ class GameViewModel(
             _state.update { st ->
                 st.copy(
                     board = next,
-                    history = (st.history + next.toList()).takeLast(MAX_HISTORY),
+                    history = (st.history + listOf(next.toList())).takeLast(MAX_HISTORY),
                     ai = (st.ai as? AiUi.Executing)?.copy(done = i + 1) ?: st.ai,
                 )
             }
