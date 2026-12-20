@@ -316,6 +316,13 @@
     <string name="home_weekly_none">Belum ada rekor minggu ini</string>
     <string name="weekly_hud">Tantangan Mingguan: selesaikan dengan langkah sesedikit mungkin</string>
     <string name="weekly_hud_best">Tantangan Mingguan · rekor kamu %1$d langkah</string>
+    <string name="replay_exit">Keluar dari putar ulang</string>
+    <string name="replay_frame">Bingkai %1$d dari %2$d</string>
+    <string name="replay_next">Berikutnya</string>
+    <string name="replay_pause">Jeda</string>
+    <string name="replay_play">Putar</string>
+    <string name="replay_prev">Sebelumnya</string>
+    <string name="replay_title">Putar ulang permainan</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>

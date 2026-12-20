@@ -125,6 +125,7 @@ import id.rosdie.puzzle.data.repository.DateKeys
 import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.PuzzleState
+import id.rosdie.puzzle.domain.model.Replay
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.PuzzleBoard
 import id.rosdie.puzzle.ui.components.cappedFontSize
@@ -293,6 +294,7 @@ fun GameScreen(
                         if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty)
                         ControlDock(state, viewModel) { importer.pickFromGallery() }
                         if (state.undoDepth > 0 && !state.isFinished) UndoTimelineCard(state, viewModel)
+                        if (state.isFinished && state.history.size > 1) ReplayCard(state, viewModel)
                         if (state.showReference) ReferenceStrip(state, image, tileTheme = settings.tileTheme) { peeking = it }
                         AiCard(state, viewModel)
                         SeedCard(state, ::shareSeed)
@@ -314,6 +316,7 @@ fun GameScreen(
                     boardArea(content)
                     ControlDock(state, viewModel, content) { importer.pickFromGallery() }
                     if (state.undoDepth > 0 && !state.isFinished) UndoTimelineCard(state, viewModel, content)
+                    if (state.isFinished && state.history.size > 1) ReplayCard(state, viewModel, content)
                     if (state.showReference) ReferenceStrip(state, image, content, settings.tileTheme) { peeking = it }
                     AiCard(state, viewModel, content)
                     SeedCard(state, ::shareSeed, content)
@@ -666,10 +669,15 @@ private fun BoardArea(
     modifier: Modifier,
 ) {
     Box(modifier, contentAlignment = Alignment.Center) {
+        val displayBoard = if (state.replayIndex >= 0 && state.replayIndex < state.history.size) {
+            PuzzleState.of(state.size, state.history[state.replayIndex])
+        } else {
+            state.board
+        }
         PuzzleBoard(
-            board = state.board,
+            board = displayBoard,
             image = if (state.config.mode == GameMode.IMAGE) image else null,
-            interactive = state.interactive && !peeking,
+            interactive = state.interactive && !peeking && state.replayIndex < 0,
             hidden = state.status == GameStatus.PAUSED,
             hintIndex = (state.hint as? HintUi.Tile)?.index,
             stiffnessFactor = stiffness,
@@ -732,6 +740,61 @@ private fun DifficultySelector(state: GameUiState, onSelect: (Int) -> Unit, modi
         sublabel = { stringResource(R.string.grid_label, it, it) },
         modifier = modifier,
     )
+}
+
+/** Putar ulang permainan yang sudah selesai, bingkai demi bingkai. */
+@Composable
+private fun ReplayCard(state: GameUiState, vm: GameViewModel, modifier: Modifier = Modifier) {
+    val frames = state.history.size
+    val index = if (state.replayIndex < 0) frames - 1 else state.replayIndex
+    LaunchedEffect(state.replayPlaying, state.replayIndex) {
+        if (state.replayPlaying) {
+            kotlinx.coroutines.delay(450)
+            vm.replayStep(1)
+        }
+    }
+    SectionCard(title = stringResource(R.string.replay_title), modifier = modifier.fillMaxWidth()) {
+        Text(
+            stringResource(R.string.replay_frame, index + 1, frames),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Slider(
+            value = Replay.progress(index, frames),
+            onValueChange = { vm.setReplayIndex(Replay.indexForProgress(it, frames)) },
+            valueRange = 0f..1f,
+            modifier = Modifier.fillMaxWidth(),
+        )
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            SecondaryButton(
+                stringResource(R.string.replay_prev),
+                onClick = { vm.replayStep(-1) },
+                modifier = Modifier.weight(1f),
+                icon = AppIcons.ChevronLeft,
+            )
+            SecondaryButton(
+                stringResource(if (state.replayPlaying) R.string.replay_pause else R.string.replay_play),
+                onClick = { vm.setReplayPlaying(!state.replayPlaying) },
+                modifier = Modifier.weight(1f),
+                icon = if (state.replayPlaying) AppIcons.Pause else AppIcons.Play,
+            )
+            SecondaryButton(
+                stringResource(R.string.replay_next),
+                onClick = { vm.replayStep(1) },
+                modifier = Modifier.weight(1f),
+                icon = AppIcons.ChevronRight,
+            )
+        }
+        if (state.replayIndex >= 0) {
+            Spacer(Modifier.height(8.dp))
+            SecondaryButton(
+                stringResource(R.string.replay_exit),
+                onClick = vm::exitReplay,
+                modifier = Modifier.fillMaxWidth(),
+                icon = AppIcons.Close,
+            )
+        }
+    }
 }
 
 /** Linimasa urung: geser untuk memilih berapa langkah urung, lalu terapkan. */

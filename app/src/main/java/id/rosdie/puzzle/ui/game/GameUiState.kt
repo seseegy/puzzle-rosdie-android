@@ -101,6 +101,10 @@ data class GameUiState(
     /** Tantangan Mingguan: aktif dan rekor langkah minggu ini (0 = belum ada). */
     val weekly: Boolean = false,
     val weeklyBestMoves: Int = 0,
+    /** Putar ulang: riwayat papan dan bingkai aktif (-1 = tidak memutar ulang). */
+    val history: List<List<Int>> = emptyList(),
+    val replayIndex: Int = -1,
+    val replayPlaying: Boolean = false,
     val hint: HintUi = HintUi.None,
     val ai: AiUi = AiUi.Idle,
     val aiSpeedMs: Int = 300,

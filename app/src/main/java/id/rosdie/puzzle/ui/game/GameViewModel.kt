@@ -32,6 +32,7 @@ import id.rosdie.puzzle.domain.model.GameOutcome
 import id.rosdie.puzzle.domain.model.PassAndPlay
 import id.rosdie.puzzle.domain.model.DailyArchive
 import id.rosdie.puzzle.domain.model.Marathon
+import id.rosdie.puzzle.domain.model.Replay
 import id.rosdie.puzzle.domain.model.RowDrills
 import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.WeeklyChallenge
@@ -257,6 +258,9 @@ class GameViewModel(
                 marathonTimeMs = marathonTimeMs,
                 weekly = weekly,
                 weeklyBestMoves = weeklyBestMoves,
+                history = listOf(start.toList()),
+                replayIndex = -1,
+                replayPlaying = false,
                 undoDepth = 0,
                 undoBoards = emptyList(),
             )
@@ -312,6 +316,9 @@ class GameViewModel(
                 marathonTimeMs = 0,
                 weekly = false,
                 weeklyBestMoves = 0,
+                history = listOf(saved.board.toList()),
+                replayIndex = -1,
+                replayPlaying = false,
                 undoDepth = undoStack.size,
                 undoBoards = undoBoards(),
             )
@@ -378,6 +385,7 @@ class GameViewModel(
         _state.update {
             it.copy(
                 board = after,
+                history = (it.history + after.toList()).takeLast(MAX_HISTORY),
                 moves = it.moves + dirs.size,
                 status = GameStatus.PLAYING,
                 canUndo = true,
@@ -405,6 +413,7 @@ class GameViewModel(
         _state.update {
             it.copy(
                 board = PuzzleState.of(it.size, entry.tiles),
+                history = (it.history + entry.tiles).takeLast(MAX_HISTORY),
                 moves = it.moves + entry.count,
                 canUndo = undoStack.isNotEmpty(),
                 hint = HintUi.None,
@@ -425,6 +434,30 @@ class GameViewModel(
     /** Urung beberapa langkah sekaligus dari linimasa. Hitungan langkah tetap bertambah. */
     fun undoTo(stepsBack: Int) {
         repeat(stepsBack.coerceIn(0, undoStack.size)) { undo() }
+    }
+
+    // ---------- Putar ulang ----------
+
+    fun setReplayIndex(index: Int) {
+        _state.update { it.copy(replayIndex = Replay.clampIndex(index, it.history.size), replayPlaying = false) }
+    }
+
+    fun replayStep(delta: Int) {
+        _state.update {
+            val next = Replay.step(if (it.replayIndex < 0) it.history.size - 1 else it.replayIndex, delta, it.history.size)
+            it.copy(replayIndex = next, replayPlaying = it.replayPlaying && !Replay.isAtEnd(next, it.history.size))
+        }
+    }
+
+    fun setReplayPlaying(playing: Boolean) {
+        _state.update {
+            val start = if (playing && Replay.isAtEnd(it.replayIndex, it.history.size)) 0 else it.replayIndex
+            it.copy(replayIndex = if (it.replayIndex < 0) 0 else start, replayPlaying = playing)
+        }
+    }
+
+    fun exitReplay() {
+        _state.update { it.copy(replayIndex = -1, replayPlaying = false) }
     }
 
     /** Mulai latihan baris: baris di atas target sudah selesai. Latihan tidak mencatat hasil. */
@@ -495,6 +528,9 @@ class GameViewModel(
         _state.update {
             it.copy(
                 board = it.initial,
+                history = listOf(it.initial.toList()),
+                replayIndex = -1,
+                replayPlaying = false,
                 drillDone = false,
                 moves = 0,
                 elapsedMs = 0,
@@ -687,7 +723,11 @@ class GameViewModel(
             aiPaused.first { !it }
             val next = PuzzleEngine.move(_state.value.board, d) ?: break
             _state.update { st ->
-                st.copy(board = next, ai = (st.ai as? AiUi.Executing)?.copy(done = i + 1) ?: st.ai)
+                st.copy(
+                    board = next,
+                    history = (st.history + next.toList()).takeLast(MAX_HISTORY),
+                    ai = (st.ai as? AiUi.Executing)?.copy(done = i + 1) ?: st.ai,
+                )
             }
             feedback.aiStep()
             delay(_state.value.aiSpeedMs.toLong())
@@ -918,6 +958,7 @@ class GameViewModel(
 
     companion object {
         const val MAX_UNDO = 50
+        const val MAX_HISTORY = 1000
         private const val TICK_MS = 200L
         private const val SAVE_DEBOUNCE_MS = 1_000L
         private val secureRandom = SecureRandom()

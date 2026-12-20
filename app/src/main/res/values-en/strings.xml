@@ -315,6 +315,13 @@
     <string name="home_weekly_none">No best yet this week</string>
     <string name="weekly_hud">Weekly Challenge: solve it in as few moves as you can</string>
     <string name="weekly_hud_best">Weekly Challenge · your best is %1$d moves</string>
+    <string name="replay_exit">Exit replay</string>
+    <string name="replay_frame">Frame %1$d of %2$d</string>
+    <string name="replay_next">Next</string>
+    <string name="replay_pause">Pause</string>
+    <string name="replay_play">Play</string>
+    <string name="replay_prev">Previous</string>
+    <string name="replay_title">Game replay</string>
     <string name="haptic_punchy">Punchy</string>
     <string name="haptic_soft">Soft</string>
     <string name="haptic_standard">Standard</string>
