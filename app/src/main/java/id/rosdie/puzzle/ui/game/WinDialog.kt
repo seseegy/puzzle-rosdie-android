@@ -38,6 +38,7 @@ fun WinDialog(
     onRetry: () -> Unit,
     onShare: () -> Unit,
     onHome: () -> Unit,
+    onShareCard: () -> Unit = {},
 ) {
     ResultDialog(
         icon = AppIcons.Trophy,
@@ -97,6 +98,8 @@ fun WinDialog(
             SecondaryButton(stringResource(R.string.action_retry), onRetry, Modifier.weight(1f), icon = AppIcons.Reset)
             SecondaryButton(stringResource(R.string.action_share), onShare, Modifier.weight(1f), icon = AppIcons.Share)
         }
+        Spacer(Modifier.height(8.dp))
+        SecondaryButton(stringResource(R.string.action_share_card), onShareCard, Modifier.fillMaxWidth(), icon = AppIcons.Image)
         Spacer(Modifier.height(8.dp))
         SecondaryButton(stringResource(R.string.action_home), onHome, Modifier.fillMaxWidth(), icon = AppIcons.Home)
     }

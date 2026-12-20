@@ -330,6 +330,9 @@
     <string name="benchmark_run">Ukur solver</string>
     <string name="benchmark_running">Mengukur… sampel %1$d dari 3</string>
     <string name="benchmark_title">Benchmark solver</string>
+    <string name="action_share_card">Bagikan kartu gambar</string>
+    <string name="share_card_footer">Puzzle Rosdie · Android</string>
+    <string name="share_card_title">Puzzle Rosdie</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>

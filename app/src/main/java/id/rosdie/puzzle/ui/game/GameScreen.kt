@@ -126,6 +126,8 @@ import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.PuzzleState
 import id.rosdie.puzzle.domain.model.Replay
+import androidx.compose.ui.graphics.asAndroidBitmap
+import id.rosdie.puzzle.domain.model.ShareCard
 import id.rosdie.puzzle.domain.model.SolverBenchmark
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.PuzzleBoard
@@ -190,6 +192,37 @@ fun GameScreen(
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(Intent.EXTRA_TEXT, text)
+        }
+        context.startActivity(Intent.createChooser(send, shareTitle))
+    }
+
+    val cardTitle = stringResource(R.string.share_card_title)
+    val cardFooter = stringResource(R.string.share_card_footer)
+    val movesLabel = stringResource(R.string.stat_moves)
+    val timeLabel = stringResource(R.string.stat_time)
+    fun shareCard() {
+        val win = state.win ?: return
+        val androidImage = if (state.config.mode == GameMode.IMAGE) image?.asAndroidBitmap() else null
+        val file = ShareCardRenderer.render(
+            context = context,
+            tiles = state.board.toList(),
+            size = state.size,
+            tileTheme = settings.tileTheme,
+            image = androidImage,
+            title = cardTitle,
+            subtitle = "${state.size}×${state.size} · ${ShareCard.starLine(win.stars)}",
+            statLines = listOf(
+                ShareCard.statLine(movesLabel, win.moves.toString()),
+                ShareCard.statLine(timeLabel, formatClock(win.timeMs)),
+            ),
+            footer = cardFooter,
+        )
+        val uri = androidx.core.content.FileProvider.getUriForFile(context, "${context.packageName}.fileprovider", file)
+        val send = Intent(Intent.ACTION_SEND).apply {
+            type = "image/png"
+            putExtra(Intent.EXTRA_STREAM, uri)
+            putExtra(Intent.EXTRA_TEXT, shareText)
+            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         }
         context.startActivity(Intent.createChooser(send, shareTitle))
     }
@@ -348,6 +381,7 @@ fun GameScreen(
             onRetry = viewModel::reset,
             onShare = ::share,
             onHome = onHome,
+            onShareCard = ::shareCard,
         )
     }
 

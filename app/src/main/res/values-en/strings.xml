@@ -329,6 +329,9 @@
     <string name="benchmark_run">Measure solver</string>
     <string name="benchmark_running">Measuring… sample %1$d of 3</string>
     <string name="benchmark_title">Solver benchmark</string>
+    <string name="action_share_card">Share image card</string>
+    <string name="share_card_footer">Puzzle Rosdie · Android</string>
+    <string name="share_card_title">Puzzle Rosdie</string>
     <string name="haptic_punchy">Punchy</string>
     <string name="haptic_soft">Soft</string>
     <string name="haptic_standard">Standard</string>
