@@ -35,6 +35,7 @@ import id.rosdie.puzzle.domain.model.StarRating
 import id.rosdie.puzzle.domain.model.TileTheme
 import id.rosdie.puzzle.domain.model.TileThemes
 import id.rosdie.puzzle.domain.model.ChallengeType
+import id.rosdie.puzzle.domain.model.RowDrills
 import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.UndoTimeline
 import id.rosdie.puzzle.domain.solver.PuzzleSolver
@@ -346,6 +347,26 @@ fun GameScreen(
         )
     }
 
+    if (state.drillDone) {
+        val nextRow = RowDrills.nextRow(state.drillRow, state.size)
+        ResultDialog(
+            icon = AppIcons.Check,
+            iconTint = MaterialTheme.colorScheme.onPrimaryContainer,
+            iconBackground = MaterialTheme.colorScheme.primaryContainer,
+            title = stringResource(R.string.drill_done_title, state.drillRow + 1),
+            subtitle = stringResource(R.string.drill_done_body, state.moves, formatClock(state.elapsedMs)),
+        ) {
+            if (nextRow != null) {
+                PrimaryButton(stringResource(R.string.drill_next, nextRow + 1), AppIcons.Play, viewModel::nextDrill, Modifier.fillMaxWidth())
+                Spacer(Modifier.height(8.dp))
+            }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                SecondaryButton(stringResource(R.string.drill_replay), viewModel::replayDrill, Modifier.weight(1f), icon = AppIcons.Reset)
+                SecondaryButton(stringResource(R.string.action_home), onHome, Modifier.weight(1f), icon = AppIcons.Home)
+            }
+        }
+    }
+
     if (state.status == GameStatus.LOST) {
         ResultDialog(
             icon = AppIcons.Timer,
@@ -535,6 +556,14 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
             Spacer(Modifier.height(4.dp))
             PassAndPlayRow(state)
         }
+        if (state.drillRow >= 0) {
+            Spacer(Modifier.height(4.dp))
+            Text(
+                stringResource(R.string.drill_hud, state.drillRow + 1),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
         if (state.config.challenge == ChallengeType.SURVIVAL) {
             Spacer(Modifier.height(4.dp))
             Text(
@@ -683,8 +712,6 @@ private fun DifficultySelector(state: GameUiState, onSelect: (Int) -> Unit, modi
     )
 }
 
-/** Dock kontrol: semua aksi papan dalam satu permukaan membulat. */
-@Composable
 /** Linimasa urung: geser untuk memilih berapa langkah urung, lalu terapkan. */
 @Composable
 private fun UndoTimelineCard(state: GameUiState, vm: GameViewModel, modifier: Modifier = Modifier) {
@@ -692,19 +719,13 @@ private fun UndoTimelineCard(state: GameUiState, vm: GameViewModel, modifier: Mo
     val stepsBack = UndoTimeline.stepsBack(slider, state.undoDepth)
     val target = state.undoBoards.getOrNull(stepsBack - 1)
     val delta = if (target != null) UndoTimeline.boardDelta(state.board.toList(), target) else 0
-    SectionCard(modifier) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Icon(AppIcons.Undo, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(20.dp))
-            Spacer(Modifier.width(8.dp))
-            Text(stringResource(R.string.timeline_title), style = MaterialTheme.typography.titleSmall)
-            Spacer(Modifier.weight(1f))
-            Text(
-                if (stepsBack == 0) stringResource(R.string.timeline_now)
-                else stringResource(R.string.timeline_back, stepsBack, delta),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
+    SectionCard(title = stringResource(R.string.timeline_title), modifier = modifier.fillMaxWidth()) {
+        Text(
+            if (stepsBack == 0) stringResource(R.string.timeline_now)
+            else stringResource(R.string.timeline_back, stepsBack, delta),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
         Slider(
             value = slider,
             onValueChange = { slider = it },
@@ -721,6 +742,8 @@ private fun UndoTimelineCard(state: GameUiState, vm: GameViewModel, modifier: Mo
     }
 }
 
+/** Dock kontrol: semua aksi papan dalam satu permukaan membulat. */
+@Composable
 private fun ControlDock(state: GameUiState, vm: GameViewModel, modifier: Modifier = Modifier, onUpload: () -> Unit) {
     val paused = state.status == GameStatus.PAUSED
     val playing = state.status == GameStatus.PLAYING || state.status == GameStatus.READY

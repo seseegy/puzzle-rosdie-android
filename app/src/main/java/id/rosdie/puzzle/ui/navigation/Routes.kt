@@ -26,6 +26,8 @@ data class GameRoute(
     val passAndPlay: Boolean = false,
     /** Kode tantangan dari ChallengeCode: papan persis plus target langkah. */
     val challengeCode: String? = null,
+    /** Baris latihan RowDrills, -1 untuk permainan biasa. */
+    val drillRow: Int = -1,
 ) {
     fun toConfig(): GameConfig = GameConfig(
         size = size,
@@ -36,7 +38,7 @@ data class GameRoute(
     )
 
     companion object {
-        fun newGame(config: GameConfig, seedCode: String? = null, passAndPlay: Boolean = false, challengeCode: String? = null) = GameRoute(
+        fun newGame(config: GameConfig, seedCode: String? = null, passAndPlay: Boolean = false, challengeCode: String? = null, drillRow: Int = -1) = GameRoute(
             size = config.size,
             mode = config.mode.name,
             imageId = config.imageId,
@@ -44,6 +46,7 @@ data class GameRoute(
             seedCode = seedCode,
             passAndPlay = passAndPlay,
             challengeCode = challengeCode,
+            drillRow = drillRow,
         )
     }
 }

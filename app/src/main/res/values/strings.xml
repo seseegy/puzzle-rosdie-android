@@ -296,6 +296,15 @@
     <string name="challenge_survival">Bertahan</string>
     <string name="challenge_survival_desc">Mulai dengan %1$s. Tiap baris yang selesai menambah %2$s.</string>
     <string name="survival_hud">Bertahan: +%1$s per baris selesai · bonus terkumpul %2$s</string>
+    <string name="drill_done_body">Selesai dalam %1$d langkah · %2$s. Latihan tidak mencatat hasil.</string>
+    <string name="drill_done_title">Baris %1$d selesai!</string>
+    <string name="drill_hud">Latihan baris %1$d: selesaikan baris ini</string>
+    <string name="drill_next">Latih baris %1$d</string>
+    <string name="drill_replay">Ulangi baris ini</string>
+    <string name="drill_row_label">Baris %1$d</string>
+    <string name="setup_drill">Latihan baris</string>
+    <string name="setup_drill_desc">Baris di atas target sudah selesai; selesaikan baris target</string>
+    <string name="setup_drill_row">Baris target</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>

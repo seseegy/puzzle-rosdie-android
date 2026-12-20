@@ -54,6 +54,7 @@ import id.rosdie.puzzle.data.images.BuiltInImage
 import id.rosdie.puzzle.data.images.ImageIds
 import id.rosdie.puzzle.data.repository.GameConfig
 import id.rosdie.puzzle.domain.model.ChallengeRules
+import id.rosdie.puzzle.domain.model.RowDrills
 import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.Difficulty
@@ -96,6 +97,8 @@ fun GameSetupSheet(
     var challenge by remember { mutableStateOf(initial.challenge) }
     var seedText by remember { mutableStateOf("") }
     var passAndPlay by remember { mutableStateOf(false) }
+    var drillEnabled by remember { mutableStateOf(false) }
+    var drillRow by remember { mutableIntStateOf(0) }
     var challengeText by remember { mutableStateOf("") }
     val seedValid = seedText.isBlank() || SeedCode.isValid(seedText)
     val challengeValid = challengeText.isBlank() || ChallengeCode.isValid(challengeText)
@@ -209,6 +212,29 @@ fun GameSetupSheet(
             }
 
             Spacer(Modifier.height(20.dp))
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(stringResource(R.string.setup_drill), style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        stringResource(R.string.setup_drill_desc),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Switch(checked = drillEnabled, onCheckedChange = { drillEnabled = it })
+            }
+            if (drillEnabled) {
+                Spacer(Modifier.height(8.dp))
+                Label(stringResource(R.string.setup_drill_row))
+                SegmentedSelector(
+                    options = RowDrills.drillRows(size),
+                    selected = drillRow.coerceIn(0, size - 2),
+                    onSelect = { drillRow = it },
+                    label = { stringResource(R.string.drill_row_label, it + 1) },
+                )
+            }
+
+            Spacer(Modifier.height(20.dp))
             Label(stringResource(R.string.seed_entry_label))
             OutlinedTextField(
                 value = seedText,
@@ -248,6 +274,7 @@ fun GameSetupSheet(
                             seedCode = seedText.trim().takeIf { it.isNotEmpty() },
                             passAndPlay = passAndPlay,
                             challengeCode = challengeText.trim().takeIf { it.isNotEmpty() },
+                            drillRow = if (drillEnabled) drillRow.coerceIn(0, size - 2) else -1,
                         ),
                     )
                 },

@@ -89,6 +89,9 @@ data class GameUiState(
     /** Mode Bertahan: bonus waktu terkumpul dan rekor baris selesai permainan ini. */
     val survivalBonusMs: Long = 0,
     val survivalBestRows: Int = 0,
+    /** Latihan baris: baris target (-1 = bukan latihan) dan status selesai. */
+    val drillRow: Int = -1,
+    val drillDone: Boolean = false,
     val hint: HintUi = HintUi.None,
     val ai: AiUi = AiUi.Idle,
     val aiSpeedMs: Int = 300,

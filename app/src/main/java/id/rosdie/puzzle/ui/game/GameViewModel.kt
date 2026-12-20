@@ -30,6 +30,7 @@ import id.rosdie.puzzle.domain.model.Direction
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.GameOutcome
 import id.rosdie.puzzle.domain.model.PassAndPlay
+import id.rosdie.puzzle.domain.model.RowDrills
 import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.GameResult
 import id.rosdie.puzzle.domain.model.PuzzleState
@@ -128,6 +129,10 @@ class GameViewModel(
     fun startRoute(route: GameRoute) {
         abandonIfNeeded()
         val config = route.toConfig()
+        if (route.drillRow in RowDrills.drillRows(config.size)) {
+            startDrill(config, route.drillRow)
+            return
+        }
         val challengeText = route.challengeCode?.trim().orEmpty()
         if (challengeText.isNotEmpty()) {
             val data = ChallengeCode.decode(challengeText)
@@ -165,6 +170,7 @@ class GameViewModel(
         seed: Long? = null,
         passAndPlay: Boolean = false,
         challengeTargetMoves: Int? = null,
+        drillRow: Int = -1,
     ) {
         cancelBackgroundWork()
         val config = if (requested.mode == GameMode.IMAGE && requested.imageId == null) {
@@ -203,6 +209,8 @@ class GameViewModel(
                 challengeTargetMoves = challengeTargetMoves,
                 survivalBonusMs = 0,
                 survivalBestRows = 0,
+                drillRow = drillRow,
+                drillDone = false,
                 undoDepth = 0,
                 undoBoards = emptyList(),
             )
@@ -249,6 +257,8 @@ class GameViewModel(
                 // Bonus Bertahan tidak disimpan di SavedGame; pulihkan mulai dari anggaran dasar.
                 survivalBonusMs = 0,
                 survivalBestRows = 0,
+                drillRow = -1,
+                drillDone = false,
                 undoDepth = undoStack.size,
                 undoBoards = undoBoards(),
             )
@@ -364,11 +374,41 @@ class GameViewModel(
         repeat(stepsBack.coerceIn(0, undoStack.size)) { undo() }
     }
 
+    /** Mulai latihan baris: baris di atas target sudah selesai. Latihan tidak mencatat hasil. */
+    fun startDrill(config: GameConfig, row: Int) {
+        val seed = seeds()
+        startNew(
+            config.copy(challenge = ChallengeType.NORMAL, dailyDate = null),
+            board = PuzzleState.of(config.size, RowDrills.generate(config.size, row, seed)),
+            seed = seed,
+            drillRow = row,
+        )
+    }
+
+    fun nextDrill() {
+        val s = _state.value
+        RowDrills.nextRow(s.drillRow, s.size)?.let { startDrill(s.config, it) }
+    }
+
+    fun replayDrill() {
+        val s = _state.value
+        if (s.drillRow >= 0) startDrill(s.config, s.drillRow)
+    }
+
+    private fun completeDrill() {
+        stopClock()
+        hintJob?.cancel()
+        _state.update { it.copy(drillDone = true, hint = HintUi.None) }
+        feedback.win()
+    }
+
     private fun afterMove() {
         creditSurvivalRows()
         val s = _state.value
         when {
-            s.board.isSolved -> onPlayerWin()
+            s.board.isSolved -> if (s.drillRow >= 0) completeDrill() else onPlayerWin()
+            s.drillRow >= 0 && !s.drillDone &&
+                RowDrills.isRowComplete(s.board.toList(), s.size, s.drillRow) -> completeDrill()
             s.config.challenge == ChallengeType.TARGET_MOVES &&
                 s.moves >= (s.challengeTargetMoves ?: ChallengeRules.targetMoves(s.size)) ->
                 onLose(LossReason.OUT_OF_MOVES)
@@ -402,6 +442,7 @@ class GameViewModel(
         _state.update {
             it.copy(
                 board = it.initial,
+                drillDone = false,
                 moves = 0,
                 elapsedMs = 0,
                 status = GameStatus.READY,
@@ -746,6 +787,8 @@ class GameViewModel(
     // ---------- Simpan otomatis ----------
 
     private fun scheduleSave() {
+        // Latihan baris tidak disimpan sebagai permainan lanjutkan.
+        if (_state.value.drillRow >= 0) return
         saveJob?.cancel()
         saveJob = viewModelScope.launch {
             delay(SAVE_DEBOUNCE_MS)

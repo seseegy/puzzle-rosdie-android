@@ -295,6 +295,15 @@
     <string name="challenge_survival">Survival</string>
     <string name="challenge_survival_desc">Start with %1$s. Each completed row adds %2$s.</string>
     <string name="survival_hud">Survival: +%1$s per completed row · bonus earned %2$s</string>
+    <string name="drill_done_body">Done in %1$d moves · %2$s. Drills do not record results.</string>
+    <string name="drill_done_title">Row %1$d complete!</string>
+    <string name="drill_hud">Row %1$d drill: complete this row</string>
+    <string name="drill_next">Drill row %1$d</string>
+    <string name="drill_replay">Replay this row</string>
+    <string name="drill_row_label">Row %1$d</string>
+    <string name="setup_drill">Row drills</string>
+    <string name="setup_drill_desc">Rows above the target start solved; complete the target row</string>
+    <string name="setup_drill_row">Target row</string>
     <string name="haptic_punchy">Punchy</string>
     <string name="haptic_soft">Soft</string>
     <string name="haptic_standard">Standard</string>
