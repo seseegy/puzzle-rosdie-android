@@ -288,6 +288,10 @@
     <string name="filter_invert">Invert</string>
     <string name="filter_none">Original</string>
     <string name="settings_image_filter">Image filter</string>
+    <string name="timeline_apply">Apply undo</string>
+    <string name="timeline_back">%1$d undos · %2$d tiles change</string>
+    <string name="timeline_now">Current position</string>
+    <string name="timeline_title">Undo timeline</string>
     <string name="haptic_punchy">Punchy</string>
     <string name="haptic_soft">Soft</string>
     <string name="haptic_standard">Standard</string>

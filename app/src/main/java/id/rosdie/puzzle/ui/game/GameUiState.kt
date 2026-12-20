@@ -82,6 +82,9 @@ data class GameUiState(
     val usedAi: Boolean = false,
     val usedHint: Boolean = false,
     val canUndo: Boolean = false,
+    /** Kedalaman tumpukan urung dan papan hasil tiap urung (indeks 0 = satu urung). */
+    val undoDepth: Int = 0,
+    val undoBoards: List<List<Int>> = emptyList(),
     val hint: HintUi = HintUi.None,
     val ai: AiUi = AiUi.Idle,
     val aiSpeedMs: Int = 300,

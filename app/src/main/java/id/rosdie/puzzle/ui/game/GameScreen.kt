@@ -34,6 +34,7 @@ import id.rosdie.puzzle.domain.engine.SeedCode
 import id.rosdie.puzzle.domain.model.StarRating
 import id.rosdie.puzzle.domain.model.TileTheme
 import id.rosdie.puzzle.domain.model.TileThemes
+import id.rosdie.puzzle.domain.model.UndoTimeline
 import id.rosdie.puzzle.domain.solver.PuzzleSolver
 import id.rosdie.puzzle.ui.theme.LocalDarkTheme
 import id.rosdie.puzzle.domain.solver.SolveMode
@@ -81,11 +82,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Slider
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -285,6 +288,7 @@ fun GameScreen(
                         Hud(state, zenMode = settings.zenMode, blindMode = settings.blindMode)
                         if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty)
                         ControlDock(state, viewModel) { importer.pickFromGallery() }
+                        if (state.undoDepth > 0 && !state.isFinished) UndoTimelineCard(state, viewModel)
                         if (state.showReference) ReferenceStrip(state, image, tileTheme = settings.tileTheme) { peeking = it }
                         AiCard(state, viewModel)
                         SeedCard(state, ::shareSeed)
@@ -305,6 +309,7 @@ fun GameScreen(
                     if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty, content)
                     boardArea(content)
                     ControlDock(state, viewModel, content) { importer.pickFromGallery() }
+                    if (state.undoDepth > 0 && !state.isFinished) UndoTimelineCard(state, viewModel, content)
                     if (state.showReference) ReferenceStrip(state, image, content, settings.tileTheme) { peeking = it }
                     AiCard(state, viewModel, content)
                     SeedCard(state, ::shareSeed, content)
@@ -665,6 +670,42 @@ private fun DifficultySelector(state: GameUiState, onSelect: (Int) -> Unit, modi
 
 /** Dock kontrol: semua aksi papan dalam satu permukaan membulat. */
 @Composable
+/** Linimasa urung: geser untuk memilih berapa langkah urung, lalu terapkan. */
+@Composable
+private fun UndoTimelineCard(state: GameUiState, vm: GameViewModel, modifier: Modifier = Modifier) {
+    var slider by remember(state.moves, state.undoDepth) { mutableFloatStateOf(1f) }
+    val stepsBack = UndoTimeline.stepsBack(slider, state.undoDepth)
+    val target = state.undoBoards.getOrNull(stepsBack - 1)
+    val delta = if (target != null) UndoTimeline.boardDelta(state.board.toList(), target) else 0
+    SectionCard(modifier) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(AppIcons.Undo, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(20.dp))
+            Spacer(Modifier.width(8.dp))
+            Text(stringResource(R.string.timeline_title), style = MaterialTheme.typography.titleSmall)
+            Spacer(Modifier.weight(1f))
+            Text(
+                if (stepsBack == 0) stringResource(R.string.timeline_now)
+                else stringResource(R.string.timeline_back, stepsBack, delta),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Slider(
+            value = slider,
+            onValueChange = { slider = it },
+            valueRange = 0f..1f,
+            steps = (state.undoDepth - 1).coerceAtLeast(0),
+            modifier = Modifier.fillMaxWidth(),
+        )
+        SecondaryButton(
+            stringResource(R.string.timeline_apply),
+            onClick = { vm.undoTo(stepsBack) },
+            modifier = Modifier.fillMaxWidth(),
+            icon = AppIcons.Undo,
+        )
+    }
+}
+
 private fun ControlDock(state: GameUiState, vm: GameViewModel, modifier: Modifier = Modifier, onUpload: () -> Unit) {
     val paused = state.status == GameStatus.PAUSED
     val playing = state.status == GameStatus.PLAYING || state.status == GameStatus.READY

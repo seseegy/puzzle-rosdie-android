@@ -200,6 +200,8 @@ class GameViewModel(
                 player1Moves = 0,
                 player2Moves = 0,
                 challengeTargetMoves = challengeTargetMoves,
+                undoDepth = 0,
+                undoBoards = emptyList(),
             )
         }
         loadImage(config)
@@ -241,6 +243,8 @@ class GameViewModel(
                 player1Moves = 0,
                 player2Moves = 0,
                 challengeTargetMoves = null,
+                undoDepth = undoStack.size,
+                undoBoards = undoBoards(),
             )
         }
         if (status == GameStatus.PLAYING) startClock()
@@ -308,6 +312,8 @@ class GameViewModel(
                 moves = it.moves + dirs.size,
                 status = GameStatus.PLAYING,
                 canUndo = true,
+                undoDepth = undoStack.size,
+                undoBoards = undoBoards(),
                 hint = HintUi.None,
                 player1Moves = if (it.passAndPlay && it.currentPlayer == PassAndPlay.PLAYER_ONE) it.player1Moves + dirs.size else it.player1Moves,
                 player2Moves = if (it.passAndPlay && it.currentPlayer == PassAndPlay.PLAYER_TWO) it.player2Moves + dirs.size else it.player2Moves,
@@ -336,10 +342,20 @@ class GameViewModel(
                 // Undo tidak mengganti giliran; langkah undo dibebankan ke pemain yang menekan undo.
                 player1Moves = if (it.passAndPlay && it.currentPlayer == PassAndPlay.PLAYER_ONE) it.player1Moves + entry.count else it.player1Moves,
                 player2Moves = if (it.passAndPlay && it.currentPlayer == PassAndPlay.PLAYER_TWO) it.player2Moves + entry.count else it.player2Moves,
+                undoDepth = undoStack.size,
+                undoBoards = undoBoards(),
             )
         }
         feedback.move()
         afterMove()
+    }
+
+    /** Papan hasil tiap urung: indeks 0 = papan setelah satu urung. */
+    private fun undoBoards(): List<List<Int>> = undoStack.reversed().map { it.tiles }
+
+    /** Urung beberapa langkah sekaligus dari linimasa. Hitungan langkah tetap bertambah. */
+    fun undoTo(stepsBack: Int) {
+        repeat(stepsBack.coerceIn(0, undoStack.size)) { undo() }
     }
 
     private fun afterMove() {
@@ -368,6 +384,8 @@ class GameViewModel(
                 elapsedMs = 0,
                 status = GameStatus.READY,
                 canUndo = false,
+                undoDepth = 0,
+                undoBoards = emptyList(),
                 hint = HintUi.None,
                 ai = AiUi.Idle,
                 win = null,
@@ -544,6 +562,8 @@ class GameViewModel(
             it.copy(
                 usedAi = true,
                 canUndo = false,
+                undoDepth = 0,
+                undoBoards = emptyList(),
                 ai = AiUi.Executing(result.moves.size, 0, false, result.optimal, result.strategy),
             )
         }

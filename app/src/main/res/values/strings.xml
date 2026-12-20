@@ -289,6 +289,10 @@
     <string name="filter_invert">Negatif</string>
     <string name="filter_none">Asli</string>
     <string name="settings_image_filter">Filter gambar</string>
+    <string name="timeline_apply">Terapkan urung</string>
+    <string name="timeline_back">%1$d urung · %2$d tile berubah</string>
+    <string name="timeline_now">Posisi sekarang</string>
+    <string name="timeline_title">Linimasa urung</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>
