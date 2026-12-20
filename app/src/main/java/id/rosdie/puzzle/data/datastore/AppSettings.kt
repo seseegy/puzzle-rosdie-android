@@ -2,6 +2,7 @@ package id.rosdie.puzzle.data.datastore
 
 import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.model.HapticStyle
+import id.rosdie.puzzle.domain.model.ImageFilter
 import id.rosdie.puzzle.domain.model.TileTheme
 
 enum class ThemeMode { LIGHT, DARK, SYSTEM }
@@ -40,6 +41,8 @@ data class AppSettings(
     val tileTheme: TileTheme = TileTheme.CLASSIC,
     /** Nomor kecil di pojok tile mode gambar. */
     val imageNumbers: Boolean = true,
+    /** Filter tampilan tile mode gambar. */
+    val imageFilter: ImageFilter = ImageFilter.NONE,
 ) {
     companion object {
         const val MIN_AI_SPEED_MS = 50

@@ -41,6 +41,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             prefs[MUSICAL] = next.musicalFeedback
             prefs[TILE_THEME] = next.tileTheme.name
             prefs[IMAGE_NUMBERS] = next.imageNumbers
+            prefs[IMAGE_FILTER] = next.imageFilter.name
         }
     }
 
@@ -69,6 +70,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             musicalFeedback = this[MUSICAL] ?: d.musicalFeedback,
             tileTheme = enumOr(this[TILE_THEME], d.tileTheme),
             imageNumbers = this[IMAGE_NUMBERS] ?: d.imageNumbers,
+            imageFilter = enumOr(this[IMAGE_FILTER], d.imageFilter),
         )
     }
 
@@ -94,6 +96,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val MUSICAL = booleanPreferencesKey("musical_feedback")
         val TILE_THEME = stringPreferencesKey("tile_theme")
         val IMAGE_NUMBERS = booleanPreferencesKey("image_numbers")
+        val IMAGE_FILTER = stringPreferencesKey("image_filter")
     }
 }
 

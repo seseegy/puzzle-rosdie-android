@@ -283,6 +283,11 @@
     <string name="settings_haptic_strength">Vibration strength</string>
     <string name="settings_image_numbers">Numbers on image tiles</string>
     <string name="settings_image_numbers_desc">Show a small number in the corner of image-mode tiles</string>
+    <string name="filter_edge">Edge</string>
+    <string name="filter_grayscale">Grayscale</string>
+    <string name="filter_invert">Invert</string>
+    <string name="filter_none">Original</string>
+    <string name="settings_image_filter">Image filter</string>
     <string name="haptic_punchy">Punchy</string>
     <string name="haptic_soft">Soft</string>
     <string name="haptic_standard">Standard</string>

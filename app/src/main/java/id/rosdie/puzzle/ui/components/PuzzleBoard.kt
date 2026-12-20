@@ -41,6 +41,8 @@ import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.ColorMatrix
 import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.PathEffect
@@ -70,6 +72,8 @@ import id.rosdie.puzzle.ui.theme.NumberFont
 import id.rosdie.puzzle.ui.theme.CardShape
 import id.rosdie.puzzle.domain.engine.PuzzleEngine
 import id.rosdie.puzzle.domain.model.Direction
+import id.rosdie.puzzle.domain.model.ImageFilter
+import id.rosdie.puzzle.domain.model.ImageFilters
 import id.rosdie.puzzle.domain.model.ImageOverlay
 import id.rosdie.puzzle.domain.model.PuzzleState
 import id.rosdie.puzzle.domain.model.TileTheme
@@ -103,6 +107,7 @@ fun PuzzleBoard(
     /** Mode Buta: angka tile disembunyikan (titik penanda di tengah tile). */
     hideNumbers: Boolean = false,
     tileTheme: TileTheme = TileTheme.CLASSIC,
+    imageFilter: ImageFilter = ImageFilter.NONE,
     onTap: (Int) -> Unit = {},
     onSwipe: (Direction) -> Unit = {},
     onDragCommit: (Int) -> Unit = {},
@@ -336,7 +341,7 @@ fun PuzzleBoard(
                                 },
                         ) {
                             if (image != null) {
-                                ImageTile(image, v, n, ImageOverlay.shouldShowNumber(showNumbersOnImage, tileDp.value, hideNumbers), badgeSize)
+                                ImageTile(image, v, n, ImageOverlay.shouldShowNumber(showNumbersOnImage, tileDp.value, hideNumbers), badgeSize, imageFilter)
                             } else {
                                 NumberTile(v, numberSize, markCorrect && correct, tileDp, hideNumbers, tileTheme)
                             }
@@ -404,7 +409,7 @@ private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSiz
 }
 
 @Composable
-private fun ImageTile(image: ImageBitmap, value: Int, n: Int, showNumber: Boolean, badgeSize: TextUnit) {
+private fun ImageTile(image: ImageBitmap, value: Int, n: Int, showNumber: Boolean, badgeSize: TextUnit, imageFilter: ImageFilter = ImageFilter.NONE) {
     val goal = value - 1
     val srcW = image.width / n
     val srcH = image.height / n
@@ -416,6 +421,7 @@ private fun ImageTile(image: ImageBitmap, value: Int, n: Int, showNumber: Boolea
                 srcSize = IntSize(srcW, srcH),
                 dstSize = IntSize(size.width.roundToInt(), size.height.roundToInt()),
                 filterQuality = FilterQuality.Medium,
+                colorFilter = if (imageFilter == ImageFilter.NONE) null else ColorFilter.colorMatrix(ColorMatrix(ImageFilters.matrix(imageFilter))),
             )
         }
         if (showNumber) {

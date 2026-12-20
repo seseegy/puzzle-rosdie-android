@@ -75,6 +75,7 @@ import id.rosdie.puzzle.data.datastore.ClickSound
 import id.rosdie.puzzle.data.datastore.ThemeMode
 import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.model.HapticStyle
+import id.rosdie.puzzle.domain.model.ImageFilter
 import id.rosdie.puzzle.domain.model.TileTheme
 import id.rosdie.puzzle.domain.model.TileThemes
 import id.rosdie.puzzle.ui.theme.LocalDarkTheme
@@ -147,6 +148,22 @@ fun SettingsScreen(
                 SwitchRow(AppIcons.Numbers, stringResource(R.string.settings_image_numbers), stringResource(R.string.settings_image_numbers_desc), s.imageNumbers) { v ->
                     viewModel.update { it.copy(imageNumbers = v) }
                 }
+                Label(stringResource(R.string.settings_image_filter))
+                SegmentedSelector(
+                    options = ImageFilter.entries.toList(),
+                    selected = s.imageFilter,
+                    onSelect = { f -> viewModel.update { it.copy(imageFilter = f) } },
+                    label = {
+                        stringResource(
+                            when (it) {
+                                ImageFilter.NONE -> R.string.filter_none
+                                ImageFilter.GRAYSCALE -> R.string.filter_grayscale
+                                ImageFilter.INVERT -> R.string.filter_invert
+                                ImageFilter.EDGE -> R.string.filter_edge
+                            },
+                        )
+                    },
+                )
                 Label(stringResource(R.string.settings_animation))
                 SegmentedSelector(
                     options = AnimationSpeed.entries.toList(),
