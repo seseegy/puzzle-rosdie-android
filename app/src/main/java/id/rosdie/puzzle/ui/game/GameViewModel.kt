@@ -30,6 +30,7 @@ import id.rosdie.puzzle.domain.model.Direction
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.GameOutcome
 import id.rosdie.puzzle.domain.model.PassAndPlay
+import id.rosdie.puzzle.domain.model.DailyArchive
 import id.rosdie.puzzle.domain.model.Marathon
 import id.rosdie.puzzle.domain.model.RowDrills
 import id.rosdie.puzzle.domain.model.SurvivalRules
@@ -107,6 +108,15 @@ class GameViewModel(
                     } else {
                         startNew(route.toConfig())
                         _state.update { it.copy(message = GameMessage.SAVED_GAME_MISSING) }
+                    }
+                }
+                route.dailyDateKey > 0 -> {
+                    // Arsip harian: hasil hanya tercatat sebagai harian bila dimenangkan pada hari yang sama
+                    // (aturan buildResult), jadi arsip masa lalu adalah latihan.
+                    if (DailyArchive.isPlayable(route.dailyDateKey, time.todayKey())) {
+                        startDaily(route.dailyDateKey)
+                    } else {
+                        startDaily(time.todayKey())
                     }
                 }
                 route.daily -> {

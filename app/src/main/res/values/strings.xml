@@ -308,6 +308,8 @@
     <string name="marathon_hud">Maraton · papan %1$d · total %2$d langkah · %3$s</string>
     <string name="setup_marathon">Mode Maraton</string>
     <string name="setup_marathon_desc">Papan berikutnya mulai otomatis; langkah dan waktu terus bertambah</string>
+    <string name="calendar_play">ketuk untuk memainkan Puzzle Harian tanggal ini</string>
+    <string name="calendar_hint">Ketuk tanggal untuk memainkan arsip Puzzle Harian hari itu.</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>

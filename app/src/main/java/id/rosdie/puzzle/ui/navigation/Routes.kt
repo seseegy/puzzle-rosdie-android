@@ -30,6 +30,8 @@ data class GameRoute(
     val drillRow: Int = -1,
     /** Mode Maraton: papan berikutnya mulai otomatis setelah selesai. */
     val marathon: Boolean = false,
+    /** Arsip Puzzle Harian: kunci tanggal yyyymmdd, 0 untuk bukan arsip. */
+    val dailyDateKey: Int = 0,
 ) {
     fun toConfig(): GameConfig = GameConfig(
         size = size,

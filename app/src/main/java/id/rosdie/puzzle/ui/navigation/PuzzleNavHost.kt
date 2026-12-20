@@ -91,7 +91,9 @@ fun PuzzleNavHost(
                 onUseImage = { config -> nav.navigate(GameRoute.newGame(config)) { popUpTo(HomeRoute) } },
             )
         }
-        composable<StatsRoute> { StatsScreen(onBack = ::back) }
+        composable<StatsRoute> {
+            StatsScreen(onBack = ::back, onPlayDaily = { key -> nav.navigate(GameRoute(dailyDateKey = key)) })
+        }
         composable<HowToRoute> {
             HowToScreen(
                 onBack = ::back,

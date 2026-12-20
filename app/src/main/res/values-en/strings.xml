@@ -307,6 +307,8 @@
     <string name="marathon_hud">Marathon · board %1$d · %2$d total moves · %3$s</string>
     <string name="setup_marathon">Marathon mode</string>
     <string name="setup_marathon_desc">The next board starts automatically; moves and time keep adding up</string>
+    <string name="calendar_play">tap to play this date's Daily Puzzle</string>
+    <string name="calendar_hint">Tap a date to play that day's Daily Puzzle from the archive.</string>
     <string name="haptic_punchy">Punchy</string>
     <string name="haptic_soft">Soft</string>
     <string name="haptic_standard">Standard</string>

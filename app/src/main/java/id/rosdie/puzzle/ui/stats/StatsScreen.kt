@@ -6,6 +6,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -45,6 +46,7 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -57,6 +59,7 @@ import id.rosdie.puzzle.data.repository.Achievement
 import id.rosdie.puzzle.data.repository.DateKeys
 import id.rosdie.puzzle.data.repository.DayActivity
 import id.rosdie.puzzle.data.repository.StatsSummary
+import id.rosdie.puzzle.domain.model.DailyArchive
 import id.rosdie.puzzle.domain.model.StatsHeatmap
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.BackTopBar
@@ -68,7 +71,7 @@ import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun StatsScreen(onBack: () -> Unit, viewModel: StatsViewModel = viewModel(factory = StatsViewModel.Factory)) {
+fun StatsScreen(onBack: () -> Unit, onPlayDaily: (Int) -> Unit = {}, viewModel: StatsViewModel = viewModel(factory = StatsViewModel.Factory)) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val sb = TopAppBarDefaults.pinnedScrollBehavior()
     Scaffold(
@@ -94,7 +97,7 @@ fun StatsScreen(onBack: () -> Unit, viewModel: StatsViewModel = viewModel(factor
                     WeekChartCard(stats.last7Days, m)
                     HeatmapCard(stats.last30Days, m)
                 }
-                CalendarCard(state, viewModel::shiftMonth, m)
+                CalendarCard(state, viewModel::shiftMonth, onPlayDaily, m)
             }
             AchievementsCard(state.unlocked, m)
         }
@@ -323,7 +326,7 @@ private fun HeatmapCard(days: List<DayActivity>, modifier: Modifier) {
 }
 
 @Composable
-private fun CalendarCard(state: StatsUiState, onShift: (Int) -> Unit, modifier: Modifier) {
+private fun CalendarCard(state: StatsUiState, onShift: (Int) -> Unit, onPlayDaily: (Int) -> Unit, modifier: Modifier) {
     val stats = state.stats ?: return
     val months = stringArrayResource(R.array.months_long)
     val dayLabels = stringArrayResource(R.array.days_short)
@@ -349,6 +352,7 @@ private fun CalendarCard(state: StatsUiState, onShift: (Int) -> Unit, modifier: 
         val cells = lead + days
         val rows = (cells + 6) / 7
         val doneLabel = stringResource(R.string.calendar_done)
+        val playLabel = stringResource(R.string.calendar_play)
         for (r in 0 until rows) {
             Row(Modifier.fillMaxWidth()) {
                 for (c in 0 until 7) {
@@ -358,12 +362,17 @@ private fun CalendarCard(state: StatsUiState, onShift: (Int) -> Unit, modifier: 
                             val key = state.calendarYear * 10_000 + state.calendarMonth * 100 + dayNum
                             val done = key in stats.dailyCompleted
                             val today = key == state.todayKey
+                            val playable = DailyArchive.isPlayable(key, state.todayKey)
                             Box(
                                 Modifier
                                     .fillMaxSize()
                                     .background(if (done) MaterialTheme.colorScheme.primary else Color.Transparent, CircleShape)
                                     .then(if (today) Modifier.border(2.dp, MaterialTheme.colorScheme.onSurface, CircleShape) else Modifier)
-                                    .semantics { if (done) contentDescription = "$dayNum, $doneLabel" },
+                                    .then(if (playable) Modifier.clickable(role = Role.Button) { onPlayDaily(key) } else Modifier)
+                                    .semantics {
+                                        if (done) contentDescription = "$dayNum, $doneLabel"
+                                        else if (playable) contentDescription = "$dayNum, $playLabel"
+                                    },
                                 contentAlignment = Alignment.Center,
                             ) {
                                 Text(
@@ -390,6 +399,12 @@ private fun CalendarCard(state: StatsUiState, onShift: (Int) -> Unit, modifier: 
                 style = MaterialTheme.typography.bodyMedium,
             )
         }
+        Spacer(Modifier.height(4.dp))
+        Text(
+            stringResource(R.string.calendar_hint),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
     }
 }
 
