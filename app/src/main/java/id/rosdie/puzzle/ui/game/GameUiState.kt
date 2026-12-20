@@ -8,6 +8,7 @@ import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.PuzzleState
+import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.solver.ResumeToken
 import id.rosdie.puzzle.domain.solver.SolveMode
 import id.rosdie.puzzle.domain.solver.SolverProgress
@@ -85,6 +86,9 @@ data class GameUiState(
     /** Kedalaman tumpukan urung dan papan hasil tiap urung (indeks 0 = satu urung). */
     val undoDepth: Int = 0,
     val undoBoards: List<List<Int>> = emptyList(),
+    /** Mode Bertahan: bonus waktu terkumpul dan rekor baris selesai permainan ini. */
+    val survivalBonusMs: Long = 0,
+    val survivalBestRows: Int = 0,
     val hint: HintUi = HintUi.None,
     val ai: AiUi = AiUi.Idle,
     val aiSpeedMs: Int = 300,
@@ -121,9 +125,11 @@ data class GameUiState(
         }
 
     val remainingTimeMs: Long?
-        get() = if (config.challenge == ChallengeType.TIME_ATTACK) {
-            (ChallengeRules.timeLimitSeconds(size) * 1000 - elapsedMs).coerceAtLeast(0)
-        } else {
-            null
+        get() = when (config.challenge) {
+            ChallengeType.TIME_ATTACK ->
+                (ChallengeRules.timeLimitSeconds(size) * 1000 - elapsedMs).coerceAtLeast(0)
+            ChallengeType.SURVIVAL ->
+                SurvivalRules.remainingMs(size, survivalBonusMs, elapsedMs)
+            else -> null
         }
 }

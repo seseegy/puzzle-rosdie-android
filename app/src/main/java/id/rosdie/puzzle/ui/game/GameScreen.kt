@@ -34,6 +34,8 @@ import id.rosdie.puzzle.domain.engine.SeedCode
 import id.rosdie.puzzle.domain.model.StarRating
 import id.rosdie.puzzle.domain.model.TileTheme
 import id.rosdie.puzzle.domain.model.TileThemes
+import id.rosdie.puzzle.domain.model.ChallengeType
+import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.UndoTimeline
 import id.rosdie.puzzle.domain.solver.PuzzleSolver
 import id.rosdie.puzzle.ui.theme.LocalDarkTheme
@@ -126,6 +128,7 @@ import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.PuzzleBoard
 import id.rosdie.puzzle.ui.components.cappedFontSize
 import id.rosdie.puzzle.ui.components.formatClock
+import id.rosdie.puzzle.ui.components.formatSecondsClock
 import id.rosdie.puzzle.ui.components.rememberReducedMotion
 import id.rosdie.puzzle.ui.gallery.rememberImageImport
 import id.rosdie.puzzle.ui.home.GameSetupSheet
@@ -531,6 +534,18 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
         if (state.passAndPlay) {
             Spacer(Modifier.height(4.dp))
             PassAndPlayRow(state)
+        }
+        if (state.config.challenge == ChallengeType.SURVIVAL) {
+            Spacer(Modifier.height(4.dp))
+            Text(
+                stringResource(
+                    R.string.survival_hud,
+                    formatSecondsClock(SurvivalRules.rowBonusSeconds(state.size)),
+                    formatClock(state.survivalBonusMs),
+                ),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
         }
     }
 }

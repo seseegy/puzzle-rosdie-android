@@ -293,6 +293,9 @@
     <string name="timeline_back">%1$d urung · %2$d tile berubah</string>
     <string name="timeline_now">Posisi sekarang</string>
     <string name="timeline_title">Linimasa urung</string>
+    <string name="challenge_survival">Bertahan</string>
+    <string name="challenge_survival_desc">Mulai dengan %1$s. Tiap baris yang selesai menambah %2$s.</string>
+    <string name="survival_hud">Bertahan: +%1$s per baris selesai · bonus terkumpul %2$s</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>

@@ -54,6 +54,7 @@ import id.rosdie.puzzle.data.images.BuiltInImage
 import id.rosdie.puzzle.data.images.ImageIds
 import id.rosdie.puzzle.data.repository.GameConfig
 import id.rosdie.puzzle.domain.model.ChallengeRules
+import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.engine.SeedCode
@@ -170,6 +171,11 @@ fun GameSetupSheet(
                             stringResource(R.string.challenge_target_desc, pluralStringResource(R.plurals.moves_count, it, it))
                         }
                         ChallengeType.TIME_ATTACK -> stringResource(R.string.challenge_time_desc, formatSecondsClock(ChallengeRules.timeLimitSeconds(size)))
+                        ChallengeType.SURVIVAL -> stringResource(
+                            R.string.challenge_survival_desc,
+                            formatSecondsClock(SurvivalRules.baseBudgetSeconds(size)),
+                            formatSecondsClock(SurvivalRules.rowBonusSeconds(size)),
+                        )
                     }
                     Row(
                         Modifier
@@ -257,6 +263,7 @@ fun challengeName(c: ChallengeType): Int = when (c) {
     ChallengeType.NORMAL -> R.string.challenge_normal
     ChallengeType.TARGET_MOVES -> R.string.challenge_target
     ChallengeType.TIME_ATTACK -> R.string.challenge_time
+    ChallengeType.SURVIVAL -> R.string.challenge_survival
 }
 
 @Composable

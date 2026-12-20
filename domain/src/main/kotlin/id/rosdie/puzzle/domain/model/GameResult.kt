@@ -2,7 +2,7 @@ package id.rosdie.puzzle.domain.model
 
 enum class GameMode { NUMBERS, IMAGE }
 
-enum class ChallengeType { NORMAL, TARGET_MOVES, TIME_ATTACK }
+enum class ChallengeType { NORMAL, TARGET_MOVES, TIME_ATTACK, SURVIVAL }
 
 /**
  * Hasil akhir satu permainan.

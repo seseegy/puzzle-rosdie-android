@@ -30,6 +30,7 @@ import id.rosdie.puzzle.domain.model.Direction
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.GameOutcome
 import id.rosdie.puzzle.domain.model.PassAndPlay
+import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.GameResult
 import id.rosdie.puzzle.domain.model.PuzzleState
 import id.rosdie.puzzle.domain.model.StarRating
@@ -200,6 +201,8 @@ class GameViewModel(
                 player1Moves = 0,
                 player2Moves = 0,
                 challengeTargetMoves = challengeTargetMoves,
+                survivalBonusMs = 0,
+                survivalBestRows = 0,
                 undoDepth = 0,
                 undoBoards = emptyList(),
             )
@@ -243,6 +246,9 @@ class GameViewModel(
                 player1Moves = 0,
                 player2Moves = 0,
                 challengeTargetMoves = null,
+                // Bonus Bertahan tidak disimpan di SavedGame; pulihkan mulai dari anggaran dasar.
+                survivalBonusMs = 0,
+                survivalBestRows = 0,
                 undoDepth = undoStack.size,
                 undoBoards = undoBoards(),
             )
@@ -359,6 +365,7 @@ class GameViewModel(
     }
 
     private fun afterMove() {
+        creditSurvivalRows()
         val s = _state.value
         when {
             s.board.isSolved -> onPlayerWin()
@@ -366,6 +373,21 @@ class GameViewModel(
                 s.moves >= (s.challengeTargetMoves ?: ChallengeRules.targetMoves(s.size)) ->
                 onLose(LossReason.OUT_OF_MOVES)
             else -> scheduleSave()
+        }
+    }
+
+    /** Mode Bertahan: beri bonus waktu saat jumlah baris selesai melewati rekor permainan ini. */
+    private fun creditSurvivalRows() {
+        val s = _state.value
+        if (s.config.challenge != ChallengeType.SURVIVAL || s.board.isSolved) return
+        val rows = s.board.completedRows().size
+        if (rows <= s.survivalBestRows) return
+        val bonus = SurvivalRules.bonusSeconds(s.size, s.survivalBestRows, rows) * 1000
+        _state.update {
+            it.copy(
+                survivalBestRows = rows,
+                survivalBonusMs = it.survivalBonusMs + bonus,
+            )
         }
     }
 
@@ -696,10 +718,13 @@ class GameViewModel(
                 val elapsed = currentElapsed()
                 _state.update { it.copy(elapsedMs = elapsed) }
                 val s = _state.value
-                if (s.config.challenge == ChallengeType.TIME_ATTACK && s.status == GameStatus.PLAYING &&
-                    elapsed >= ChallengeRules.timeLimitSeconds(s.size) * 1000
-                ) {
-                    _state.update { it.copy(elapsedMs = ChallengeRules.timeLimitSeconds(s.size) * 1000) }
+                val timeBudgetMs = when (s.config.challenge) {
+                    ChallengeType.TIME_ATTACK -> ChallengeRules.timeLimitSeconds(s.size) * 1000
+                    ChallengeType.SURVIVAL -> SurvivalRules.budgetMs(s.size, s.survivalBonusMs)
+                    else -> null
+                }
+                if (timeBudgetMs != null && s.status == GameStatus.PLAYING && elapsed >= timeBudgetMs) {
+                    _state.update { it.copy(elapsedMs = timeBudgetMs) }
                     onLose(LossReason.OUT_OF_TIME)
                 }
             }
