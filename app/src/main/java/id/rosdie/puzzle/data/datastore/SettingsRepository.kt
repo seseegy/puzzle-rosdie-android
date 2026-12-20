@@ -31,6 +31,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             prefs[CLICK] = next.clickSound.name
             prefs[HAPTICS] = next.hapticsEnabled
             prefs[HAPTIC_STRENGTH] = next.hapticStrength.coerceIn(0f, 1f)
+            prefs[HAPTIC_STYLE] = next.hapticStyle.name
             prefs[ANIMATION] = next.animationSpeed.name
             prefs[REFERENCE] = next.showReference
             prefs[AI_SPEED] = next.aiSpeedMs.coerceIn(AppSettings.MIN_AI_SPEED_MS, AppSettings.MAX_AI_SPEED_MS)
@@ -58,6 +59,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             clickSound = enumOr(this[CLICK], d.clickSound),
             hapticsEnabled = this[HAPTICS] ?: d.hapticsEnabled,
             hapticStrength = this[HAPTIC_STRENGTH] ?: d.hapticStrength,
+            hapticStyle = enumOr(this[HAPTIC_STYLE], d.hapticStyle),
             animationSpeed = enumOr(this[ANIMATION], d.animationSpeed),
             showReference = this[REFERENCE] ?: d.showReference,
             aiSpeedMs = this[AI_SPEED] ?: d.aiSpeedMs,
@@ -82,6 +84,7 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val CLICK = stringPreferencesKey("click_sound")
         val HAPTICS = booleanPreferencesKey("haptics")
         val HAPTIC_STRENGTH = floatPreferencesKey("haptic_strength")
+        val HAPTIC_STYLE = stringPreferencesKey("haptic_style")
         val ANIMATION = stringPreferencesKey("animation_speed")
         val REFERENCE = booleanPreferencesKey("show_reference")
         val AI_SPEED = intPreferencesKey("ai_speed_ms")

@@ -6,6 +6,7 @@ import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
 import id.rosdie.puzzle.data.datastore.AppSettings
+import id.rosdie.puzzle.domain.model.HapticPatterns
 import id.rosdie.puzzle.domain.model.MusicalFeedback
 import kotlinx.coroutines.flow.StateFlow
 
@@ -18,13 +19,16 @@ class Haptics(context: Context, private val settings: StateFlow<AppSettings>) {
         context.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
     }
 
-    fun move() = oneShot(12, 0.55f)
+    fun move() = oneShot(HapticPatterns.moveDurationMs(settings.value.hapticStyle), HapticPatterns.moveAmplitude(settings.value.hapticStyle))
     fun aiStep() = oneShot(8, 0.35f)
-    fun invalid() = oneShot(28, 1f)
+    fun invalid() = oneShot(HapticPatterns.invalidDurationMs(settings.value.hapticStyle), 1f)
 
-    fun win() = waveform(longArrayOf(0, 40, 60, 40, 60, 120), floatArrayOf(0f, 0.6f, 0f, 0.8f, 0f, 1f))
+    fun win() = waveform(
+        HapticPatterns.winTimings(settings.value.hapticStyle).toLongArray(),
+        HapticPatterns.winAmplitudes(settings.value.hapticStyle).toFloatArray(),
+    )
     fun lose() = waveform(longArrayOf(0, 120, 80, 200), floatArrayOf(0f, 0.7f, 0f, 0.5f))
-    fun preview() = oneShot(30, 0.8f, force = true)
+    fun preview() = oneShot(HapticPatterns.moveDurationMs(settings.value.hapticStyle), HapticPatterns.moveAmplitude(settings.value.hapticStyle), force = true)
 
     private fun oneShot(durationMs: Long, relative: Float, force: Boolean = false) {
         val v = vibrator ?: return

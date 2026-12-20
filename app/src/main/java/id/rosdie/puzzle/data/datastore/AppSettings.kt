@@ -1,6 +1,7 @@
 package id.rosdie.puzzle.data.datastore
 
 import id.rosdie.puzzle.domain.model.Difficulty
+import id.rosdie.puzzle.domain.model.HapticStyle
 import id.rosdie.puzzle.domain.model.TileTheme
 
 enum class ThemeMode { LIGHT, DARK, SYSTEM }
@@ -23,6 +24,7 @@ data class AppSettings(
     val clickSound: ClickSound = ClickSound.SOFT,
     val hapticsEnabled: Boolean = true,
     val hapticStrength: Float = 0.6f,
+    val hapticStyle: HapticStyle = HapticStyle.STANDARD,
     val animationSpeed: AnimationSpeed = AnimationSpeed.NORMAL,
     val showReference: Boolean = true,
     val aiSpeedMs: Int = DEFAULT_AI_SPEED_MS,

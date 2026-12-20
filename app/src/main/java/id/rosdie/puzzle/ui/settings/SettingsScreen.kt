@@ -74,6 +74,7 @@ import id.rosdie.puzzle.data.datastore.AnimationSpeed
 import id.rosdie.puzzle.data.datastore.ClickSound
 import id.rosdie.puzzle.data.datastore.ThemeMode
 import id.rosdie.puzzle.domain.model.Difficulty
+import id.rosdie.puzzle.domain.model.HapticStyle
 import id.rosdie.puzzle.domain.model.TileTheme
 import id.rosdie.puzzle.domain.model.TileThemes
 import id.rosdie.puzzle.ui.theme.LocalDarkTheme
@@ -240,6 +241,24 @@ fun SettingsScreen(
                         viewModel.update { it.copy(hapticStrength = v) }
                         container.haptics?.preview()
                     }
+                    Label(stringResource(R.string.settings_haptic_style))
+                    SegmentedSelector(
+                        options = HapticStyle.entries.toList(),
+                        selected = s.hapticStyle,
+                        onSelect = { style ->
+                            viewModel.update { it.copy(hapticStyle = style) }
+                            container.haptics?.preview()
+                        },
+                        label = {
+                            stringResource(
+                                when (it) {
+                                    HapticStyle.SOFT -> R.string.haptic_soft
+                                    HapticStyle.STANDARD -> R.string.haptic_standard
+                                    HapticStyle.PUNCHY -> R.string.haptic_punchy
+                                },
+                            )
+                        },
+                    )
                 }
                 SwitchRow(
                     AppIcons.Trophy,
