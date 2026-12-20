@@ -838,16 +838,19 @@ private fun MiniNumberGrid(size: Int, modifier: Modifier, tileTheme: TileTheme =
     val c = MaterialTheme.colorScheme
     val measurer = rememberTextMeasurer()
     val dark = LocalDarkTheme.current
-    val blue = Color(TileThemes.tileArgb(tileTheme, dark))
-    val tileText = Color(TileThemes.textArgb(tileTheme, dark))
     Canvas(modifier.clip(RoundedCornerShape(12.dp)).background(c.surfaceContainerHighest).padding(3.dp)) {
         val cell = this.size.width / size
         val gap = cell * 0.08f
-        val style = TextStyle(color = tileText, fontSize = cappedFontSize(cell * 0.45f, this), fontFamily = NumberFont, fontWeight = FontWeight.SemiBold)
         for (i in 0 until size * size - 1) {
             val x = (i % size) * cell
             val y = (i / size) * cell
-            drawRoundRect(blue, Offset(x + gap / 2, y + gap / 2), Size(cell - gap, cell - gap), CornerRadius(cell * 0.18f))
+            val style = TextStyle(
+                color = Color(TileThemes.textArgbForTile(tileTheme, dark, i + 1)),
+                fontSize = cappedFontSize(cell * 0.45f, this),
+                fontFamily = NumberFont,
+                fontWeight = FontWeight.SemiBold,
+            )
+            drawRoundRect(Color(TileThemes.tileArgbForTile(tileTheme, dark, i + 1)), Offset(x + gap / 2, y + gap / 2), Size(cell - gap, cell - gap), CornerRadius(cell * 0.18f))
             val text = measurer.measure((i + 1).toString(), style)
             drawText(text, topLeft = Offset(x + (cell - text.size.width) / 2, y + (cell - text.size.height) / 2))
         }

@@ -303,6 +303,7 @@
     <string name="settings_theme">Tema</string>
     <string name="settings_tile_theme">Tema tile</string>
     <string name="tile_theme_classic">Klasik</string>
+    <string name="tile_theme_colorblind">Ramah buta warna</string>
     <string name="tile_theme_mono">Mono</string>
     <string name="tile_theme_neon">Neon</string>
     <string name="tile_theme_pastel">Pastel</string>

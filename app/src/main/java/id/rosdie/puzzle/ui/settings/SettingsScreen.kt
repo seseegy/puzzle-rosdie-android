@@ -185,6 +185,7 @@ fun SettingsScreen(
                                 TileTheme.NEON -> R.string.tile_theme_neon
                                 TileTheme.PASTEL -> R.string.tile_theme_pastel
                                 TileTheme.MONO -> R.string.tile_theme_mono
+                                TileTheme.COLORBLIND -> R.string.tile_theme_colorblind
                             },
                         )
                     },
@@ -363,12 +364,12 @@ private fun TileThemePreview(theme: TileTheme) {
                     .weight(1f)
                     .aspectRatio(1f)
                     .clip(RoundedCornerShape(12.dp))
-                    .background(Color(TileThemes.tileArgb(theme, dark))),
+                    .background(Color(TileThemes.tileArgbForTile(theme, dark, n))),
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
                     n.toString(),
-                    color = Color(TileThemes.textArgb(theme, dark)),
+                    color = Color(TileThemes.textArgbForTile(theme, dark, n)),
                     style = MaterialTheme.typography.titleLarge,
                 )
             }

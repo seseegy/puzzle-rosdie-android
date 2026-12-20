@@ -364,8 +364,8 @@ private suspend fun animateBack(
 @Composable
 private fun NumberTile(value: Int, fontSize: TextUnit, correct: Boolean, tileSize: Dp, hideNumber: Boolean = false, tileTheme: TileTheme = TileTheme.CLASSIC) {
     val dark = LocalDarkTheme.current
-    val base = Color(TileThemes.tileArgb(tileTheme, dark))
-    val textColor = Color(TileThemes.textArgb(tileTheme, dark))
+    val base = Color(TileThemes.tileArgbForTile(tileTheme, dark, value))
+    val textColor = Color(TileThemes.textArgbForTile(tileTheme, dark, value))
     Box(
         Modifier
             .fillMaxSize()
