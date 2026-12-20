@@ -17,7 +17,7 @@ import id.rosdie.puzzle.domain.solver.SolverStrategy
 
 enum class GameStatus { READY, PLAYING, PAUSED, WON, LOST, AI_SOLVED }
 
-enum class LossReason { OUT_OF_MOVES, OUT_OF_TIME }
+enum class LossReason { OUT_OF_MOVES, OUT_OF_TIME, GHOST_WON }
 
 @Immutable
 sealed interface HintUi {
@@ -110,6 +110,9 @@ data class GameUiState(
     val benchmarkRunning: Boolean = false,
     val benchmarkSamples: List<BenchmarkSample> = emptyList(),
     val benchmarkFailed: Boolean = false,
+    /** Balapan hantu: papan hantu per langkah (indeks 0 = papan awal). */
+    val ghost: Boolean = false,
+    val ghostBoards: List<List<Int>> = emptyList(),
     val hint: HintUi = HintUi.None,
     val ai: AiUi = AiUi.Idle,
     val aiSpeedMs: Int = 300,

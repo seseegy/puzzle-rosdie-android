@@ -32,6 +32,7 @@ import id.rosdie.puzzle.domain.model.GameOutcome
 import id.rosdie.puzzle.domain.model.PassAndPlay
 import id.rosdie.puzzle.domain.model.BenchmarkSample
 import id.rosdie.puzzle.domain.model.DailyArchive
+import id.rosdie.puzzle.domain.model.GhostRace
 import id.rosdie.puzzle.domain.model.Marathon
 import id.rosdie.puzzle.domain.model.Replay
 import id.rosdie.puzzle.domain.model.RowDrills
@@ -166,7 +167,7 @@ class GameViewModel(
         if (challengeText.isNotEmpty()) {
             val data = ChallengeCode.decode(challengeText)
             if (data == null) {
-                startNew(config, passAndPlay = route.passAndPlay)
+                startNew(config, passAndPlay = route.passAndPlay, ghost = route.ghost)
                 _state.update { it.copy(message = GameMessage.INVALID_CHALLENGE) }
             } else {
                 val challengeConfig = config.copy(size = data.size, challenge = ChallengeType.TARGET_MOVES, dailyDate = null)
@@ -175,6 +176,7 @@ class GameViewModel(
                     board = PuzzleState.of(data.size, data.tiles),
                     passAndPlay = route.passAndPlay,
                     challengeTargetMoves = data.targetMoves,
+                    ghost = route.ghost,
                 )
             }
             return
@@ -183,18 +185,18 @@ class GameViewModel(
         if (seedText.isEmpty()) {
             if (route.marathon) {
                 val baseSeed = seeds()
-                startNew(config, seed = baseSeed, passAndPlay = route.passAndPlay, marathon = true, marathonSeed = baseSeed)
+                startNew(config, seed = baseSeed, passAndPlay = route.passAndPlay, marathon = true, marathonSeed = baseSeed, ghost = route.ghost)
             } else {
-                startNew(config, passAndPlay = route.passAndPlay)
+                startNew(config, passAndPlay = route.passAndPlay, ghost = route.ghost)
             }
             return
         }
         val seed = SeedCode.parse(seedText)
         if (seed == null) {
-            startNew(config, passAndPlay = route.passAndPlay)
+            startNew(config, passAndPlay = route.passAndPlay, ghost = route.ghost)
             _state.update { it.copy(message = GameMessage.INVALID_SEED) }
         } else {
-            startNew(config, seed = seed, passAndPlay = route.passAndPlay, marathon = route.marathon, marathonSeed = seed)
+            startNew(config, seed = seed, passAndPlay = route.passAndPlay, marathon = route.marathon, marathonSeed = seed, ghost = route.ghost)
         }
     }
 
@@ -212,6 +214,7 @@ class GameViewModel(
         marathonTimeMs: Long = 0,
         weekly: Boolean = false,
         weeklyBestMoves: Int = 0,
+        ghost: Boolean = false,
     ) {
         cancelBackgroundWork()
         val config = if (requested.mode == GameMode.IMAGE && requested.imageId == null) {
@@ -259,6 +262,8 @@ class GameViewModel(
                 marathonTimeMs = marathonTimeMs,
                 weekly = weekly,
                 weeklyBestMoves = weeklyBestMoves,
+                ghost = ghost,
+                ghostBoards = emptyList(),
                 history = listOf(start.toList()),
                 replayIndex = -1,
                 replayPlaying = false,
@@ -267,6 +272,29 @@ class GameViewModel(
             )
         }
         loadImage(config)
+        if (ghost) prepareGhost(start)
+    }
+
+    /** Solver menyiapkan papan hantu untuk balapan; kegagalan solver mematikan hantu. */
+    private fun prepareGhost(start: PuzzleState) {
+        viewModelScope.launch {
+            val result = solver.solve(
+                start,
+                SolveRequest(mode = SolveMode.QUICK, timeBudgetMs = 20_000, resume = null, onProgress = {}),
+            )
+            if (result is SolverResult.Solved) {
+                val boards = ArrayList<List<Int>>()
+                var current = start
+                boards += current.toList()
+                for (dir in result.moves) {
+                    current = PuzzleEngine.move(current, dir) ?: break
+                    boards += current.toList()
+                }
+                _state.update { if (it.ghost) it.copy(ghostBoards = boards) else it }
+            } else {
+                _state.update { it.copy(ghost = false) }
+            }
+        }
     }
 
     private fun restore(saved: SavedGame) {
@@ -317,6 +345,8 @@ class GameViewModel(
                 marathonTimeMs = 0,
                 weekly = false,
                 weeklyBestMoves = 0,
+                ghost = false,
+                ghostBoards = emptyList(),
                 history = listOf(saved.board.toList()),
                 replayIndex = -1,
                 replayPlaying = false,
@@ -557,7 +587,7 @@ class GameViewModel(
         val s = _state.value
         if (s.config.isDaily) return
         abandonIfNeeded()
-        startNew(s.config, passAndPlay = s.passAndPlay)
+        startNew(s.config, passAndPlay = s.passAndPlay, ghost = s.ghost)
     }
 
     /** Mengganti kesulitan langsung membuat puzzle baru. */
@@ -565,7 +595,7 @@ class GameViewModel(
         val s = _state.value
         if (s.config.isDaily || s.size == size) return
         abandonIfNeeded()
-        startNew(s.config.copy(size = size), passAndPlay = s.passAndPlay)
+        startNew(s.config.copy(size = size), passAndPlay = s.passAndPlay, ghost = s.ghost)
         updateSettings { it.copy(difficulty = Difficulty.fromSize(size)) }
     }
 
@@ -834,6 +864,7 @@ class GameViewModel(
                 marathonBoards = totals.boards,
                 marathonMoves = totals.moves,
                 marathonTimeMs = totals.timeMs,
+                ghost = s.ghost,
             )
             return
         }
@@ -937,6 +968,11 @@ class GameViewModel(
                 if (timeBudgetMs != null && s.status == GameStatus.PLAYING && elapsed >= timeBudgetMs) {
                     _state.update { it.copy(elapsedMs = timeBudgetMs) }
                     onLose(LossReason.OUT_OF_TIME)
+                }
+                if (s.ghost && s.status == GameStatus.PLAYING && s.ghostBoards.size > 1 &&
+                    GhostRace.ghostFinished(elapsed, s.ghostBoards.size - 1, GhostRace.intervalMs(s.size))
+                ) {
+                    onLose(LossReason.GHOST_WON)
                 }
             }
         }

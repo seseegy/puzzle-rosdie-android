@@ -34,6 +34,8 @@ data class GameRoute(
     val dailyDateKey: Int = 0,
     /** Tantangan Mingguan minggu berjalan. */
     val weekly: Boolean = false,
+    /** Balapan hantu melawan solver. */
+    val ghost: Boolean = false,
 ) {
     fun toConfig(): GameConfig = GameConfig(
         size = size,
@@ -44,7 +46,7 @@ data class GameRoute(
     )
 
     companion object {
-        fun newGame(config: GameConfig, seedCode: String? = null, passAndPlay: Boolean = false, challengeCode: String? = null, drillRow: Int = -1, marathon: Boolean = false) = GameRoute(
+        fun newGame(config: GameConfig, seedCode: String? = null, passAndPlay: Boolean = false, challengeCode: String? = null, drillRow: Int = -1, marathon: Boolean = false, ghost: Boolean = false) = GameRoute(
             size = config.size,
             mode = config.mode.name,
             imageId = config.imageId,
@@ -54,6 +56,7 @@ data class GameRoute(
             challengeCode = challengeCode,
             drillRow = drillRow,
             marathon = marathon,
+            ghost = ghost,
         )
     }
 }

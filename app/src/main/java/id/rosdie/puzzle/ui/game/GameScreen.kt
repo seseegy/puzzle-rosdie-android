@@ -35,6 +35,7 @@ import id.rosdie.puzzle.domain.model.StarRating
 import id.rosdie.puzzle.domain.model.TileTheme
 import id.rosdie.puzzle.domain.model.TileThemes
 import id.rosdie.puzzle.domain.model.ChallengeType
+import id.rosdie.puzzle.domain.model.GhostRace
 import id.rosdie.puzzle.domain.model.RowDrills
 import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.UndoTimeline
@@ -324,7 +325,7 @@ fun GameScreen(
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(12.dp),
                     ) {
-                        Hud(state, zenMode = settings.zenMode, blindMode = settings.blindMode)
+                        Hud(state, zenMode = settings.zenMode, blindMode = settings.blindMode, tileTheme = settings.tileTheme)
                         if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty)
                         ControlDock(state, viewModel) { importer.pickFromGallery() }
                         if (state.undoDepth > 0 && !state.isFinished) UndoTimelineCard(state, viewModel)
@@ -345,7 +346,7 @@ fun GameScreen(
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     val content = Modifier.widthIn(max = 560.dp).fillMaxWidth()
-                    Hud(state, content, settings.zenMode, settings.blindMode)
+                    Hud(state, content, settings.zenMode, settings.blindMode, settings.tileTheme)
                     if (!state.config.isDaily) DifficultySelector(state, viewModel::changeDifficulty, content)
                     boardArea(content)
                     ControlDock(state, viewModel, content) { importer.pickFromGallery() }
@@ -410,7 +411,13 @@ fun GameScreen(
             icon = AppIcons.Timer,
             iconTint = MaterialTheme.colorScheme.onErrorContainer,
             iconBackground = MaterialTheme.colorScheme.errorContainer,
-            title = stringResource(if (state.lossReason == LossReason.OUT_OF_TIME) R.string.lost_time_title else R.string.lost_moves_title),
+            title = stringResource(
+                when (state.lossReason) {
+                    LossReason.OUT_OF_TIME -> R.string.lost_time_title
+                    LossReason.GHOST_WON -> R.string.lost_ghost_title
+                    else -> R.string.lost_moves_title
+                },
+            ),
             subtitle = stringResource(R.string.lost_body),
         ) {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -545,7 +552,7 @@ private fun GameTopBar(
  * yang sudah benar. Di mode tantangan, langkah/waktu diganti sisa dan berubah merah saat menipis.
  */
 @Composable
-private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Boolean = false, blindMode: Boolean = false) {
+private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Boolean = false, blindMode: Boolean = false, tileTheme: TileTheme = TileTheme.CLASSIC) {
     val total = state.board.cellCount - 1
     val placed = placedCount(state.board)
     Column(modifier.fillMaxWidth()) {
@@ -593,6 +600,10 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
         if (state.passAndPlay) {
             Spacer(Modifier.height(4.dp))
             PassAndPlayRow(state)
+        }
+        if (state.ghost) {
+            Spacer(Modifier.height(8.dp))
+            GhostRow(state, tileTheme)
         }
         if (state.weekly) {
             Spacer(Modifier.height(4.dp))
@@ -678,6 +689,61 @@ private fun StarForecastRow(state: GameUiState) {
 }
 
 @Composable
+/** Baris balapan hantu: papan mini hantu dan kemajuannya. */
+@Composable
+private fun GhostRow(state: GameUiState, tileTheme: TileTheme) {
+    val total = (state.ghostBoards.size - 1).coerceAtLeast(0)
+    val index = GhostRace.ghostIndexAt(state.elapsedMs, total, GhostRace.intervalMs(state.size))
+    val board = GhostRace.boardAt(state.ghostBoards, index)
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        if (board != null) {
+            GhostMiniBoard(board, state.size, tileTheme, Modifier.size(64.dp))
+            Spacer(Modifier.width(10.dp))
+        }
+        Column(Modifier.weight(1f)) {
+            Text(
+                if (total == 0) stringResource(R.string.ghost_preparing)
+                else stringResource(R.string.ghost_progress, index, total),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(Modifier.height(4.dp))
+            ThinBar(GhostRace.progress(index, total), MaterialTheme.colorScheme.tertiary, Modifier.fillMaxWidth())
+        }
+    }
+}
+
+@Composable
+private fun GhostMiniBoard(tiles: List<Int>, size: Int, tileTheme: TileTheme, modifier: Modifier) {
+    val c = MaterialTheme.colorScheme
+    val measurer = rememberTextMeasurer()
+    val dark = LocalDarkTheme.current
+    Canvas(modifier.clip(RoundedCornerShape(10.dp)).background(c.surfaceContainerHighest).padding(2.dp)) {
+        val cell = this.size.width / size
+        val gap = cell * 0.08f
+        for (i in tiles.indices) {
+            val v = tiles[i]
+            if (v == 0) continue
+            val x = (i % size) * cell
+            val y = (i / size) * cell
+            drawRoundRect(
+                Color(TileThemes.tileArgbForTile(tileTheme, dark, v)),
+                Offset(x + gap / 2, y + gap / 2),
+                Size(cell - gap, cell - gap),
+                CornerRadius(cell * 0.18f),
+            )
+            val style = TextStyle(
+                color = Color(TileThemes.textArgbForTile(tileTheme, dark, v)),
+                fontSize = cappedFontSize(cell * 0.45f, this),
+                fontFamily = NumberFont,
+                fontWeight = FontWeight.SemiBold,
+            )
+            val text = measurer.measure(v.toString(), style)
+            drawText(text, topLeft = Offset(x + (cell - text.size.width) / 2, y + (cell - text.size.height) / 2))
+        }
+    }
+}
+
 private fun HudValue(label: String, value: String, warning: Boolean = false, alignEnd: Boolean = false) {
     val c = MaterialTheme.colorScheme
     Column(
