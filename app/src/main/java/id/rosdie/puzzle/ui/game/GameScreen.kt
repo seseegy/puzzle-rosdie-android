@@ -126,6 +126,7 @@ import id.rosdie.puzzle.domain.model.Difficulty
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.PuzzleState
 import id.rosdie.puzzle.domain.model.Replay
+import id.rosdie.puzzle.domain.model.SolverBenchmark
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.PuzzleBoard
 import id.rosdie.puzzle.ui.components.cappedFontSize
@@ -742,6 +743,65 @@ private fun DifficultySelector(state: GameUiState, onSelect: (Int) -> Unit, modi
     )
 }
 
+/** Benchmark solver: ukur solusi cepat tiga kali pada papan saat ini. */
+@Composable
+private fun BenchmarkSection(state: GameUiState, vm: GameViewModel) {
+    val samples = state.benchmarkSamples
+    Text(stringResource(R.string.benchmark_title), style = MaterialTheme.typography.titleSmall)
+    Spacer(Modifier.height(4.dp))
+    when {
+        state.benchmarkRunning -> {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                CircularProgressIndicator(Modifier.size(18.dp))
+                Spacer(Modifier.width(8.dp))
+                Text(
+                    stringResource(R.string.benchmark_running, samples.size + 1),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Spacer(Modifier.height(8.dp))
+            SecondaryButton(stringResource(R.string.action_cancel), vm::cancelBenchmark, Modifier.fillMaxWidth(), icon = AppIcons.Close)
+        }
+        samples.isNotEmpty() -> {
+            val median = SolverBenchmark.medianTimeMs(samples) ?: 0
+            val best = SolverBenchmark.bestTimeMs(samples) ?: 0
+            val fastest = SolverBenchmark.fastestSample(samples)
+            Text(
+                stringResource(
+                    R.string.benchmark_result,
+                    median,
+                    best,
+                    SolverBenchmark.averageIterations(samples),
+                    fastest?.moves ?: 0,
+                ),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(Modifier.height(8.dp))
+            SecondaryButton(stringResource(R.string.benchmark_again), vm::runBenchmark, Modifier.fillMaxWidth(), icon = AppIcons.Speed)
+        }
+        state.benchmarkFailed -> {
+            Text(
+                stringResource(R.string.benchmark_failed),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(Modifier.height(8.dp))
+            SecondaryButton(stringResource(R.string.benchmark_again), vm::runBenchmark, Modifier.fillMaxWidth(), icon = AppIcons.Speed)
+        }
+        else -> {
+            Text(
+                stringResource(R.string.benchmark_body),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(Modifier.height(8.dp))
+            SecondaryButton(stringResource(R.string.benchmark_run), vm::runBenchmark, Modifier.fillMaxWidth(), icon = AppIcons.Speed)
+        }
+    }
+}
+
 /** Putar ulang permainan yang sudah selesai, bingkai demi bingkai. */
 @Composable
 private fun ReplayCard(state: GameUiState, vm: GameViewModel, modifier: Modifier = Modifier) {
@@ -920,6 +980,8 @@ private fun AiCard(state: GameUiState, vm: GameViewModel, modifier: Modifier = M
         )
         Spacer(Modifier.height(12.dp))
         AiSpeedSlider(state.aiSpeedMs, vm::setAiSpeed)
+        Spacer(Modifier.height(12.dp))
+        BenchmarkSection(state, vm)
     }
 }
 

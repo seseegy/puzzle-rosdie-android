@@ -30,6 +30,7 @@ import id.rosdie.puzzle.domain.model.Direction
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.GameOutcome
 import id.rosdie.puzzle.domain.model.PassAndPlay
+import id.rosdie.puzzle.domain.model.BenchmarkSample
 import id.rosdie.puzzle.domain.model.DailyArchive
 import id.rosdie.puzzle.domain.model.Marathon
 import id.rosdie.puzzle.domain.model.Replay
@@ -637,6 +638,48 @@ class GameViewModel(
 
     // ---------- AI solver ----------
 
+    private var benchmarkJob: Job? = null
+
+    /** Ukur solver cepat tiga kali pada papan saat ini; papan tidak berubah. */
+    fun runBenchmark() {
+        val s = _state.value
+        if (s.benchmarkRunning || s.loading || s.ai !is AiUi.Idle) return
+        val board = s.board
+        _state.update { it.copy(benchmarkRunning = true, benchmarkSamples = emptyList(), benchmarkFailed = false) }
+        benchmarkJob = viewModelScope.launch {
+            val samples = ArrayList<BenchmarkSample>()
+            var failed = false
+            repeat(BENCHMARK_RUNS) {
+                val started = time.elapsedMs()
+                val result = solver.solve(
+                    board,
+                    SolveRequest(mode = SolveMode.QUICK, timeBudgetMs = 15_000, resume = null, onProgress = {}),
+                )
+                val elapsed = time.elapsedMs() - started
+                when (result) {
+                    is SolverResult.Solved -> samples += BenchmarkSample(
+                        timeMs = elapsed,
+                        iterations = result.stats.iterations,
+                        moves = result.moves.size,
+                        optimal = result.optimal,
+                    )
+                    else -> failed = true
+                }
+                _state.update {
+                    it.copy(benchmarkSamples = samples.toList(), benchmarkFailed = failed, benchmarkRunning = !failed)
+                }
+                if (failed) return@launch
+            }
+            _state.update { it.copy(benchmarkRunning = false) }
+        }
+    }
+
+    fun cancelBenchmark() {
+        benchmarkJob?.cancel()
+        benchmarkJob = null
+        _state.update { it.copy(benchmarkRunning = false) }
+    }
+
     fun solveWithAi() = startSolver(SolveMode.BEST, null)
 
     fun quickSolve() = startSolver(SolveMode.QUICK, null)
@@ -959,6 +1002,7 @@ class GameViewModel(
     companion object {
         const val MAX_UNDO = 50
         const val MAX_HISTORY = 1000
+        const val BENCHMARK_RUNS = 3
         private const val TICK_MS = 200L
         private const val SAVE_DEBOUNCE_MS = 1_000L
         private val secureRandom = SecureRandom()

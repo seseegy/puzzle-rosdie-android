@@ -323,6 +323,13 @@
     <string name="replay_play">Putar</string>
     <string name="replay_prev">Sebelumnya</string>
     <string name="replay_title">Putar ulang permainan</string>
+    <string name="benchmark_again">Ukur lagi</string>
+    <string name="benchmark_body">Ukur solusi cepat tiga kali pada papan ini. Papan tidak berubah.</string>
+    <string name="benchmark_failed">Solver melewati anggaran waktu pada papan ini.</string>
+    <string name="benchmark_result">Median %1$d ms · terbaik %2$d ms · rata-rata %3$d iterasi · solusi %4$d langkah</string>
+    <string name="benchmark_run">Ukur solver</string>
+    <string name="benchmark_running">Mengukur… sampel %1$d dari 3</string>
+    <string name="benchmark_title">Benchmark solver</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>

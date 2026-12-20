@@ -8,6 +8,7 @@ import id.rosdie.puzzle.domain.model.ChallengeType
 import id.rosdie.puzzle.domain.model.ChallengeRules
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.PuzzleState
+import id.rosdie.puzzle.domain.model.BenchmarkSample
 import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.solver.ResumeToken
 import id.rosdie.puzzle.domain.solver.SolveMode
@@ -105,6 +106,10 @@ data class GameUiState(
     val history: List<List<Int>> = emptyList(),
     val replayIndex: Int = -1,
     val replayPlaying: Boolean = false,
+    /** Benchmark solver pada papan saat ini. */
+    val benchmarkRunning: Boolean = false,
+    val benchmarkSamples: List<BenchmarkSample> = emptyList(),
+    val benchmarkFailed: Boolean = false,
     val hint: HintUi = HintUi.None,
     val ai: AiUi = AiUi.Idle,
     val aiSpeedMs: Int = 300,
