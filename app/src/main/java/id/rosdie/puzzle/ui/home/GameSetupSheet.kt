@@ -97,6 +97,7 @@ fun GameSetupSheet(
     var challenge by remember { mutableStateOf(initial.challenge) }
     var seedText by remember { mutableStateOf("") }
     var passAndPlay by remember { mutableStateOf(false) }
+    var marathon by remember { mutableStateOf(false) }
     var drillEnabled by remember { mutableStateOf(false) }
     var drillRow by remember { mutableIntStateOf(0) }
     var challengeText by remember { mutableStateOf("") }
@@ -214,6 +215,19 @@ fun GameSetupSheet(
             Spacer(Modifier.height(20.dp))
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
+                    Text(stringResource(R.string.setup_marathon), style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        stringResource(R.string.setup_marathon_desc),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Switch(checked = marathon, onCheckedChange = { marathon = it })
+            }
+
+            Spacer(Modifier.height(20.dp))
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
                     Text(stringResource(R.string.setup_drill), style = MaterialTheme.typography.bodyLarge)
                     Text(
                         stringResource(R.string.setup_drill_desc),
@@ -275,6 +289,7 @@ fun GameSetupSheet(
                             passAndPlay = passAndPlay,
                             challengeCode = challengeText.trim().takeIf { it.isNotEmpty() },
                             drillRow = if (drillEnabled) drillRow.coerceIn(0, size - 2) else -1,
+                            marathon = marathon && !drillEnabled,
                         ),
                     )
                 },

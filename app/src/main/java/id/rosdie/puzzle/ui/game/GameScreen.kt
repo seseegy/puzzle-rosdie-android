@@ -556,6 +556,19 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
             Spacer(Modifier.height(4.dp))
             PassAndPlayRow(state)
         }
+        if (state.marathon) {
+            Spacer(Modifier.height(4.dp))
+            Text(
+                stringResource(
+                    R.string.marathon_hud,
+                    state.marathonBoards + 1,
+                    state.marathonMoves + state.moves,
+                    formatClock(state.marathonTimeMs + state.elapsedMs),
+                ),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
         if (state.drillRow >= 0) {
             Spacer(Modifier.height(4.dp))
             Text(

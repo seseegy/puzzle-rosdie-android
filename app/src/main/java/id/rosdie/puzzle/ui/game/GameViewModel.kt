@@ -30,6 +30,7 @@ import id.rosdie.puzzle.domain.model.Direction
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.domain.model.GameOutcome
 import id.rosdie.puzzle.domain.model.PassAndPlay
+import id.rosdie.puzzle.domain.model.Marathon
 import id.rosdie.puzzle.domain.model.RowDrills
 import id.rosdie.puzzle.domain.model.SurvivalRules
 import id.rosdie.puzzle.domain.model.GameResult
@@ -152,7 +153,12 @@ class GameViewModel(
         }
         val seedText = route.seedCode?.trim().orEmpty()
         if (seedText.isEmpty()) {
-            startNew(config, passAndPlay = route.passAndPlay)
+            if (route.marathon) {
+                val baseSeed = seeds()
+                startNew(config, seed = baseSeed, passAndPlay = route.passAndPlay, marathon = true, marathonSeed = baseSeed)
+            } else {
+                startNew(config, passAndPlay = route.passAndPlay)
+            }
             return
         }
         val seed = SeedCode.parse(seedText)
@@ -160,7 +166,7 @@ class GameViewModel(
             startNew(config, passAndPlay = route.passAndPlay)
             _state.update { it.copy(message = GameMessage.INVALID_SEED) }
         } else {
-            startNew(config, seed = seed, passAndPlay = route.passAndPlay)
+            startNew(config, seed = seed, passAndPlay = route.passAndPlay, marathon = route.marathon, marathonSeed = seed)
         }
     }
 
@@ -171,6 +177,11 @@ class GameViewModel(
         passAndPlay: Boolean = false,
         challengeTargetMoves: Int? = null,
         drillRow: Int = -1,
+        marathon: Boolean = false,
+        marathonSeed: Long = 0,
+        marathonBoards: Int = 0,
+        marathonMoves: Int = 0,
+        marathonTimeMs: Long = 0,
     ) {
         cancelBackgroundWork()
         val config = if (requested.mode == GameMode.IMAGE && requested.imageId == null) {
@@ -211,6 +222,11 @@ class GameViewModel(
                 survivalBestRows = 0,
                 drillRow = drillRow,
                 drillDone = false,
+                marathon = marathon,
+                marathonSeed = marathonSeed,
+                marathonBoards = marathonBoards,
+                marathonMoves = marathonMoves,
+                marathonTimeMs = marathonTimeMs,
                 undoDepth = 0,
                 undoBoards = emptyList(),
             )
@@ -259,6 +275,11 @@ class GameViewModel(
                 survivalBestRows = 0,
                 drillRow = -1,
                 drillDone = false,
+                marathon = false,
+                marathonSeed = 0,
+                marathonBoards = 0,
+                marathonMoves = 0,
+                marathonTimeMs = 0,
                 undoDepth = undoStack.size,
                 undoBoards = undoBoards(),
             )
@@ -667,6 +688,32 @@ class GameViewModel(
         hintJob?.cancel()
         val s = _state.value
         val result = buildResult(GameOutcome.WON)
+        if (s.marathon) {
+            // Maraton: catat hasil papan ini, lalu papan berikutnya mulai otomatis.
+            val totals = Marathon.addBoard(
+                Marathon.Totals(s.marathonBoards, s.marathonMoves, s.marathonTimeMs),
+                result.moves,
+                s.elapsedMs,
+            )
+            val session = sessionId
+            persistScope.launch {
+                games.recordResult(result)
+                games.clearSavedGame(session)
+                achievements.evaluate(games.getAllResults(), images.customCount())
+            }
+            feedback.win()
+            startNew(
+                s.config,
+                seed = Marathon.seedForBoard(s.marathonSeed, totals.boards),
+                passAndPlay = s.passAndPlay,
+                marathon = true,
+                marathonSeed = s.marathonSeed,
+                marathonBoards = totals.boards,
+                marathonMoves = totals.moves,
+                marathonTimeMs = totals.timeMs,
+            )
+            return
+        }
         _state.update { it.copy(status = GameStatus.WON) }
         feedback.win()
         val session = sessionId

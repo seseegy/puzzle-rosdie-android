@@ -92,6 +92,12 @@ data class GameUiState(
     /** Latihan baris: baris target (-1 = bukan latihan) dan status selesai. */
     val drillRow: Int = -1,
     val drillDone: Boolean = false,
+    /** Mode Maraton: papan berikutnya mulai otomatis, total terus bertambah. */
+    val marathon: Boolean = false,
+    val marathonSeed: Long = 0,
+    val marathonBoards: Int = 0,
+    val marathonMoves: Int = 0,
+    val marathonTimeMs: Long = 0,
     val hint: HintUi = HintUi.None,
     val ai: AiUi = AiUi.Idle,
     val aiSpeedMs: Int = 300,

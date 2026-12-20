@@ -28,6 +28,8 @@ data class GameRoute(
     val challengeCode: String? = null,
     /** Baris latihan RowDrills, -1 untuk permainan biasa. */
     val drillRow: Int = -1,
+    /** Mode Maraton: papan berikutnya mulai otomatis setelah selesai. */
+    val marathon: Boolean = false,
 ) {
     fun toConfig(): GameConfig = GameConfig(
         size = size,
@@ -38,7 +40,7 @@ data class GameRoute(
     )
 
     companion object {
-        fun newGame(config: GameConfig, seedCode: String? = null, passAndPlay: Boolean = false, challengeCode: String? = null, drillRow: Int = -1) = GameRoute(
+        fun newGame(config: GameConfig, seedCode: String? = null, passAndPlay: Boolean = false, challengeCode: String? = null, drillRow: Int = -1, marathon: Boolean = false) = GameRoute(
             size = config.size,
             mode = config.mode.name,
             imageId = config.imageId,
@@ -47,6 +49,7 @@ data class GameRoute(
             passAndPlay = passAndPlay,
             challengeCode = challengeCode,
             drillRow = drillRow,
+            marathon = marathon,
         )
     }
 }

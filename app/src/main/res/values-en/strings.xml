@@ -304,6 +304,9 @@
     <string name="setup_drill">Row drills</string>
     <string name="setup_drill_desc">Rows above the target start solved; complete the target row</string>
     <string name="setup_drill_row">Target row</string>
+    <string name="marathon_hud">Marathon · board %1$d · %2$d total moves · %3$s</string>
+    <string name="setup_marathon">Marathon mode</string>
+    <string name="setup_marathon_desc">The next board starts automatically; moves and time keep adding up</string>
     <string name="haptic_punchy">Punchy</string>
     <string name="haptic_soft">Soft</string>
     <string name="haptic_standard">Standard</string>
