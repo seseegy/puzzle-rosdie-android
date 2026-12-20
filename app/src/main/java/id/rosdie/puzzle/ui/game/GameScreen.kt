@@ -556,6 +556,15 @@ private fun Hud(state: GameUiState, modifier: Modifier = Modifier, zenMode: Bool
             Spacer(Modifier.height(4.dp))
             PassAndPlayRow(state)
         }
+        if (state.weekly) {
+            Spacer(Modifier.height(4.dp))
+            Text(
+                if (state.weeklyBestMoves > 0) stringResource(R.string.weekly_hud_best, state.weeklyBestMoves)
+                else stringResource(R.string.weekly_hud),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
         if (state.marathon) {
             Spacer(Modifier.height(4.dp))
             Text(

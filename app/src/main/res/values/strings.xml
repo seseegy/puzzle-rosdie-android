@@ -310,6 +310,12 @@
     <string name="setup_marathon_desc">Papan berikutnya mulai otomatis; langkah dan waktu terus bertambah</string>
     <string name="calendar_play">ketuk untuk memainkan Puzzle Harian tanggal ini</string>
     <string name="calendar_hint">Ketuk tanggal untuk memainkan arsip Puzzle Harian hari itu.</string>
+    <string name="home_weekly">Tantangan Mingguan</string>
+    <string name="home_weekly_best">Rekor minggu ini: %1$d langkah</string>
+    <string name="home_weekly_body">Satu papan %1$d×%2$d untuk semua pemain, Senin sampai Minggu</string>
+    <string name="home_weekly_none">Belum ada rekor minggu ini</string>
+    <string name="weekly_hud">Tantangan Mingguan: selesaikan dengan langkah sesedikit mungkin</string>
+    <string name="weekly_hud_best">Tantangan Mingguan · rekor kamu %1$d langkah</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>

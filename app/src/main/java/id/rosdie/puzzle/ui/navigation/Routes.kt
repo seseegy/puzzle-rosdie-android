@@ -32,6 +32,8 @@ data class GameRoute(
     val marathon: Boolean = false,
     /** Arsip Puzzle Harian: kunci tanggal yyyymmdd, 0 untuk bukan arsip. */
     val dailyDateKey: Int = 0,
+    /** Tantangan Mingguan minggu berjalan. */
+    val weekly: Boolean = false,
 ) {
     fun toConfig(): GameConfig = GameConfig(
         size = size,

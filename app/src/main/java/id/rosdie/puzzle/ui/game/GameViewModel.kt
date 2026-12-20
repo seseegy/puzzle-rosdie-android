@@ -34,6 +34,7 @@ import id.rosdie.puzzle.domain.model.DailyArchive
 import id.rosdie.puzzle.domain.model.Marathon
 import id.rosdie.puzzle.domain.model.RowDrills
 import id.rosdie.puzzle.domain.model.SurvivalRules
+import id.rosdie.puzzle.domain.model.WeeklyChallenge
 import id.rosdie.puzzle.domain.model.GameResult
 import id.rosdie.puzzle.domain.model.PuzzleState
 import id.rosdie.puzzle.domain.model.StarRating
@@ -110,6 +111,7 @@ class GameViewModel(
                         _state.update { it.copy(message = GameMessage.SAVED_GAME_MISSING) }
                     }
                 }
+                route.weekly -> startWeekly()
                 route.dailyDateKey > 0 -> {
                     // Arsip harian: hasil hanya tercatat sebagai harian bila dimenangkan pada hari yang sama
                     // (aturan buildResult), jadi arsip masa lalu adalah latihan.
@@ -130,6 +132,20 @@ class GameViewModel(
     }
 
     // ---------- Siklus permainan ----------
+
+    private fun startWeekly() {
+        val today = time.todayKey()
+        val week = WeeklyChallenge.weekKey(today)
+        val size = WeeklyChallenge.sizeForWeek(week)
+        val seed = WeeklyChallenge.seedForWeek(week)
+        val config = GameConfig(size, GameMode.NUMBERS, null, ChallengeType.NORMAL, null)
+        val best = if (WeeklyChallenge.isCurrentWeek(settings.value.weeklyBestWeek, today)) {
+            settings.value.weeklyBestMoves
+        } else {
+            0
+        }
+        startNew(config, PuzzleEngine.shuffle(size, seed), seed = seed, weekly = true, weeklyBestMoves = best)
+    }
 
     private fun startDaily(dateKey: Int) {
         val config = GameConfig(PuzzleEngine.DAILY_SIZE, GameMode.NUMBERS, null, ChallengeType.NORMAL, dateKey)
@@ -192,6 +208,8 @@ class GameViewModel(
         marathonBoards: Int = 0,
         marathonMoves: Int = 0,
         marathonTimeMs: Long = 0,
+        weekly: Boolean = false,
+        weeklyBestMoves: Int = 0,
     ) {
         cancelBackgroundWork()
         val config = if (requested.mode == GameMode.IMAGE && requested.imageId == null) {
@@ -237,6 +255,8 @@ class GameViewModel(
                 marathonBoards = marathonBoards,
                 marathonMoves = marathonMoves,
                 marathonTimeMs = marathonTimeMs,
+                weekly = weekly,
+                weeklyBestMoves = weeklyBestMoves,
                 undoDepth = 0,
                 undoBoards = emptyList(),
             )
@@ -290,6 +310,8 @@ class GameViewModel(
                 marathonBoards = 0,
                 marathonMoves = 0,
                 marathonTimeMs = 0,
+                weekly = false,
+                weeklyBestMoves = 0,
                 undoDepth = undoStack.size,
                 undoBoards = undoBoards(),
             )
@@ -698,6 +720,14 @@ class GameViewModel(
         hintJob?.cancel()
         val s = _state.value
         val result = buildResult(GameOutcome.WON)
+        if (s.weekly) {
+            val today = time.todayKey()
+            val week = WeeklyChallenge.weekKey(today)
+            updateSettings { cur ->
+                val best = if (cur.weeklyBestWeek == week) cur.weeklyBestMoves else 0
+                cur.copy(weeklyBestWeek = week, weeklyBestMoves = WeeklyChallenge.improvedBest(best, result.moves))
+            }
+        }
         if (s.marathon) {
             // Maraton: catat hasil papan ini, lalu papan berikutnya mulai otomatis.
             val totals = Marathon.addBoard(

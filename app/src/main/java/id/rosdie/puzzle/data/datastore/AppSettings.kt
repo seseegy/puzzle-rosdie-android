@@ -43,6 +43,9 @@ data class AppSettings(
     val imageNumbers: Boolean = true,
     /** Filter tampilan tile mode gambar. */
     val imageFilter: ImageFilter = ImageFilter.NONE,
+    /** Rekor Tantangan Mingguan: kunci minggu dan langkah terbaik. */
+    val weeklyBestWeek: Int = 0,
+    val weeklyBestMoves: Int = 0,
 ) {
     companion object {
         const val MIN_AI_SPEED_MS = 50

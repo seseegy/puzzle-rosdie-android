@@ -75,6 +75,7 @@ fun PuzzleNavHost(
                 onPlay = { nav.navigate(it) },
                 onResume = { nav.navigate(GameRoute(resume = true)) },
                 onDaily = { nav.navigate(GameRoute(daily = true)) },
+                onWeekly = { nav.navigate(GameRoute(weekly = true)) },
                 onGallery = { nav.navigate(GalleryRoute) },
                 onStats = { nav.navigate(StatsRoute) },
                 onHowTo = { nav.navigate(HowToRoute) },

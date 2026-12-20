@@ -98,6 +98,9 @@ data class GameUiState(
     val marathonBoards: Int = 0,
     val marathonMoves: Int = 0,
     val marathonTimeMs: Long = 0,
+    /** Tantangan Mingguan: aktif dan rekor langkah minggu ini (0 = belum ada). */
+    val weekly: Boolean = false,
+    val weeklyBestMoves: Int = 0,
     val hint: HintUi = HintUi.None,
     val ai: AiUi = AiUi.Idle,
     val aiSpeedMs: Int = 300,

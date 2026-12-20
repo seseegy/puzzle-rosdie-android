@@ -42,6 +42,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             prefs[TILE_THEME] = next.tileTheme.name
             prefs[IMAGE_NUMBERS] = next.imageNumbers
             prefs[IMAGE_FILTER] = next.imageFilter.name
+            prefs[WEEKLY_BEST_WEEK] = next.weeklyBestWeek
+            prefs[WEEKLY_BEST_MOVES] = next.weeklyBestMoves
         }
     }
 
@@ -71,6 +73,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
             tileTheme = enumOr(this[TILE_THEME], d.tileTheme),
             imageNumbers = this[IMAGE_NUMBERS] ?: d.imageNumbers,
             imageFilter = enumOr(this[IMAGE_FILTER], d.imageFilter),
+            weeklyBestWeek = this[WEEKLY_BEST_WEEK] ?: d.weeklyBestWeek,
+            weeklyBestMoves = this[WEEKLY_BEST_MOVES] ?: d.weeklyBestMoves,
         )
     }
 
@@ -97,6 +101,8 @@ class SettingsRepository(private val store: DataStore<Preferences>) {
         val TILE_THEME = stringPreferencesKey("tile_theme")
         val IMAGE_NUMBERS = booleanPreferencesKey("image_numbers")
         val IMAGE_FILTER = stringPreferencesKey("image_filter")
+        val WEEKLY_BEST_WEEK = intPreferencesKey("weekly_best_week")
+        val WEEKLY_BEST_MOVES = intPreferencesKey("weekly_best_moves")
     }
 }
 

@@ -64,7 +64,9 @@ import id.rosdie.puzzle.data.repository.GameConfig
 import id.rosdie.puzzle.ui.navigation.GameRoute
 import id.rosdie.puzzle.data.repository.SavedGame
 import id.rosdie.puzzle.data.repository.StatsSummary
+import id.rosdie.puzzle.data.datastore.AppSettings
 import id.rosdie.puzzle.domain.model.ChallengeType
+import id.rosdie.puzzle.domain.model.WeeklyChallenge
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.IconBadge
@@ -86,6 +88,7 @@ fun HomeScreen(
     onPlay: (GameRoute) -> Unit,
     onResume: () -> Unit,
     onDaily: () -> Unit,
+    onWeekly: () -> Unit = {},
     onGallery: () -> Unit,
     onStats: () -> Unit,
     onHowTo: () -> Unit,
@@ -113,6 +116,7 @@ fun HomeScreen(
                 Hero(state, content, onPlay = { showSetup = true })
                 state.saved?.let { ContinueCard(it, onResume, content) }
                 DailyCard(state.stats, onDaily, content)
+                WeeklyCard(state.settings, onWeekly, content)
                 NavList(state, content, onGallery, onStats, onHowTo, onSettings)
                 RecordsCard(state.stats, state.loading, content)
             }
@@ -274,6 +278,39 @@ private fun DailyCard(stats: StatsSummary?, onClick: () -> Unit, modifier: Modif
                     Icon(AppIcons.Fire, null, tint = accentTextColor())
                     Text(stringResource(R.string.streak_days_short, streak), style = MaterialTheme.typography.titleMedium.merge(TabularNumbers))
                 }
+            }
+        }
+    }
+}
+
+/** Tantangan Mingguan: satu papan bersama Senin sampai Minggu, dengan rekor pribadi. */
+@Composable
+private fun WeeklyCard(settings: AppSettings, onClick: () -> Unit, modifier: Modifier) {
+    val c = MaterialTheme.colorScheme
+    val todayKey = remember {
+        val cal = Calendar.getInstance()
+        cal.get(Calendar.YEAR) * 10_000 + (cal.get(Calendar.MONTH) + 1) * 100 + cal.get(Calendar.DAY_OF_MONTH)
+    }
+    val week = WeeklyChallenge.weekKey(todayKey)
+    val size = WeeklyChallenge.sizeForWeek(week)
+    val best = if (WeeklyChallenge.isCurrentWeek(settings.weeklyBestWeek, todayKey)) settings.weeklyBestMoves else 0
+    AppCard(modifier, onClick = onClick) {
+        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+            IconBadge(AppIcons.Trophy, tone = Tone.PRIMARY, size = 44.dp)
+            Spacer(Modifier.width(14.dp))
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.home_weekly), style = MaterialTheme.typography.titleMedium)
+                Text(
+                    stringResource(R.string.home_weekly_body, size, size),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = c.onSurfaceVariant,
+                )
+                Text(
+                    if (best > 0) stringResource(R.string.home_weekly_best, best)
+                    else stringResource(R.string.home_weekly_none),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = c.onSurfaceVariant,
+                )
             }
         }
     }
