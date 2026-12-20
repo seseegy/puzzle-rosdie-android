@@ -338,6 +338,9 @@
     <string name="lost_ghost_title">Hantu selesai lebih dulu</string>
     <string name="setup_ghost">Balapan hantu</string>
     <string name="setup_ghost_desc">Solver menyelesaikan papan yang sama; selesaikan sebelum hantu</string>
+    <string name="home_attract">Demo solver</string>
+    <string name="home_attract_body">Biarkan Beranda diam 20 detik dan papan demo akan bermain sendiri.</string>
+    <string name="home_attract_playing">Demo berjalan. Ketuk kartu ini untuk berhenti.</string>
     <string name="haptic_punchy">Kuat</string>
     <string name="haptic_soft">Lembut</string>
     <string name="haptic_standard">Standar</string>

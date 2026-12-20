@@ -27,6 +27,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -66,7 +67,14 @@ import id.rosdie.puzzle.data.repository.SavedGame
 import id.rosdie.puzzle.data.repository.StatsSummary
 import id.rosdie.puzzle.data.datastore.AppSettings
 import id.rosdie.puzzle.domain.model.ChallengeType
+import id.rosdie.puzzle.domain.engine.PuzzleEngine
+import id.rosdie.puzzle.domain.model.AttractMode
+import id.rosdie.puzzle.domain.model.PuzzleState
+import id.rosdie.puzzle.domain.model.TileTheme
 import id.rosdie.puzzle.domain.model.WeeklyChallenge
+import id.rosdie.puzzle.domain.solver.SolveMode
+import id.rosdie.puzzle.domain.solver.SolveRequest
+import id.rosdie.puzzle.domain.solver.SolverResult
 import id.rosdie.puzzle.domain.model.GameMode
 import id.rosdie.puzzle.ui.components.AppIcons
 import id.rosdie.puzzle.ui.components.IconBadge
@@ -117,6 +125,7 @@ fun HomeScreen(
                 state.saved?.let { ContinueCard(it, onResume, content) }
                 DailyCard(state.stats, onDaily, content)
                 WeeklyCard(state.settings, onWeekly, content)
+                AttractCard(container, state.settings.tileTheme, content)
                 NavList(state, content, onGallery, onStats, onHowTo, onSettings)
                 RecordsCard(state.stats, state.loading, content)
             }
@@ -310,6 +319,63 @@ private fun WeeklyCard(settings: AppSettings, onClick: () -> Unit, modifier: Mod
                     else stringResource(R.string.home_weekly_none),
                     style = MaterialTheme.typography.labelMedium,
                     color = c.onSurfaceVariant,
+                )
+            }
+        }
+    }
+}
+
+/**
+ * Mode penarik perhatian: setelah Beranda diam 20 detik, papan demo memutar
+ * solusi solver berulang-ulang. Ketuk kartu untuk menghentikan demo.
+ */
+@Composable
+private fun AttractCard(container: AppContainer, tileTheme: TileTheme, modifier: Modifier) {
+    var idleMs by remember { mutableLongStateOf(0L) }
+    var boards by remember { mutableStateOf<List<List<Int>>>(emptyList()) }
+    LaunchedEffect(Unit) {
+        val start = PuzzleEngine.shuffle(AttractMode.DEMO_SIZE, AttractMode.DEMO_SEED)
+        val result = container.solver.solve(
+            start,
+            SolveRequest(mode = SolveMode.QUICK, timeBudgetMs = 10_000, resume = null, onProgress = {}),
+        )
+        if (result is SolverResult.Solved) {
+            val frames = ArrayList<List<Int>>()
+            var current = start
+            frames += current.toList()
+            for (dir in result.moves) {
+                current = PuzzleEngine.move(current, dir) ?: break
+                frames += current.toList()
+            }
+            boards = frames
+        }
+    }
+    LaunchedEffect(Unit) {
+        while (true) {
+            kotlinx.coroutines.delay(250)
+            idleMs += 250
+        }
+    }
+    val playing = AttractMode.shouldStart(idleMs) && boards.isNotEmpty()
+    AppCard(modifier, onClick = { idleMs = 0 }) {
+        Column(Modifier.padding(16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(stringResource(R.string.home_attract), style = MaterialTheme.typography.titleMedium)
+            Spacer(Modifier.height(4.dp))
+            Text(
+                stringResource(if (playing) R.string.home_attract_playing else R.string.home_attract_body),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.Center,
+            )
+            if (playing) {
+                Spacer(Modifier.height(12.dp))
+                val frame = AttractMode.frameAt(idleMs - AttractMode.IDLE_MS, boards.size - 1)
+                PuzzleBoard(
+                    board = PuzzleState.of(AttractMode.DEMO_SIZE, boards[frame]),
+                    interactive = false,
+                    markCorrect = true,
+                    tileTheme = tileTheme,
+                    modifier = Modifier.widthIn(max = 280.dp).fillMaxWidth(),
                 )
             }
         }

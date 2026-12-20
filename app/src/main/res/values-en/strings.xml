@@ -337,6 +337,9 @@
     <string name="lost_ghost_title">The ghost finished first</string>
     <string name="setup_ghost">Ghost race</string>
     <string name="setup_ghost_desc">The solver races the same board; finish before the ghost</string>
+    <string name="home_attract">Solver demo</string>
+    <string name="home_attract_body">Leave Home idle for 20 seconds and the demo board plays itself.</string>
+    <string name="home_attract_playing">Demo playing. Tap this card to stop.</string>
     <string name="haptic_punchy">Punchy</string>
     <string name="haptic_soft">Soft</string>
     <string name="haptic_standard">Standard</string>
