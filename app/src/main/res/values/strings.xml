@@ -533,4 +533,6 @@
     <string name="feature_colorcontrast_desc">Periksa kontras warna tile agar mudah dibaca</string>
     <string name="feature_largetextscale_title">Teks Besar</string>
     <string name="feature_largetextscale_desc">Ukuran teks lebih besar untuk angka tile</string>
+    <string name="feature_onehandmode_title">Mode Satu Tangan</string>
+    <string name="feature_onehandmode_desc">Papan bergeser ke sisi ibu jari untuk main satu tangan</string>
 </resources>

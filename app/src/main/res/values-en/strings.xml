@@ -532,4 +532,6 @@
     <string name="feature_colorcontrast_desc">Check tile color contrast for readability</string>
     <string name="feature_largetextscale_title">Large Text</string>
     <string name="feature_largetextscale_desc">Larger text sizes for tile numbers</string>
+    <string name="feature_onehandmode_title">One-Hand Mode</string>
+    <string name="feature_onehandmode_desc">The board shifts to the thumb side for one-hand play</string>
 </resources>
