@@ -530,4 +530,6 @@
     <string name="feature_hapticrhythm_desc">Rhythmic vibration patterns for moves and wins</string>
     <string name="feature_colorcontrast_title">Color Contrast</string>
     <string name="feature_colorcontrast_desc">Check tile color contrast for readability</string>
+    <string name="feature_largetextscale_title">Large Text</string>
+    <string name="feature_largetextscale_desc">Larger text sizes for tile numbers</string>
 </resources>

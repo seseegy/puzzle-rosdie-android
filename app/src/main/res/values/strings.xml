@@ -531,4 +531,6 @@
     <string name="feature_hapticrhythm_desc">Pola getaran berirama untuk gerakan dan kemenangan</string>
     <string name="feature_colorcontrast_title">Kontras Warna</string>
     <string name="feature_colorcontrast_desc">Periksa kontras warna tile agar mudah dibaca</string>
+    <string name="feature_largetextscale_title">Teks Besar</string>
+    <string name="feature_largetextscale_desc">Ukuran teks lebih besar untuk angka tile</string>
 </resources>
