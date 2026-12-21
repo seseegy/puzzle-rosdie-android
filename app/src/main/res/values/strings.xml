@@ -523,4 +523,6 @@
     <string name="feature_tiledistancemap_desc">Pelatih menunjukkan jarak tiap tile ke rumahnya</string>
     <string name="feature_sessionsummary_title">Ringkasan Sesi</string>
     <string name="feature_sessionsummary_desc">Lihat ringkasan sesi bermainmu saat selesai</string>
+    <string name="feature_achievementprogress_title">Kemajuan Pencapaian</string>
+    <string name="feature_achievementprogress_desc">Lihat seberapa dekat kamu dengan tiap pencapaian</string>
 </resources>
