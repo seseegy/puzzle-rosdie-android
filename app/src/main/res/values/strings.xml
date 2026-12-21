@@ -521,4 +521,6 @@
     <string name="feature_scrambledepth_desc">Nilai kesulitan papan dari jarak dan inversi tile</string>
     <string name="feature_tiledistancemap_title">Peta Jarak Tile</string>
     <string name="feature_tiledistancemap_desc">Pelatih menunjukkan jarak tiap tile ke rumahnya</string>
+    <string name="feature_sessionsummary_title">Ringkasan Sesi</string>
+    <string name="feature_sessionsummary_desc">Lihat ringkasan sesi bermainmu saat selesai</string>
 </resources>

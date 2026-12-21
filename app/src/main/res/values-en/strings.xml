@@ -520,4 +520,6 @@
     <string name="feature_scrambledepth_desc">Rate board difficulty from tile distance and inversions</string>
     <string name="feature_tiledistancemap_title">Tile Distance Map</string>
     <string name="feature_tiledistancemap_desc">The coach shows each tile distance to home</string>
+    <string name="feature_sessionsummary_title">Session Summary</string>
+    <string name="feature_sessionsummary_desc">See a summary of your play session when you finish</string>
 </resources>
