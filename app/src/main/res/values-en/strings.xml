@@ -528,4 +528,6 @@
     <string name="feature_soundscales_desc">Choose a musical scale for tile feedback</string>
     <string name="feature_hapticrhythm_title">Haptic Rhythm</string>
     <string name="feature_hapticrhythm_desc">Rhythmic vibration patterns for moves and wins</string>
+    <string name="feature_colorcontrast_title">Color Contrast</string>
+    <string name="feature_colorcontrast_desc">Check tile color contrast for readability</string>
 </resources>

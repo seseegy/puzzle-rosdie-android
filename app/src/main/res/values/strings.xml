@@ -529,4 +529,6 @@
     <string name="feature_soundscales_desc">Pilih tangga nada untuk umpan balik musikal</string>
     <string name="feature_hapticrhythm_title">Ritme Getaran</string>
     <string name="feature_hapticrhythm_desc">Pola getaran berirama untuk gerakan dan kemenangan</string>
+    <string name="feature_colorcontrast_title">Kontras Warna</string>
+    <string name="feature_colorcontrast_desc">Periksa kontras warna tile agar mudah dibaca</string>
 </resources>
