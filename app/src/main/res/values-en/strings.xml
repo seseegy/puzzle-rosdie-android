@@ -498,4 +498,6 @@
     <string name="feature_moveefficiency_desc">Grade how close your moves are to the optimal solution</string>
     <string name="feature_hintbudget_title">Hint Budget</string>
     <string name="feature_hintbudget_desc">Limited hints per game, refill by completing rows</string>
+    <string name="feature_boardmirror_title">Board Mirror</string>
+    <string name="feature_boardmirror_desc">Practice with mirrored and rotated boards</string>
 </resources>

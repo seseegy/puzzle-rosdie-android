@@ -499,4 +499,6 @@
     <string name="feature_moveefficiency_desc">Nilai seberapa dekat gerakanmu dengan solusi optimal</string>
     <string name="feature_hintbudget_title">Anggaran Petunjuk</string>
     <string name="feature_hintbudget_desc">Petunjuk terbatas per permainan, isi ulang dengan menyelesaikan baris</string>
+    <string name="feature_boardmirror_title">Cermin Papan</string>
+    <string name="feature_boardmirror_desc">Latihan dengan papan tercermin dan terputar</string>
 </resources>
