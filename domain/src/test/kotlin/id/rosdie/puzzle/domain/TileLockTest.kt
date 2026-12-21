@@ -11,7 +11,7 @@ class TileLockTest {
     @Test
     fun `home tiles lock`() {
         assertEquals(setOf(0, 1, 3, 5, 6, 7), TileLock.lockedIndices(listOf(1, 2, 5, 4, 3, 6, 7, 8, 0)))
-        assertEquals(emptySet<Int>(), TileLock.lockedIndices(listOf(2, 1, 3, 0)))
+        assertEquals(emptySet<Int>(), TileLock.lockedIndices(listOf(2, 3, 1, 0)))
     }
 
     @Test
