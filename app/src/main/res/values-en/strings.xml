@@ -526,4 +526,6 @@
     <string name="feature_achievementprogress_desc">See how close you are to each achievement</string>
     <string name="feature_soundscales_title">Sound Scales</string>
     <string name="feature_soundscales_desc">Choose a musical scale for tile feedback</string>
+    <string name="feature_hapticrhythm_title">Haptic Rhythm</string>
+    <string name="feature_hapticrhythm_desc">Rhythmic vibration patterns for moves and wins</string>
 </resources>

@@ -527,4 +527,6 @@
     <string name="feature_achievementprogress_desc">Lihat seberapa dekat kamu dengan tiap pencapaian</string>
     <string name="feature_soundscales_title">Tangga Nada Suara</string>
     <string name="feature_soundscales_desc">Pilih tangga nada untuk umpan balik musikal</string>
+    <string name="feature_hapticrhythm_title">Ritme Getaran</string>
+    <string name="feature_hapticrhythm_desc">Pola getaran berirama untuk gerakan dan kemenangan</string>
 </resources>
