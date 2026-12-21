@@ -491,4 +491,6 @@
     <string name="feature_saveslots_desc">Simpan tiga permainan untuk tiap mode</string>
     <string name="feature_interactivetutorial_title">Tutorial Interaktif</string>
     <string name="feature_interactivetutorial_desc">Selesaikan papan pertama dengan panduan langkah demi langkah</string>
+    <string name="feature_homewidgetstatus_title">Widget Layar Utama</string>
+    <string name="feature_homewidgetstatus_desc">Lihat status puzzle harian dan rentetan dari layar utama</string>
 </resources>
