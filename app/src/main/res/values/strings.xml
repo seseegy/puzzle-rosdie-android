@@ -503,4 +503,6 @@
     <string name="feature_boardmirror_desc">Latihan dengan papan tercermin dan terputar</string>
     <string name="feature_tilelock_title">Kunci Tile</string>
     <string name="feature_tilelock_desc">Tile yang sudah benar terkunci dan tidak bisa digeser</string>
+    <string name="feature_fogmode_title">Mode Kabut</string>
+    <string name="feature_fogmode_desc">Hanya tile di dekat kotak kosong yang terlihat</string>
 </resources>
