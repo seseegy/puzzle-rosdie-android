@@ -489,4 +489,6 @@
     </string-array>
     <string name="feature_saveslots_title">Slot Simpan</string>
     <string name="feature_saveslots_desc">Simpan tiga permainan untuk tiap mode</string>
+    <string name="feature_interactivetutorial_title">Tutorial Interaktif</string>
+    <string name="feature_interactivetutorial_desc">Selesaikan papan pertama dengan panduan langkah demi langkah</string>
 </resources>

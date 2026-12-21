@@ -488,4 +488,6 @@
     </string-array>
     <string name="feature_saveslots_title">Save Slots</string>
     <string name="feature_saveslots_desc">Keep three saved games per mode</string>
+    <string name="feature_interactivetutorial_title">Interactive Tutorial</string>
+    <string name="feature_interactivetutorial_desc">Solve your first board with step-by-step guidance</string>
 </resources>
