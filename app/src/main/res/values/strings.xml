@@ -505,4 +505,6 @@
     <string name="feature_tilelock_desc">Tile yang sudah benar terkunci dan tidak bisa digeser</string>
     <string name="feature_fogmode_title">Mode Kabut</string>
     <string name="feature_fogmode_desc">Hanya tile di dekat kotak kosong yang terlihat</string>
+    <string name="feature_sprintmode_title">Mode Sprint</string>
+    <string name="feature_sprintmode_desc">Selesaikan papan di bawah batas gerakan</string>
 </resources>

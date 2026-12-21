@@ -504,4 +504,6 @@
     <string name="feature_tilelock_desc">Correct tiles lock in place and cannot move</string>
     <string name="feature_fogmode_title">Fog Mode</string>
     <string name="feature_fogmode_desc">Only tiles near the blank stay visible</string>
+    <string name="feature_sprintmode_title">Sprint Mode</string>
+    <string name="feature_sprintmode_desc">Solve the board under a move limit</string>
 </resources>
