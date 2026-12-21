@@ -524,4 +524,6 @@
     <string name="feature_sessionsummary_desc">See a summary of your play session when you finish</string>
     <string name="feature_achievementprogress_title">Achievement Progress</string>
     <string name="feature_achievementprogress_desc">See how close you are to each achievement</string>
+    <string name="feature_soundscales_title">Sound Scales</string>
+    <string name="feature_soundscales_desc">Choose a musical scale for tile feedback</string>
 </resources>
