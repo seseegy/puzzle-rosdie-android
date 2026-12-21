@@ -507,4 +507,6 @@
     <string name="feature_fogmode_desc">Hanya tile di dekat kotak kosong yang terlihat</string>
     <string name="feature_sprintmode_title">Mode Sprint</string>
     <string name="feature_sprintmode_desc">Selesaikan papan di bawah batas gerakan</string>
+    <string name="feature_streakfreeze_title">Pembeku Rentetan</string>
+    <string name="feature_streakfreeze_desc">Token pembeku menjaga rentetan saat satu hari terlewat</string>
 </resources>

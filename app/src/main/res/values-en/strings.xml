@@ -506,4 +506,6 @@
     <string name="feature_fogmode_desc">Only tiles near the blank stay visible</string>
     <string name="feature_sprintmode_title">Sprint Mode</string>
     <string name="feature_sprintmode_desc">Solve the board under a move limit</string>
+    <string name="feature_streakfreeze_title">Streak Freeze</string>
+    <string name="feature_streakfreeze_desc">Freeze tokens protect your streak on a missed day</string>
 </resources>
