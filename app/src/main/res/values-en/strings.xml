@@ -516,4 +516,6 @@
     <string name="feature_solvepace_desc">Track your moves-per-minute pace while playing</string>
     <string name="feature_undobudget_title">Undo Budget</string>
     <string name="feature_undobudget_desc">Challenge mode with a limited undo count</string>
+    <string name="feature_scrambledepth_title">Scramble Depth</string>
+    <string name="feature_scrambledepth_desc">Rate board difficulty from tile distance and inversions</string>
 </resources>
