@@ -486,4 +486,6 @@
         <item>Nov</item>
         <item>Dec</item>
     </string-array>
+    <string name="feature_saveslots_title">Save Slots</string>
+    <string name="feature_saveslots_desc">Keep three saved games per mode</string>
 </resources>

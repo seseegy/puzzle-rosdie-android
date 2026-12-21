@@ -487,4 +487,6 @@
         <item>Nov</item>
         <item>Des</item>
     </string-array>
+    <string name="feature_saveslots_title">Slot Simpan</string>
+    <string name="feature_saveslots_desc">Simpan tiga permainan untuk tiap mode</string>
 </resources>
