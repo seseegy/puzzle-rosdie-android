@@ -510,4 +510,6 @@
     <string name="feature_streakfreeze_desc">Freeze tokens protect your streak on a missed day</string>
     <string name="feature_personalbest_title">Personal Best</string>
     <string name="feature_personalbest_desc">Compare each result with your personal best</string>
+    <string name="feature_moveheatmap_title">Move Heatmap</string>
+    <string name="feature_moveheatmap_desc">See which tiles you move the most</string>
 </resources>
