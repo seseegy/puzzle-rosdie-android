@@ -497,4 +497,6 @@
     <string name="feature_combostreak_desc">Gerakan beruntun yang menempatkan tile memberi pengali skor</string>
     <string name="feature_moveefficiency_title">Efisiensi Gerakan</string>
     <string name="feature_moveefficiency_desc">Nilai seberapa dekat gerakanmu dengan solusi optimal</string>
+    <string name="feature_hintbudget_title">Anggaran Petunjuk</string>
+    <string name="feature_hintbudget_desc">Petunjuk terbatas per permainan, isi ulang dengan menyelesaikan baris</string>
 </resources>
