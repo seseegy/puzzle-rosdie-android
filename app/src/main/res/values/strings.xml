@@ -509,4 +509,6 @@
     <string name="feature_sprintmode_desc">Selesaikan papan di bawah batas gerakan</string>
     <string name="feature_streakfreeze_title">Pembeku Rentetan</string>
     <string name="feature_streakfreeze_desc">Token pembeku menjaga rentetan saat satu hari terlewat</string>
+    <string name="feature_personalbest_title">Rekor Pribadi</string>
+    <string name="feature_personalbest_desc">Bandingkan hasilmu dengan rekor terbaikmu</string>
 </resources>

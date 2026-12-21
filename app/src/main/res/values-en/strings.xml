@@ -508,4 +508,6 @@
     <string name="feature_sprintmode_desc">Solve the board under a move limit</string>
     <string name="feature_streakfreeze_title">Streak Freeze</string>
     <string name="feature_streakfreeze_desc">Freeze tokens protect your streak on a missed day</string>
+    <string name="feature_personalbest_title">Personal Best</string>
+    <string name="feature_personalbest_desc">Compare each result with your personal best</string>
 </resources>
