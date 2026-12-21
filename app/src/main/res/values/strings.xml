@@ -501,4 +501,6 @@
     <string name="feature_hintbudget_desc">Petunjuk terbatas per permainan, isi ulang dengan menyelesaikan baris</string>
     <string name="feature_boardmirror_title">Cermin Papan</string>
     <string name="feature_boardmirror_desc">Latihan dengan papan tercermin dan terputar</string>
+    <string name="feature_tilelock_title">Kunci Tile</string>
+    <string name="feature_tilelock_desc">Tile yang sudah benar terkunci dan tidak bisa digeser</string>
 </resources>

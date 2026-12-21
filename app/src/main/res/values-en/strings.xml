@@ -500,4 +500,6 @@
     <string name="feature_hintbudget_desc">Limited hints per game, refill by completing rows</string>
     <string name="feature_boardmirror_title">Board Mirror</string>
     <string name="feature_boardmirror_desc">Practice with mirrored and rotated boards</string>
+    <string name="feature_tilelock_title">Tile Lock</string>
+    <string name="feature_tilelock_desc">Correct tiles lock in place and cannot move</string>
 </resources>
