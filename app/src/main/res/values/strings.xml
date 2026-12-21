@@ -513,4 +513,6 @@
     <string name="feature_personalbest_desc">Bandingkan hasilmu dengan rekor terbaikmu</string>
     <string name="feature_moveheatmap_title">Peta Panas Gerakan</string>
     <string name="feature_moveheatmap_desc">Lihat tile mana yang paling sering kamu gerakkan</string>
+    <string name="feature_solvepace_title">Tempo Penyelesaian</string>
+    <string name="feature_solvepace_desc">Lihat tempo gerakanmu per menit saat bermain</string>
 </resources>

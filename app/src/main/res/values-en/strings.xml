@@ -512,4 +512,6 @@
     <string name="feature_personalbest_desc">Compare each result with your personal best</string>
     <string name="feature_moveheatmap_title">Move Heatmap</string>
     <string name="feature_moveheatmap_desc">See which tiles you move the most</string>
+    <string name="feature_solvepace_title">Solve Pace</string>
+    <string name="feature_solvepace_desc">Track your moves-per-minute pace while playing</string>
 </resources>
