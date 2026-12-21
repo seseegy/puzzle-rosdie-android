@@ -494,4 +494,6 @@
     <string name="feature_homewidgetstatus_desc">See daily puzzle status and streak on the home screen</string>
     <string name="feature_combostreak_title">Combo Streak</string>
     <string name="feature_combostreak_desc">Back-to-back home placements build a score multiplier</string>
+    <string name="feature_moveefficiency_title">Move Efficiency</string>
+    <string name="feature_moveefficiency_desc">Grade how close your moves are to the optimal solution</string>
 </resources>
