@@ -613,4 +613,6 @@
     <string name="feature_orientationhint_desc">Tata letak papan terbaik untuk layar saat ini</string>
     <string name="feature_batterysaverplan_title">Rencana Hemat Baterai</string>
     <string name="feature_batterysaverplan_desc">Kurangi animasi dan bunyi saat baterai rendah</string>
+    <string name="feature_keyboardcontrols_title">Kontrol Papan Ketik</string>
+    <string name="feature_keyboardcontrols_desc">Gerakkan ubin dengan tombol panah dan WASD</string>
 </resources>
