@@ -609,4 +609,6 @@
     <string name="feature_monthlygoal_desc">Target puzzle selesai dalam satu bulan</string>
     <string name="feature_versusrounds_title">Ronde Versus</string>
     <string name="feature_versusrounds_desc">Skor ronde dua pemain pada papan yang sama</string>
+    <string name="feature_orientationhint_title">Saran Orientasi</string>
+    <string name="feature_orientationhint_desc">Tata letak papan terbaik untuk layar saat ini</string>
 </resources>

@@ -608,4 +608,6 @@
     <string name="feature_monthlygoal_desc">A monthly target for solved puzzles</string>
     <string name="feature_versusrounds_title">Versus Rounds</string>
     <string name="feature_versusrounds_desc">Two-player round scoring on the same board</string>
+    <string name="feature_orientationhint_title">Orientation Hint</string>
+    <string name="feature_orientationhint_desc">Best board layout for the current screen</string>
 </resources>
