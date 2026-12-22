@@ -552,4 +552,6 @@
     <string name="feature_targetpattern_desc">Arrange the board into a pattern, not number order</string>
     <string name="feature_cornerchallenge_title">Corner Challenge</string>
     <string name="feature_cornerchallenge_desc">Place the four corner tiles first</string>
+    <string name="feature_memorypeek_title">Memory Peek</string>
+    <string name="feature_memorypeek_desc">Peek at tile numbers with a limited budget</string>
 </resources>
