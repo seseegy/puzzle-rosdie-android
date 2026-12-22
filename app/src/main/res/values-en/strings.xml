@@ -558,4 +558,6 @@
     <string name="feature_swapmoderules_desc">Swap any two tiles with a swap limit</string>
     <string name="feature_gravitymode_title">Gravity Mode</string>
     <string name="feature_gravitymode_desc">Tiles fall down after each move</string>
+    <string name="feature_portaltiles_title">Portal Tiles</string>
+    <string name="feature_portaltiles_desc">Portal pairs move a tile to the other side</string>
 </resources>
