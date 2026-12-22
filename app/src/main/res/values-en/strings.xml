@@ -570,4 +570,6 @@
     <string name="feature_dailyquest_desc">Three small quests to finish each day</string>
     <string name="feature_rivalscore_title">Rival Score</string>
     <string name="feature_rivalscore_desc">An AI rival scores while you play</string>
+    <string name="feature_boardsnapshotdiff_title">Board Snapshot Diff</string>
+    <string name="feature_boardsnapshotdiff_desc">See which cells changed between two snapshots</string>
 </resources>
