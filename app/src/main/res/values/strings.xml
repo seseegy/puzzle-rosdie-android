@@ -551,4 +551,6 @@
     <string name="feature_galleryfilterpreview_desc">Lihat pratinjau filter sebelum memilih gambar</string>
     <string name="feature_targetpattern_title">Pola Target</string>
     <string name="feature_targetpattern_desc">Susun papan menjadi pola, bukan urutan angka</string>
+    <string name="feature_cornerchallenge_title">Tantangan Sudut</string>
+    <string name="feature_cornerchallenge_desc">Pasang empat ubin sudut lebih dulu</string>
 </resources>

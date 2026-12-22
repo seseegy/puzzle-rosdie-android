@@ -550,4 +550,6 @@
     <string name="feature_galleryfilterpreview_desc">Preview filters before you pick a picture</string>
     <string name="feature_targetpattern_title">Target Pattern</string>
     <string name="feature_targetpattern_desc">Arrange the board into a pattern, not number order</string>
+    <string name="feature_cornerchallenge_title">Corner Challenge</string>
+    <string name="feature_cornerchallenge_desc">Place the four corner tiles first</string>
 </resources>
