@@ -540,4 +540,6 @@
     <string name="feature_solverstepcoach_desc">An explanation for the next solver move</string>
     <string name="feature_dailydifficultypicker_title">Daily Difficulty Picker</string>
     <string name="feature_dailydifficultypicker_desc">Pick the daily puzzle difficulty level</string>
+    <string name="feature_boardsizequickswitch_title">Board Size Quick Switch</string>
+    <string name="feature_boardsizequickswitch_desc">Switch board size from the game screen</string>
 </resources>

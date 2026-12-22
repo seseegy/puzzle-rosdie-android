@@ -541,4 +541,6 @@
     <string name="feature_solverstepcoach_desc">Penjelasan untuk langkah solver berikutnya</string>
     <string name="feature_dailydifficultypicker_title">Pilih Kesulitan Harian</string>
     <string name="feature_dailydifficultypicker_desc">Pilih tingkat kesulitan puzzle harian</string>
+    <string name="feature_boardsizequickswitch_title">Ganti Ukuran Cepat</string>
+    <string name="feature_boardsizequickswitch_desc">Ganti ukuran papan dari layar permainan</string>
 </resources>
