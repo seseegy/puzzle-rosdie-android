@@ -579,4 +579,6 @@
     <string name="feature_movestreakbonus_desc">Langkah produktif berurutan memberi bonus skor</string>
     <string name="feature_boardentropy_title">Entropi Papan</string>
     <string name="feature_boardentropy_desc">Skor kekacauan papan dari jarak ubin ke rumah</string>
+    <string name="feature_tilejourney_title">Perjalanan Ubin</string>
+    <string name="feature_tilejourney_desc">Lacak jarak tempuh tiap ubin selama permainan</string>
 </resources>

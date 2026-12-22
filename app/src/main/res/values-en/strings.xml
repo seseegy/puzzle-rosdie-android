@@ -578,4 +578,6 @@
     <string name="feature_movestreakbonus_desc">Consecutive productive moves earn a score bonus</string>
     <string name="feature_boardentropy_title">Board Entropy</string>
     <string name="feature_boardentropy_desc">Board disorder score from tile distance to home</string>
+    <string name="feature_tilejourney_title">Tile Journey</string>
+    <string name="feature_tilejourney_desc">Track how far each tile travels during a game</string>
 </resources>
