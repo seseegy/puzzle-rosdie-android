@@ -618,4 +618,6 @@
     <string name="feature_gamepadcontrols_desc">Play with a gamepad D-pad and buttons</string>
     <string name="feature_voiceannouncer_title">Voice Announcer</string>
     <string name="feature_voiceannouncer_desc">Screen reader announcement text for each move</string>
+    <string name="feature_photopuzzlecrop_title">Photo Puzzle Crop</string>
+    <string name="feature_photopuzzlecrop_desc">Crop a photo into clean square tiles</string>
 </resources>

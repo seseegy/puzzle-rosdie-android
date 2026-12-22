@@ -619,4 +619,6 @@
     <string name="feature_gamepadcontrols_desc">Main dengan D-pad dan tombol gamepad</string>
     <string name="feature_voiceannouncer_title">Pengumum Suara</string>
     <string name="feature_voiceannouncer_desc">Teks pengumuman pembaca layar untuk tiap gerak</string>
+    <string name="feature_photopuzzlecrop_title">Potong Foto Puzzle</string>
+    <string name="feature_photopuzzlecrop_desc">Potong foto menjadi ubin persegi yang rapi</string>
 </resources>
