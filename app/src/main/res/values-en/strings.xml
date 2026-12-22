@@ -588,4 +588,6 @@
     <string name="feature_swipesensitivity_desc">Tune the tile swipe threshold to your style</string>
     <string name="feature_boardsharecode_title">Board Share Code</string>
     <string name="feature_boardsharecode_desc">A short code to share a board layout</string>
+    <string name="feature_tournamentbracket_title">Tournament Bracket</string>
+    <string name="feature_tournamentbracket_desc">A local knockout bracket for players and boards</string>
 </resources>

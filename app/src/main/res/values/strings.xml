@@ -589,4 +589,6 @@
     <string name="feature_swipesensitivity_desc">Atur ambang geser ubin sesuai gaya main</string>
     <string name="feature_boardsharecode_title">Kode Bagikan Papan</string>
     <string name="feature_boardsharecode_desc">Kode pendek untuk membagikan susunan papan</string>
+    <string name="feature_tournamentbracket_title">Bagan Turnamen</string>
+    <string name="feature_tournamentbracket_desc">Bagan gugur lokal untuk pemain dan papan</string>
 </resources>
