@@ -574,4 +574,6 @@
     <string name="feature_boardsnapshotdiff_desc">See which cells changed between two snapshots</string>
     <string name="feature_practiceplaylist_title">Practice Playlist</string>
     <string name="feature_practiceplaylist_desc">A queue of short drills for warm-up</string>
+    <string name="feature_movestreakbonus_title">Move Streak Bonus</string>
+    <string name="feature_movestreakbonus_desc">Consecutive productive moves earn a score bonus</string>
 </resources>
