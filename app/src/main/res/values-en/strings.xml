@@ -606,4 +606,6 @@
     <string name="feature_soundtempo_desc">Move sound tempo follows your play speed</string>
     <string name="feature_monthlygoal_title">Monthly Goal</string>
     <string name="feature_monthlygoal_desc">A monthly target for solved puzzles</string>
+    <string name="feature_versusrounds_title">Versus Rounds</string>
+    <string name="feature_versusrounds_desc">Two-player round scoring on the same board</string>
 </resources>
