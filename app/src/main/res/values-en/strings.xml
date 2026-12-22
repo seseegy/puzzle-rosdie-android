@@ -604,4 +604,6 @@
     <string name="feature_colorharmony_desc">Harmonious tile palettes from one base color</string>
     <string name="feature_soundtempo_title">Sound Tempo</string>
     <string name="feature_soundtempo_desc">Move sound tempo follows your play speed</string>
+    <string name="feature_monthlygoal_title">Monthly Goal</string>
+    <string name="feature_monthlygoal_desc">A monthly target for solved puzzles</string>
 </resources>

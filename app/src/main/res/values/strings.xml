@@ -605,4 +605,6 @@
     <string name="feature_colorharmony_desc">Palet warna ubin yang harmonis dari satu warna dasar</string>
     <string name="feature_soundtempo_title">Tempo Suara</string>
     <string name="feature_soundtempo_desc">Tempo bunyi langkah mengikuti kecepatan main</string>
+    <string name="feature_monthlygoal_title">Target Bulanan</string>
+    <string name="feature_monthlygoal_desc">Target puzzle selesai dalam satu bulan</string>
 </resources>
