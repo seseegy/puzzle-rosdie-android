@@ -580,4 +580,6 @@
     <string name="feature_boardentropy_desc">Board disorder score from tile distance to home</string>
     <string name="feature_tilejourney_title">Tile Journey</string>
     <string name="feature_tilejourney_desc">Track how far each tile travels during a game</string>
+    <string name="feature_dailyreminderplan_title">Daily Reminder Plan</string>
+    <string name="feature_dailyreminderplan_desc">Plan a polite daily puzzle reminder time</string>
 </resources>

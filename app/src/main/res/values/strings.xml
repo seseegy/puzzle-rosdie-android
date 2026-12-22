@@ -581,4 +581,6 @@
     <string name="feature_boardentropy_desc">Skor kekacauan papan dari jarak ubin ke rumah</string>
     <string name="feature_tilejourney_title">Perjalanan Ubin</string>
     <string name="feature_tilejourney_desc">Lacak jarak tempuh tiap ubin selama permainan</string>
+    <string name="feature_dailyreminderplan_title">Rencana Pengingat Harian</string>
+    <string name="feature_dailyreminderplan_desc">Atur jam pengingat puzzle harian yang sopan</string>
 </resources>
