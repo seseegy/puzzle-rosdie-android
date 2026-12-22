@@ -600,4 +600,6 @@
     <string name="feature_endgametrainer_desc">Train the hardest last two rows</string>
     <string name="feature_symmetryscore_title">Symmetry Score</string>
     <string name="feature_symmetryscore_desc">Score the symmetry of the tile layout</string>
+    <string name="feature_colorharmony_title">Color Harmony</string>
+    <string name="feature_colorharmony_desc">Harmonious tile palettes from one base color</string>
 </resources>
