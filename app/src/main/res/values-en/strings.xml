@@ -582,4 +582,6 @@
     <string name="feature_tilejourney_desc">Track how far each tile travels during a game</string>
     <string name="feature_dailyreminderplan_title">Daily Reminder Plan</string>
     <string name="feature_dailyreminderplan_desc">Plan a polite daily puzzle reminder time</string>
+    <string name="feature_focussession_title">Focus Session</string>
+    <string name="feature_focussession_desc">Focused play sessions with regular breaks</string>
 </resources>
