@@ -586,4 +586,6 @@
     <string name="feature_focussession_desc">Focused play sessions with regular breaks</string>
     <string name="feature_swipesensitivity_title">Swipe Sensitivity</string>
     <string name="feature_swipesensitivity_desc">Tune the tile swipe threshold to your style</string>
+    <string name="feature_boardsharecode_title">Board Share Code</string>
+    <string name="feature_boardsharecode_desc">A short code to share a board layout</string>
 </resources>
