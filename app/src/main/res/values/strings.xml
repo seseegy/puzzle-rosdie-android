@@ -593,4 +593,6 @@
     <string name="feature_tournamentbracket_desc">Bagan gugur lokal untuk pemain dan papan</string>
     <string name="feature_skillrating_title">Peringkat Keahlian</string>
     <string name="feature_skillrating_desc">Peringkat gaya Elo dari hasil permainan</string>
+    <string name="feature_mistakereview_title">Tinjauan Kesalahan</string>
+    <string name="feature_mistakereview_desc">Kelompokkan langkah buruk untuk belajar</string>
 </resources>
