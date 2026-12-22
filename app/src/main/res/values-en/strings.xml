@@ -620,4 +620,6 @@
     <string name="feature_voiceannouncer_desc">Screen reader announcement text for each move</string>
     <string name="feature_photopuzzlecrop_title">Photo Puzzle Crop</string>
     <string name="feature_photopuzzlecrop_desc">Crop a photo into clean square tiles</string>
+    <string name="feature_streakcalendar_title">Streak Calendar</string>
+    <string name="feature_streakcalendar_desc">See your play streak and missed days</string>
 </resources>

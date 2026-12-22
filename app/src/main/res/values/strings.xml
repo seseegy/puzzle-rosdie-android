@@ -621,4 +621,6 @@
     <string name="feature_voiceannouncer_desc">Teks pengumuman pembaca layar untuk tiap gerak</string>
     <string name="feature_photopuzzlecrop_title">Potong Foto Puzzle</string>
     <string name="feature_photopuzzlecrop_desc">Potong foto menjadi ubin persegi yang rapi</string>
+    <string name="feature_streakcalendar_title">Kalender Rentetan</string>
+    <string name="feature_streakcalendar_desc">Lihat rentetan hari bermain dan hari bolong</string>
 </resources>
