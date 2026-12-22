@@ -547,4 +547,6 @@
     <string name="feature_winconfettithemes_desc">Pilih tema konfeti saat menang</string>
     <string name="feature_movesoundvolume_title">Volume Suara per Peristiwa</string>
     <string name="feature_movesoundvolume_desc">Atur volume suara untuk tiap peristiwa</string>
+    <string name="feature_galleryfilterpreview_title">Pratinjau Filter Galeri</string>
+    <string name="feature_galleryfilterpreview_desc">Lihat pratinjau filter sebelum memilih gambar</string>
 </resources>

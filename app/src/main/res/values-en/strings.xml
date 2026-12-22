@@ -546,4 +546,6 @@
     <string name="feature_winconfettithemes_desc">Pick a confetti theme for the win screen</string>
     <string name="feature_movesoundvolume_title">Move Sound Volume per Event</string>
     <string name="feature_movesoundvolume_desc">Set sound volume for each event</string>
+    <string name="feature_galleryfilterpreview_title">Gallery Filter Preview</string>
+    <string name="feature_galleryfilterpreview_desc">Preview filters before you pick a picture</string>
 </resources>
