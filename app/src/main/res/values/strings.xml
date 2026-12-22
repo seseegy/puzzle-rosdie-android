@@ -537,4 +537,6 @@
     <string name="feature_onehandmode_desc">Papan bergeser ke sisi ibu jari untuk main satu tangan</string>
     <string name="feature_exportstats_title">Ekspor Statistik</string>
     <string name="feature_exportstats_desc">Ekspor statistik permainan sebagai berkas CSV</string>
+    <string name="feature_solverstepcoach_title">Pelatih Langkah Solver</string>
+    <string name="feature_solverstepcoach_desc">Penjelasan untuk langkah solver berikutnya</string>
 </resources>

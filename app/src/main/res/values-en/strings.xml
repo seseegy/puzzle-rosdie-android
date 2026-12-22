@@ -536,4 +536,6 @@
     <string name="feature_onehandmode_desc">The board shifts to the thumb side for one-hand play</string>
     <string name="feature_exportstats_title">Export Stats</string>
     <string name="feature_exportstats_desc">Export game statistics as a CSV file</string>
+    <string name="feature_solverstepcoach_title">Solver Step Coach</string>
+    <string name="feature_solverstepcoach_desc">An explanation for the next solver move</string>
 </resources>
