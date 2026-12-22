@@ -543,4 +543,6 @@
     <string name="feature_dailydifficultypicker_desc">Pilih tingkat kesulitan puzzle harian</string>
     <string name="feature_boardsizequickswitch_title">Ganti Ukuran Cepat</string>
     <string name="feature_boardsizequickswitch_desc">Ganti ukuran papan dari layar permainan</string>
+    <string name="feature_winconfettithemes_title">Tema Konfeti Menang</string>
+    <string name="feature_winconfettithemes_desc">Pilih tema konfeti saat menang</string>
 </resources>

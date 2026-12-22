@@ -542,4 +542,6 @@
     <string name="feature_dailydifficultypicker_desc">Pick the daily puzzle difficulty level</string>
     <string name="feature_boardsizequickswitch_title">Board Size Quick Switch</string>
     <string name="feature_boardsizequickswitch_desc">Switch board size from the game screen</string>
+    <string name="feature_winconfettithemes_title">Win Confetti Themes</string>
+    <string name="feature_winconfettithemes_desc">Pick a confetti theme for the win screen</string>
 </resources>
