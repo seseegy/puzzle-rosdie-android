@@ -616,4 +616,6 @@
     <string name="feature_keyboardcontrols_desc">Move tiles with arrow keys and WASD</string>
     <string name="feature_gamepadcontrols_title">Gamepad Controls</string>
     <string name="feature_gamepadcontrols_desc">Play with a gamepad D-pad and buttons</string>
+    <string name="feature_voiceannouncer_title">Voice Announcer</string>
+    <string name="feature_voiceannouncer_desc">Screen reader announcement text for each move</string>
 </resources>

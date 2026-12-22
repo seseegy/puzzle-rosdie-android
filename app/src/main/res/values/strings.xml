@@ -617,4 +617,6 @@
     <string name="feature_keyboardcontrols_desc">Gerakkan ubin dengan tombol panah dan WASD</string>
     <string name="feature_gamepadcontrols_title">Kontrol Gamepad</string>
     <string name="feature_gamepadcontrols_desc">Main dengan D-pad dan tombol gamepad</string>
+    <string name="feature_voiceannouncer_title">Pengumum Suara</string>
+    <string name="feature_voiceannouncer_desc">Teks pengumuman pembaca layar untuk tiap gerak</string>
 </resources>
