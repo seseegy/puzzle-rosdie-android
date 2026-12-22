@@ -565,4 +565,6 @@
     <string name="feature_icetiles_desc">Ubin beku mencair setelah beberapa langkah</string>
     <string name="feature_bombtile_title">Ubin Bom</string>
     <string name="feature_bombtile_desc">Pasang ubin bom sebelum hitung mundur habis</string>
+    <string name="feature_rainbowtrail_title">Jejak Pelangi</string>
+    <string name="feature_rainbowtrail_desc">Jejak warna mengikuti ubin yang baru bergerak</string>
 </resources>
