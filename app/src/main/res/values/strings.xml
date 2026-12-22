@@ -563,4 +563,6 @@
     <string name="feature_portaltiles_desc">Pasangan portal memindahkan ubin ke sisi lain</string>
     <string name="feature_icetiles_title">Ubin Es</string>
     <string name="feature_icetiles_desc">Ubin beku mencair setelah beberapa langkah</string>
+    <string name="feature_bombtile_title">Ubin Bom</string>
+    <string name="feature_bombtile_desc">Pasang ubin bom sebelum hitung mundur habis</string>
 </resources>

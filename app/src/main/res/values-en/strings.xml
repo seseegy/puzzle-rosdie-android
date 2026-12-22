@@ -562,4 +562,6 @@
     <string name="feature_portaltiles_desc">Portal pairs move a tile to the other side</string>
     <string name="feature_icetiles_title">Ice Tiles</string>
     <string name="feature_icetiles_desc">Frozen tiles thaw after some moves</string>
+    <string name="feature_bombtile_title">Bomb Tile</string>
+    <string name="feature_bombtile_desc">Place the bomb tile before the countdown ends</string>
 </resources>
