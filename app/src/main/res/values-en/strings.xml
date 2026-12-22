@@ -614,4 +614,6 @@
     <string name="feature_batterysaverplan_desc">Reduce animation and sound when battery is low</string>
     <string name="feature_keyboardcontrols_title">Keyboard Controls</string>
     <string name="feature_keyboardcontrols_desc">Move tiles with arrow keys and WASD</string>
+    <string name="feature_gamepadcontrols_title">Gamepad Controls</string>
+    <string name="feature_gamepadcontrols_desc">Play with a gamepad D-pad and buttons</string>
 </resources>
