@@ -591,4 +591,6 @@
     <string name="feature_boardsharecode_desc">Kode pendek untuk membagikan susunan papan</string>
     <string name="feature_tournamentbracket_title">Bagan Turnamen</string>
     <string name="feature_tournamentbracket_desc">Bagan gugur lokal untuk pemain dan papan</string>
+    <string name="feature_skillrating_title">Peringkat Keahlian</string>
+    <string name="feature_skillrating_desc">Peringkat gaya Elo dari hasil permainan</string>
 </resources>

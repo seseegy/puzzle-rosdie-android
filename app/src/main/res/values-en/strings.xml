@@ -590,4 +590,6 @@
     <string name="feature_boardsharecode_desc">A short code to share a board layout</string>
     <string name="feature_tournamentbracket_title">Tournament Bracket</string>
     <string name="feature_tournamentbracket_desc">A local knockout bracket for players and boards</string>
+    <string name="feature_skillrating_title">Skill Rating</string>
+    <string name="feature_skillrating_desc">An Elo-style rating from game results</string>
 </resources>
