@@ -595,4 +595,6 @@
     <string name="feature_skillrating_desc">Peringkat gaya Elo dari hasil permainan</string>
     <string name="feature_mistakereview_title">Tinjauan Kesalahan</string>
     <string name="feature_mistakereview_desc">Kelompokkan langkah buruk untuk belajar</string>
+    <string name="feature_openingguide_title">Panduan Pembuka</string>
+    <string name="feature_openingguide_desc">Saran langkah awal untuk baris pertama</string>
 </resources>
