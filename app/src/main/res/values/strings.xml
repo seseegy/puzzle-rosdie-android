@@ -611,4 +611,6 @@
     <string name="feature_versusrounds_desc">Skor ronde dua pemain pada papan yang sama</string>
     <string name="feature_orientationhint_title">Saran Orientasi</string>
     <string name="feature_orientationhint_desc">Tata letak papan terbaik untuk layar saat ini</string>
+    <string name="feature_batterysaverplan_title">Rencana Hemat Baterai</string>
+    <string name="feature_batterysaverplan_desc">Kurangi animasi dan bunyi saat baterai rendah</string>
 </resources>

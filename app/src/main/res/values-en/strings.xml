@@ -610,4 +610,6 @@
     <string name="feature_versusrounds_desc">Two-player round scoring on the same board</string>
     <string name="feature_orientationhint_title">Orientation Hint</string>
     <string name="feature_orientationhint_desc">Best board layout for the current screen</string>
+    <string name="feature_batterysaverplan_title">Battery Saver Plan</string>
+    <string name="feature_batterysaverplan_desc">Reduce animation and sound when battery is low</string>
 </resources>
