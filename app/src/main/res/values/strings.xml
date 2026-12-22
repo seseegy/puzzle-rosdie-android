@@ -557,4 +557,6 @@
     <string name="feature_memorypeek_desc">Intip angka ubin dengan anggaran terbatas</string>
     <string name="feature_swapmoderules_title">Mode Tukar</string>
     <string name="feature_swapmoderules_desc">Tukar dua ubin mana pun dengan batas tukar</string>
+    <string name="feature_gravitymode_title">Mode Gravitasi</string>
+    <string name="feature_gravitymode_desc">Ubin jatuh ke bawah setelah tiap langkah</string>
 </resources>

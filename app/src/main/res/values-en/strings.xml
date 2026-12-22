@@ -556,4 +556,6 @@
     <string name="feature_memorypeek_desc">Peek at tile numbers with a limited budget</string>
     <string name="feature_swapmoderules_title">Swap Mode</string>
     <string name="feature_swapmoderules_desc">Swap any two tiles with a swap limit</string>
+    <string name="feature_gravitymode_title">Gravity Mode</string>
+    <string name="feature_gravitymode_desc">Tiles fall down after each move</string>
 </resources>
