@@ -561,4 +561,6 @@
     <string name="feature_gravitymode_desc">Ubin jatuh ke bawah setelah tiap langkah</string>
     <string name="feature_portaltiles_title">Ubin Portal</string>
     <string name="feature_portaltiles_desc">Pasangan portal memindahkan ubin ke sisi lain</string>
+    <string name="feature_icetiles_title">Ubin Es</string>
+    <string name="feature_icetiles_desc">Ubin beku mencair setelah beberapa langkah</string>
 </resources>
