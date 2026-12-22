@@ -555,4 +555,6 @@
     <string name="feature_cornerchallenge_desc">Pasang empat ubin sudut lebih dulu</string>
     <string name="feature_memorypeek_title">Intip Memori</string>
     <string name="feature_memorypeek_desc">Intip angka ubin dengan anggaran terbatas</string>
+    <string name="feature_swapmoderules_title">Mode Tukar</string>
+    <string name="feature_swapmoderules_desc">Tukar dua ubin mana pun dengan batas tukar</string>
 </resources>

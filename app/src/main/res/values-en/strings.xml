@@ -554,4 +554,6 @@
     <string name="feature_cornerchallenge_desc">Place the four corner tiles first</string>
     <string name="feature_memorypeek_title">Memory Peek</string>
     <string name="feature_memorypeek_desc">Peek at tile numbers with a limited budget</string>
+    <string name="feature_swapmoderules_title">Swap Mode</string>
+    <string name="feature_swapmoderules_desc">Swap any two tiles with a swap limit</string>
 </resources>
