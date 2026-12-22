@@ -584,4 +584,6 @@
     <string name="feature_dailyreminderplan_desc">Plan a polite daily puzzle reminder time</string>
     <string name="feature_focussession_title">Focus Session</string>
     <string name="feature_focussession_desc">Focused play sessions with regular breaks</string>
+    <string name="feature_swipesensitivity_title">Swipe Sensitivity</string>
+    <string name="feature_swipesensitivity_desc">Tune the tile swipe threshold to your style</string>
 </resources>

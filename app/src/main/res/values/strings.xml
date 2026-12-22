@@ -585,4 +585,6 @@
     <string name="feature_dailyreminderplan_desc">Atur jam pengingat puzzle harian yang sopan</string>
     <string name="feature_focussession_title">Sesi Fokus</string>
     <string name="feature_focussession_desc">Sesi bermain fokus dengan jeda teratur</string>
+    <string name="feature_swipesensitivity_title">Sensitivitas Geser</string>
+    <string name="feature_swipesensitivity_desc">Atur ambang geser ubin sesuai gaya main</string>
 </resources>
