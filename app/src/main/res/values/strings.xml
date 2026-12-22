@@ -573,4 +573,6 @@
     <string name="feature_rivalscore_desc">Rival AI mencetak skor saat kamu bermain</string>
     <string name="feature_boardsnapshotdiff_title">Beda Cuplikan Papan</string>
     <string name="feature_boardsnapshotdiff_desc">Lihat sel yang berubah antara dua cuplikan</string>
+    <string name="feature_practiceplaylist_title">Daftar Latihan</string>
+    <string name="feature_practiceplaylist_desc">Antrean latihan pendek untuk pemanasan</string>
 </resources>
