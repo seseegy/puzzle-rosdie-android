@@ -568,4 +568,6 @@
     <string name="feature_rainbowtrail_desc">A color trail follows recently moved tiles</string>
     <string name="feature_dailyquest_title">Daily Quests</string>
     <string name="feature_dailyquest_desc">Three small quests to finish each day</string>
+    <string name="feature_rivalscore_title">Rival Score</string>
+    <string name="feature_rivalscore_desc">An AI rival scores while you play</string>
 </resources>
