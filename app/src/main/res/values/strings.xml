@@ -567,4 +567,6 @@
     <string name="feature_bombtile_desc">Pasang ubin bom sebelum hitung mundur habis</string>
     <string name="feature_rainbowtrail_title">Jejak Pelangi</string>
     <string name="feature_rainbowtrail_desc">Jejak warna mengikuti ubin yang baru bergerak</string>
+    <string name="feature_dailyquest_title">Misi Harian</string>
+    <string name="feature_dailyquest_desc">Tiga misi kecil untuk diselesaikan tiap hari</string>
 </resources>

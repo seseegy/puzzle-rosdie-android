@@ -566,4 +566,6 @@
     <string name="feature_bombtile_desc">Place the bomb tile before the countdown ends</string>
     <string name="feature_rainbowtrail_title">Rainbow Trail</string>
     <string name="feature_rainbowtrail_desc">A color trail follows recently moved tiles</string>
+    <string name="feature_dailyquest_title">Daily Quests</string>
+    <string name="feature_dailyquest_desc">Three small quests to finish each day</string>
 </resources>
