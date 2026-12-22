@@ -598,4 +598,6 @@
     <string name="feature_openingguide_desc">Opening move guidance for the first row</string>
     <string name="feature_endgametrainer_title">Endgame Trainer</string>
     <string name="feature_endgametrainer_desc">Train the hardest last two rows</string>
+    <string name="feature_symmetryscore_title">Symmetry Score</string>
+    <string name="feature_symmetryscore_desc">Score the symmetry of the tile layout</string>
 </resources>

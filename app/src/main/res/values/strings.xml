@@ -599,4 +599,6 @@
     <string name="feature_openingguide_desc">Saran langkah awal untuk baris pertama</string>
     <string name="feature_endgametrainer_title">Latihan Akhir Permainan</string>
     <string name="feature_endgametrainer_desc">Latih dua baris terakhir yang paling sulit</string>
+    <string name="feature_symmetryscore_title">Skor Simetri</string>
+    <string name="feature_symmetryscore_desc">Nilai simetri susunan ubin pada papan</string>
 </resources>
