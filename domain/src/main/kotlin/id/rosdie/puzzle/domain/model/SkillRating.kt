@@ -10,7 +10,7 @@ object SkillRating {
     /** Harapan menang 0..1 melawan lawan berperingkat [opponent]. */
     fun expected(rating: Int, opponent: Int): Double {
         val diff = (opponent - rating).toDouble() / 400.0
-        return 1.0 / (1.0 + kotlin.math.pow(10.0, diff))
+        return 1.0 / (1.0 + Math.pow(10.0, diff))
     }
 
     /** Peringkat baru. Skor 1 menang, 0.5 seri, 0 kalah. */
