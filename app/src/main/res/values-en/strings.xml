@@ -548,4 +548,6 @@
     <string name="feature_movesoundvolume_desc">Set sound volume for each event</string>
     <string name="feature_galleryfilterpreview_title">Gallery Filter Preview</string>
     <string name="feature_galleryfilterpreview_desc">Preview filters before you pick a picture</string>
+    <string name="feature_targetpattern_title">Target Pattern</string>
+    <string name="feature_targetpattern_desc">Arrange the board into a pattern, not number order</string>
 </resources>
