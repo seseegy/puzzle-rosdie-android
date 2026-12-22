@@ -597,4 +597,6 @@
     <string name="feature_mistakereview_desc">Kelompokkan langkah buruk untuk belajar</string>
     <string name="feature_openingguide_title">Panduan Pembuka</string>
     <string name="feature_openingguide_desc">Saran langkah awal untuk baris pertama</string>
+    <string name="feature_endgametrainer_title">Latihan Akhir Permainan</string>
+    <string name="feature_endgametrainer_desc">Latih dua baris terakhir yang paling sulit</string>
 </resources>

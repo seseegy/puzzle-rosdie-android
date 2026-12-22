@@ -596,4 +596,6 @@
     <string name="feature_mistakereview_desc">Group bad moves so you can learn from them</string>
     <string name="feature_openingguide_title">Opening Guide</string>
     <string name="feature_openingguide_desc">Opening move guidance for the first row</string>
+    <string name="feature_endgametrainer_title">Endgame Trainer</string>
+    <string name="feature_endgametrainer_desc">Train the hardest last two rows</string>
 </resources>
