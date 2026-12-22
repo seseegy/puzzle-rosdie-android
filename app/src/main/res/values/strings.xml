@@ -539,4 +539,6 @@
     <string name="feature_exportstats_desc">Ekspor statistik permainan sebagai berkas CSV</string>
     <string name="feature_solverstepcoach_title">Pelatih Langkah Solver</string>
     <string name="feature_solverstepcoach_desc">Penjelasan untuk langkah solver berikutnya</string>
+    <string name="feature_dailydifficultypicker_title">Pilih Kesulitan Harian</string>
+    <string name="feature_dailydifficultypicker_desc">Pilih tingkat kesulitan puzzle harian</string>
 </resources>
