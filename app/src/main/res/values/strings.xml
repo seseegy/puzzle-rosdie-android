@@ -659,4 +659,6 @@
     <string name="feature_diagonalprogress_desc">Kemajuan ubin pada dua garis diagonal papan</string>
     <string name="feature_frameprogress_title">Kemajuan Bingkai</string>
     <string name="feature_frameprogress_desc">Kemajuan cincin luar dan bagian dalam papan</string>
+    <string name="feature_animationspeed_title">Kecepatan Animasi</string>
+    <string name="feature_animationspeed_desc">Atur cepat lambat gerak ubin di papan</string>
 </resources>

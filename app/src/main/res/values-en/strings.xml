@@ -658,4 +658,6 @@
     <string name="feature_diagonalprogress_desc">Progress of tiles on both board diagonals</string>
     <string name="feature_frameprogress_title">Frame Progress</string>
     <string name="feature_frameprogress_desc">Progress of the outer frame and inner board</string>
+    <string name="feature_animationspeed_title">Animation Speed</string>
+    <string name="feature_animationspeed_desc">Set how fast tiles slide on the board</string>
 </resources>
