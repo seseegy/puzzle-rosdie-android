@@ -670,4 +670,6 @@
     <string name="feature_adaptiverival_desc">Rival level adapts to your win rate</string>
     <string name="feature_replayspeed_title">Replay Speed</string>
     <string name="feature_replayspeed_desc">Replay a game slowly or quickly</string>
+    <string name="feature_sharetextbuilder_title">Share Text Builder</string>
+    <string name="feature_sharetextbuilder_desc">Ready to share game result text</string>
 </resources>

@@ -671,4 +671,6 @@
     <string name="feature_adaptiverival_desc">Tingkat lawan menyesuaikan kemenangan pemain</string>
     <string name="feature_replayspeed_title">Kecepatan Putar Ulang</string>
     <string name="feature_replayspeed_desc">Putar ulang permainan lambat atau cepat</string>
+    <string name="feature_sharetextbuilder_title">Teks Bagikan Hasil</string>
+    <string name="feature_sharetextbuilder_desc">Teks hasil permainan siap dibagikan</string>
 </resources>
