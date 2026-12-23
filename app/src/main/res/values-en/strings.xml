@@ -644,4 +644,6 @@
     <string name="feature_weeklystreakgoal_desc">A goal to play five days each week</string>
     <string name="feature_solvemilestones_title">Solve Milestones</string>
     <string name="feature_solvemilestones_desc">Solved board milestones and the next target</string>
+    <string name="feature_recordtrend_title">Record Trend</string>
+    <string name="feature_recordtrend_desc">Whether solve times get faster or slower</string>
 </resources>
