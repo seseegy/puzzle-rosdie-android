@@ -626,4 +626,6 @@
     <string name="feature_dailybonuswheel_desc">Bonus points change each day of the week</string>
     <string name="feature_boardchecksum_title">Board Checksum</string>
     <string name="feature_boardchecksum_desc">A short code to confirm two boards match</string>
+    <string name="feature_tileparityguide_title">Tile Parity Guide</string>
+    <string name="feature_tileparityguide_desc">Check if a board is solvable from tile parity</string>
 </resources>

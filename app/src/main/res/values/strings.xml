@@ -627,4 +627,6 @@
     <string name="feature_dailybonuswheel_desc">Bonus poin berubah tiap hari dalam seminggu</string>
     <string name="feature_boardchecksum_title">Kode Cek Papan</string>
     <string name="feature_boardchecksum_desc">Kode pendek untuk memastikan papan sama</string>
+    <string name="feature_tileparityguide_title">Panduan Paritas Ubin</string>
+    <string name="feature_tileparityguide_desc">Cek papan bisa diselesaikan dari paritas ubin</string>
 </resources>
