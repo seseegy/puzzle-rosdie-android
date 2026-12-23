@@ -650,4 +650,6 @@
     <string name="feature_movesafety_desc">A warning before breaking a finished row</string>
     <string name="feature_blankpath_title">Blank Path</string>
     <string name="feature_blankpath_desc">Direction of the blank toward a target tile</string>
+    <string name="feature_minswapsestimate_title">Minimum Swaps Estimate</string>
+    <string name="feature_minswapsestimate_desc">A move lower bound from misplaced tiles</string>
 </resources>

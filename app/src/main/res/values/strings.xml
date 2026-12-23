@@ -651,4 +651,6 @@
     <string name="feature_movesafety_desc">Peringatan sebelum merusak baris yang sudah jadi</string>
     <string name="feature_blankpath_title">Jalur Kotak Kosong</string>
     <string name="feature_blankpath_desc">Arah kotak kosong menuju ubin target</string>
+    <string name="feature_minswapsestimate_title">Perkiraan Tukar Minimum</string>
+    <string name="feature_minswapsestimate_desc">Batas bawah langkah dari ubin yang salah tempat</string>
 </resources>
