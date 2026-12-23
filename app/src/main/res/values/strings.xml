@@ -633,4 +633,6 @@
     <string name="feature_scrambleplan_desc">Urutan acakan tetap dari satu benih angka</string>
     <string name="feature_timebonus_title">Bonus Waktu</string>
     <string name="feature_timebonus_desc">Selesai lebih cepat dari target memberi bonus poin</string>
+    <string name="feature_accuracygrade_title">Nilai Ketepatan</string>
+    <string name="feature_accuracygrade_desc">Nilai huruf dari ketepatan langkah pemain</string>
 </resources>

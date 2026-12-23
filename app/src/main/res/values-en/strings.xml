@@ -632,4 +632,6 @@
     <string name="feature_scrambleplan_desc">A fixed scramble sequence from one seed number</string>
     <string name="feature_timebonus_title">Time Bonus</string>
     <string name="feature_timebonus_desc">Finishing faster than par earns bonus points</string>
+    <string name="feature_accuracygrade_title">Accuracy Grade</string>
+    <string name="feature_accuracygrade_desc">A letter grade from move accuracy</string>
 </resources>
