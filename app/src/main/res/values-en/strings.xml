@@ -642,4 +642,6 @@
     <string name="feature_experiencecurve_desc">Player level from total experience points</string>
     <string name="feature_weeklystreakgoal_title">Weekly Streak Goal</string>
     <string name="feature_weeklystreakgoal_desc">A goal to play five days each week</string>
+    <string name="feature_solvemilestones_title">Solve Milestones</string>
+    <string name="feature_solvemilestones_desc">Solved board milestones and the next target</string>
 </resources>

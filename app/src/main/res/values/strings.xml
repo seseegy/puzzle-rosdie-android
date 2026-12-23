@@ -643,4 +643,6 @@
     <string name="feature_experiencecurve_desc">Level pemain dari total poin pengalaman</string>
     <string name="feature_weeklystreakgoal_title">Target Mingguan</string>
     <string name="feature_weeklystreakgoal_desc">Target main lima hari dalam seminggu</string>
+    <string name="feature_solvemilestones_title">Tonggak Kemenangan</string>
+    <string name="feature_solvemilestones_desc">Tonggak jumlah papan selesai dan target berikutnya</string>
 </resources>
