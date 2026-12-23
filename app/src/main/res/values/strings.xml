@@ -631,4 +631,6 @@
     <string name="feature_tileparityguide_desc">Cek papan bisa diselesaikan dari paritas ubin</string>
     <string name="feature_scrambleplan_title">Rencana Acakan</string>
     <string name="feature_scrambleplan_desc">Urutan acakan tetap dari satu benih angka</string>
+    <string name="feature_timebonus_title">Bonus Waktu</string>
+    <string name="feature_timebonus_desc">Selesai lebih cepat dari target memberi bonus poin</string>
 </resources>

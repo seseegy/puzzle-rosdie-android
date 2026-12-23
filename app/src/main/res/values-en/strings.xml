@@ -630,4 +630,6 @@
     <string name="feature_tileparityguide_desc">Check if a board is solvable from tile parity</string>
     <string name="feature_scrambleplan_title">Scramble Plan</string>
     <string name="feature_scrambleplan_desc">A fixed scramble sequence from one seed number</string>
+    <string name="feature_timebonus_title">Time Bonus</string>
+    <string name="feature_timebonus_desc">Finishing faster than par earns bonus points</string>
 </resources>
