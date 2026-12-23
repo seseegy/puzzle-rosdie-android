@@ -624,4 +624,6 @@
     <string name="feature_streakcalendar_desc">See your play streak and missed days</string>
     <string name="feature_dailybonuswheel_title">Daily Bonus Wheel</string>
     <string name="feature_dailybonuswheel_desc">Bonus points change each day of the week</string>
+    <string name="feature_boardchecksum_title">Board Checksum</string>
+    <string name="feature_boardchecksum_desc">A short code to confirm two boards match</string>
 </resources>

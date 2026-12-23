@@ -625,4 +625,6 @@
     <string name="feature_streakcalendar_desc">Lihat rentetan hari bermain dan hari bolong</string>
     <string name="feature_dailybonuswheel_title">Roda Bonus Harian</string>
     <string name="feature_dailybonuswheel_desc">Bonus poin berubah tiap hari dalam seminggu</string>
+    <string name="feature_boardchecksum_title">Kode Cek Papan</string>
+    <string name="feature_boardchecksum_desc">Kode pendek untuk memastikan papan sama</string>
 </resources>
