@@ -638,4 +638,6 @@
     <string name="feature_boardregions_desc">Progress of each board quadrant on its own</string>
     <string name="feature_edgemastery_title">Edge Mastery</string>
     <string name="feature_edgemastery_desc">Progress of edge and corner tiles</string>
+    <string name="feature_experiencecurve_title">Experience Curve</string>
+    <string name="feature_experiencecurve_desc">Player level from total experience points</string>
 </resources>

@@ -639,4 +639,6 @@
     <string name="feature_boardregions_desc">Kemajuan tiap sudut papan secara terpisah</string>
     <string name="feature_edgemastery_title">Penguasaan Tepi</string>
     <string name="feature_edgemastery_desc">Kemajuan ubin tepi dan sudut papan</string>
+    <string name="feature_experiencecurve_title">Kurva Pengalaman</string>
+    <string name="feature_experiencecurve_desc">Level pemain dari total poin pengalaman</string>
 </resources>
