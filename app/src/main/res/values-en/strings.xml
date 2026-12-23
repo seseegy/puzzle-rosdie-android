@@ -648,4 +648,6 @@
     <string name="feature_recordtrend_desc">Whether solve times get faster or slower</string>
     <string name="feature_movesafety_title">Move Safety</string>
     <string name="feature_movesafety_desc">A warning before breaking a finished row</string>
+    <string name="feature_blankpath_title">Blank Path</string>
+    <string name="feature_blankpath_desc">Direction of the blank toward a target tile</string>
 </resources>

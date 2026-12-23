@@ -649,4 +649,6 @@
     <string name="feature_recordtrend_desc">Waktu selesai makin cepat atau makin lambat</string>
     <string name="feature_movesafety_title">Langkah Aman</string>
     <string name="feature_movesafety_desc">Peringatan sebelum merusak baris yang sudah jadi</string>
+    <string name="feature_blankpath_title">Jalur Kotak Kosong</string>
+    <string name="feature_blankpath_desc">Arah kotak kosong menuju ubin target</string>
 </resources>
