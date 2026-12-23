@@ -641,4 +641,6 @@
     <string name="feature_edgemastery_desc">Kemajuan ubin tepi dan sudut papan</string>
     <string name="feature_experiencecurve_title">Kurva Pengalaman</string>
     <string name="feature_experiencecurve_desc">Level pemain dari total poin pengalaman</string>
+    <string name="feature_weeklystreakgoal_title">Target Mingguan</string>
+    <string name="feature_weeklystreakgoal_desc">Target main lima hari dalam seminggu</string>
 </resources>

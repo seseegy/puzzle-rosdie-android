@@ -640,4 +640,6 @@
     <string name="feature_edgemastery_desc">Progress of edge and corner tiles</string>
     <string name="feature_experiencecurve_title">Experience Curve</string>
     <string name="feature_experiencecurve_desc">Player level from total experience points</string>
+    <string name="feature_weeklystreakgoal_title">Weekly Streak Goal</string>
+    <string name="feature_weeklystreakgoal_desc">A goal to play five days each week</string>
 </resources>
