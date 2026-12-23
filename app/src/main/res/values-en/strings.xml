@@ -646,4 +646,6 @@
     <string name="feature_solvemilestones_desc">Solved board milestones and the next target</string>
     <string name="feature_recordtrend_title">Record Trend</string>
     <string name="feature_recordtrend_desc">Whether solve times get faster or slower</string>
+    <string name="feature_movesafety_title">Move Safety</string>
+    <string name="feature_movesafety_desc">A warning before breaking a finished row</string>
 </resources>

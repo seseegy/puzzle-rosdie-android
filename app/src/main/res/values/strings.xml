@@ -647,4 +647,6 @@
     <string name="feature_solvemilestones_desc">Tonggak jumlah papan selesai dan target berikutnya</string>
     <string name="feature_recordtrend_title">Tren Rekor</string>
     <string name="feature_recordtrend_desc">Waktu selesai makin cepat atau makin lambat</string>
+    <string name="feature_movesafety_title">Langkah Aman</string>
+    <string name="feature_movesafety_desc">Peringatan sebelum merusak baris yang sudah jadi</string>
 </resources>
