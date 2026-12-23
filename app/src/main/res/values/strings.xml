@@ -667,4 +667,6 @@
     <string name="feature_dailygift_desc">Hadiah poin dari rentetan hari bermain</string>
     <string name="feature_questchain_title">Rantai Misi</string>
     <string name="feature_questchain_desc">Misi berantai dengan bonus tiap tahap</string>
+    <string name="feature_adaptiverival_title">Lawan Adaptif</string>
+    <string name="feature_adaptiverival_desc">Tingkat lawan menyesuaikan kemenangan pemain</string>
 </resources>

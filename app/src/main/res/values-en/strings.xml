@@ -666,4 +666,6 @@
     <string name="feature_dailygift_desc">Point gifts from your play streak</string>
     <string name="feature_questchain_title">Quest Chain</string>
     <string name="feature_questchain_desc">Chained quests with a bonus at each stage</string>
+    <string name="feature_adaptiverival_title">Adaptive Rival</string>
+    <string name="feature_adaptiverival_desc">Rival level adapts to your win rate</string>
 </resources>
