@@ -635,4 +635,6 @@
     <string name="feature_timebonus_desc">Selesai lebih cepat dari target memberi bonus poin</string>
     <string name="feature_accuracygrade_title">Nilai Ketepatan</string>
     <string name="feature_accuracygrade_desc">Nilai huruf dari ketepatan langkah pemain</string>
+    <string name="feature_boardregions_title">Wilayah Papan</string>
+    <string name="feature_boardregions_desc">Kemajuan tiap sudut papan secara terpisah</string>
 </resources>
