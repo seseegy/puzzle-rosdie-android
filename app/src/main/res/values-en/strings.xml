@@ -652,4 +652,6 @@
     <string name="feature_blankpath_desc">Direction of the blank toward a target tile</string>
     <string name="feature_minswapsestimate_title">Minimum Swaps Estimate</string>
     <string name="feature_minswapsestimate_desc">A move lower bound from misplaced tiles</string>
+    <string name="feature_rowbonus_title">Row Bonus</string>
+    <string name="feature_rowbonus_desc">Bonus points for each finished board row</string>
 </resources>
