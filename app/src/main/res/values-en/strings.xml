@@ -662,4 +662,6 @@
     <string name="feature_animationspeed_desc">Set how fast tiles slide on the board</string>
     <string name="feature_tileshadowdepth_title">Tile Shadow Depth</string>
     <string name="feature_tileshadowdepth_desc">Tile shadow grows deeper far from home</string>
+    <string name="feature_dailygift_title">Daily Gift</string>
+    <string name="feature_dailygift_desc">Point gifts from your play streak</string>
 </resources>

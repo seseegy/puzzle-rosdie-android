@@ -663,4 +663,6 @@
     <string name="feature_animationspeed_desc">Atur cepat lambat gerak ubin di papan</string>
     <string name="feature_tileshadowdepth_title">Kedalaman Bayangan Ubin</string>
     <string name="feature_tileshadowdepth_desc">Bayangan ubin makin dalam saat jauh dari rumah</string>
+    <string name="feature_dailygift_title">Hadiah Harian</string>
+    <string name="feature_dailygift_desc">Hadiah poin dari rentetan hari bermain</string>
 </resources>
