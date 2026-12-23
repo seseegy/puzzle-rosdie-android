@@ -629,4 +629,6 @@
     <string name="feature_boardchecksum_desc">Kode pendek untuk memastikan papan sama</string>
     <string name="feature_tileparityguide_title">Panduan Paritas Ubin</string>
     <string name="feature_tileparityguide_desc">Cek papan bisa diselesaikan dari paritas ubin</string>
+    <string name="feature_scrambleplan_title">Rencana Acakan</string>
+    <string name="feature_scrambleplan_desc">Urutan acakan tetap dari satu benih angka</string>
 </resources>
