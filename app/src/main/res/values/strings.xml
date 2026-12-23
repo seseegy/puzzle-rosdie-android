@@ -623,4 +623,6 @@
     <string name="feature_photopuzzlecrop_desc">Potong foto menjadi ubin persegi yang rapi</string>
     <string name="feature_streakcalendar_title">Kalender Rentetan</string>
     <string name="feature_streakcalendar_desc">Lihat rentetan hari bermain dan hari bolong</string>
+    <string name="feature_dailybonuswheel_title">Roda Bonus Harian</string>
+    <string name="feature_dailybonuswheel_desc">Bonus poin berubah tiap hari dalam seminggu</string>
 </resources>
