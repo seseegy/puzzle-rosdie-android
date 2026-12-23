@@ -654,4 +654,6 @@
     <string name="feature_minswapsestimate_desc">A move lower bound from misplaced tiles</string>
     <string name="feature_rowbonus_title">Row Bonus</string>
     <string name="feature_rowbonus_desc">Bonus points for each finished board row</string>
+    <string name="feature_diagonalprogress_title">Diagonal Progress</string>
+    <string name="feature_diagonalprogress_desc">Progress of tiles on both board diagonals</string>
 </resources>

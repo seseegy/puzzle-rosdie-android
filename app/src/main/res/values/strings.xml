@@ -655,4 +655,6 @@
     <string name="feature_minswapsestimate_desc">Batas bawah langkah dari ubin yang salah tempat</string>
     <string name="feature_rowbonus_title">Bonus Baris</string>
     <string name="feature_rowbonus_desc">Poin bonus tiap baris papan selesai</string>
+    <string name="feature_diagonalprogress_title">Kemajuan Diagonal</string>
+    <string name="feature_diagonalprogress_desc">Kemajuan ubin pada dua garis diagonal papan</string>
 </resources>
