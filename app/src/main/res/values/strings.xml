@@ -669,4 +669,6 @@
     <string name="feature_questchain_desc">Misi berantai dengan bonus tiap tahap</string>
     <string name="feature_adaptiverival_title">Lawan Adaptif</string>
     <string name="feature_adaptiverival_desc">Tingkat lawan menyesuaikan kemenangan pemain</string>
+    <string name="feature_replayspeed_title">Kecepatan Putar Ulang</string>
+    <string name="feature_replayspeed_desc">Putar ulang permainan lambat atau cepat</string>
 </resources>

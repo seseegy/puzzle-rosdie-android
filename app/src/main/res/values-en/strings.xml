@@ -668,4 +668,6 @@
     <string name="feature_questchain_desc">Chained quests with a bonus at each stage</string>
     <string name="feature_adaptiverival_title">Adaptive Rival</string>
     <string name="feature_adaptiverival_desc">Rival level adapts to your win rate</string>
+    <string name="feature_replayspeed_title">Replay Speed</string>
+    <string name="feature_replayspeed_desc">Replay a game slowly or quickly</string>
 </resources>
