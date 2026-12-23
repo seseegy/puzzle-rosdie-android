@@ -656,4 +656,6 @@
     <string name="feature_rowbonus_desc">Bonus points for each finished board row</string>
     <string name="feature_diagonalprogress_title">Diagonal Progress</string>
     <string name="feature_diagonalprogress_desc">Progress of tiles on both board diagonals</string>
+    <string name="feature_frameprogress_title">Frame Progress</string>
+    <string name="feature_frameprogress_desc">Progress of the outer frame and inner board</string>
 </resources>
