@@ -664,4 +664,6 @@
     <string name="feature_tileshadowdepth_desc">Tile shadow grows deeper far from home</string>
     <string name="feature_dailygift_title">Daily Gift</string>
     <string name="feature_dailygift_desc">Point gifts from your play streak</string>
+    <string name="feature_questchain_title">Quest Chain</string>
+    <string name="feature_questchain_desc">Chained quests with a bonus at each stage</string>
 </resources>

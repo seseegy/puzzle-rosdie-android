@@ -665,4 +665,6 @@
     <string name="feature_tileshadowdepth_desc">Bayangan ubin makin dalam saat jauh dari rumah</string>
     <string name="feature_dailygift_title">Hadiah Harian</string>
     <string name="feature_dailygift_desc">Hadiah poin dari rentetan hari bermain</string>
+    <string name="feature_questchain_title">Rantai Misi</string>
+    <string name="feature_questchain_desc">Misi berantai dengan bonus tiap tahap</string>
 </resources>
