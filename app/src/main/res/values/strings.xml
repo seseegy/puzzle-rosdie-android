@@ -637,4 +637,6 @@
     <string name="feature_accuracygrade_desc">Nilai huruf dari ketepatan langkah pemain</string>
     <string name="feature_boardregions_title">Wilayah Papan</string>
     <string name="feature_boardregions_desc">Kemajuan tiap sudut papan secara terpisah</string>
+    <string name="feature_edgemastery_title">Penguasaan Tepi</string>
+    <string name="feature_edgemastery_desc">Kemajuan ubin tepi dan sudut papan</string>
 </resources>
