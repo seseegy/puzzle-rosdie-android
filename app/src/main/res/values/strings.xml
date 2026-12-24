@@ -705,4 +705,6 @@
     <string name="feature_perfectgamebonus_desc">Bonus bila selesai tanpa undo dan petunjuk</string>
     <string name="feature_tilecyclelength_title">Panjang Siklus Ubin</string>
     <string name="feature_tilecyclelength_desc">Siklus ubin yang tertukar tempat</string>
+    <string name="feature_hintcooldown_title">Jeda Petunjuk</string>
+    <string name="feature_hintcooldown_desc">Tunggu sebentar antara dua petunjuk</string>
 </resources>

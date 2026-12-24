@@ -704,4 +704,6 @@
     <string name="feature_perfectgamebonus_desc">Bonus for finishing with no undo and no hint</string>
     <string name="feature_tilecyclelength_title">Tile Cycle Length</string>
     <string name="feature_tilecyclelength_desc">Cycles of tiles in wrong places</string>
+    <string name="feature_hintcooldown_title">Hint Cooldown</string>
+    <string name="feature_hintcooldown_desc">Wait a while between two hints</string>
 </resources>
