@@ -677,4 +677,6 @@
     <string name="feature_hintcost_desc">Petunjuk makin mahal bila sering dipakai</string>
     <string name="feature_warmupplan_title">Rencana Pemanasan</string>
     <string name="feature_warmupplan_desc">Papan kecil dulu sebelum papan besar</string>
+    <string name="feature_tileneighbors_title">Tetangga Ubin</string>
+    <string name="feature_tileneighbors_desc">Sel yang bersebelahan dengan satu ubin</string>
 </resources>

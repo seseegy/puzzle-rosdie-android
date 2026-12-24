@@ -676,4 +676,6 @@
     <string name="feature_hintcost_desc">Hints cost more when used often</string>
     <string name="feature_warmupplan_title">Warmup Plan</string>
     <string name="feature_warmupplan_desc">Small boards first before the big board</string>
+    <string name="feature_tileneighbors_title">Tile Neighbors</string>
+    <string name="feature_tileneighbors_desc">Cells next to one tile</string>
 </resources>
