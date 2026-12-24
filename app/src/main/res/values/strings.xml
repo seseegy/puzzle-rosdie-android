@@ -721,4 +721,6 @@
     <string name="feature_practicefocus_desc">Latihan fokus dari kelemahan terakhir</string>
     <string name="feature_goalreminder_title">Pengingat Target</string>
     <string name="feature_goalreminder_desc">Pengingat lembut untuk target harian</string>
+    <string name="feature_boardresetplan_title">Rencana Ulang Papan</string>
+    <string name="feature_boardresetplan_desc">Pilihan saat papan terasa buntu</string>
 </resources>

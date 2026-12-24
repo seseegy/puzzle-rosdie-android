@@ -720,4 +720,6 @@
     <string name="feature_practicefocus_desc">Practice focus from the latest weakness</string>
     <string name="feature_goalreminder_title">Goal Reminder</string>
     <string name="feature_goalreminder_desc">A gentle reminder for the daily goal</string>
+    <string name="feature_boardresetplan_title">Board Reset Plan</string>
+    <string name="feature_boardresetplan_desc">Options when the board feels stuck</string>
 </resources>
