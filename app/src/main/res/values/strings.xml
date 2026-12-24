@@ -699,4 +699,6 @@
     <string name="feature_playtimegoal_desc">Target menit main tiap hari</string>
     <string name="feature_weekendevent_title">Acara Akhir Pekan</string>
     <string name="feature_weekendevent_desc">Bonus poin pada Sabtu dan Minggu</string>
+    <string name="feature_difficultycurve_title">Kurva Kesulitan</string>
+    <string name="feature_difficultycurve_desc">Kesulitan naik pelan dari kemenangan</string>
 </resources>

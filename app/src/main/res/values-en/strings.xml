@@ -698,4 +698,6 @@
     <string name="feature_playtimegoal_desc">Daily play minutes target</string>
     <string name="feature_weekendevent_title">Weekend Event</string>
     <string name="feature_weekendevent_desc">Point bonus on Saturday and Sunday</string>
+    <string name="feature_difficultycurve_title">Difficulty Curve</string>
+    <string name="feature_difficultycurve_desc">Difficulty rises slowly with wins</string>
 </resources>
