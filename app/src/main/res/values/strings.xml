@@ -679,4 +679,6 @@
     <string name="feature_warmupplan_desc">Papan kecil dulu sebelum papan besar</string>
     <string name="feature_tileneighbors_title">Tetangga Ubin</string>
     <string name="feature_tileneighbors_desc">Sel yang bersebelahan dengan satu ubin</string>
+    <string name="feature_blankdistance_title">Jarak Kotak Kosong</string>
+    <string name="feature_blankdistance_desc">Jarak kotak kosong ke ubin tujuan</string>
 </resources>

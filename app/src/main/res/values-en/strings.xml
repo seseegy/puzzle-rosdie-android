@@ -678,4 +678,6 @@
     <string name="feature_warmupplan_desc">Small boards first before the big board</string>
     <string name="feature_tileneighbors_title">Tile Neighbors</string>
     <string name="feature_tileneighbors_desc">Cells next to one tile</string>
+    <string name="feature_blankdistance_title">Blank Distance</string>
+    <string name="feature_blankdistance_desc">Distance from the blank to a target tile</string>
 </resources>
