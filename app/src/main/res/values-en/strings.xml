@@ -708,4 +708,6 @@
     <string name="feature_hintcooldown_desc">Wait a while between two hints</string>
     <string name="feature_themeunlocks_title">Theme Unlocks</string>
     <string name="feature_themeunlocks_desc">Tile themes unlock from finished games</string>
+    <string name="feature_notesequence_title">Note Sequence</string>
+    <string name="feature_notesequence_desc">Notes rise as tiles reach home</string>
 </resources>

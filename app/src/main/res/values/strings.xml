@@ -709,4 +709,6 @@
     <string name="feature_hintcooldown_desc">Tunggu sebentar antara dua petunjuk</string>
     <string name="feature_themeunlocks_title">Buka Tema</string>
     <string name="feature_themeunlocks_desc">Tema ubin terbuka dari permainan selesai</string>
+    <string name="feature_notesequence_title">Urutan Nada</string>
+    <string name="feature_notesequence_desc">Nada naik saat ubin sampai rumah</string>
 </resources>
