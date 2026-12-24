@@ -675,4 +675,6 @@
     <string name="feature_sharetextbuilder_desc">Teks hasil permainan siap dibagikan</string>
     <string name="feature_hintcost_title">Biaya Petunjuk</string>
     <string name="feature_hintcost_desc">Petunjuk makin mahal bila sering dipakai</string>
+    <string name="feature_warmupplan_title">Rencana Pemanasan</string>
+    <string name="feature_warmupplan_desc">Papan kecil dulu sebelum papan besar</string>
 </resources>

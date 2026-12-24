@@ -674,4 +674,6 @@
     <string name="feature_sharetextbuilder_desc">Ready to share game result text</string>
     <string name="feature_hintcost_title">Hint Cost</string>
     <string name="feature_hintcost_desc">Hints cost more when used often</string>
+    <string name="feature_warmupplan_title">Warmup Plan</string>
+    <string name="feature_warmupplan_desc">Small boards first before the big board</string>
 </resources>
