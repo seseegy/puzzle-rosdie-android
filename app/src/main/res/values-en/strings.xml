@@ -672,4 +672,6 @@
     <string name="feature_replayspeed_desc">Replay a game slowly or quickly</string>
     <string name="feature_sharetextbuilder_title">Share Text Builder</string>
     <string name="feature_sharetextbuilder_desc">Ready to share game result text</string>
+    <string name="feature_hintcost_title">Hint Cost</string>
+    <string name="feature_hintcost_desc">Hints cost more when used often</string>
 </resources>

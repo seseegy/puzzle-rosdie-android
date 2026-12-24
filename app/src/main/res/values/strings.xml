@@ -673,4 +673,6 @@
     <string name="feature_replayspeed_desc">Putar ulang permainan lambat atau cepat</string>
     <string name="feature_sharetextbuilder_title">Teks Bagikan Hasil</string>
     <string name="feature_sharetextbuilder_desc">Teks hasil permainan siap dibagikan</string>
+    <string name="feature_hintcost_title">Biaya Petunjuk</string>
+    <string name="feature_hintcost_desc">Petunjuk makin mahal bila sering dipakai</string>
 </resources>
