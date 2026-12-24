@@ -701,4 +701,6 @@
     <string name="feature_weekendevent_desc">Bonus poin pada Sabtu dan Minggu</string>
     <string name="feature_difficultycurve_title">Kurva Kesulitan</string>
     <string name="feature_difficultycurve_desc">Kesulitan naik pelan dari kemenangan</string>
+    <string name="feature_perfectgamebonus_title">Bonus Permainan Sempurna</string>
+    <string name="feature_perfectgamebonus_desc">Bonus bila selesai tanpa undo dan petunjuk</string>
 </resources>
