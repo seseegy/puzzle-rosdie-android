@@ -685,4 +685,6 @@
     <string name="feature_columnprogress_desc">Ubin benar di tiap kolom papan</string>
     <string name="feature_centerprogress_title">Kemajuan Tengah</string>
     <string name="feature_centerprogress_desc">Ubin tengah papan yang sudah benar</string>
+    <string name="feature_moverhythm_title">Irama Langkah</string>
+    <string name="feature_moverhythm_desc">Nilai irama dari jeda antar langkah</string>
 </resources>

@@ -684,4 +684,6 @@
     <string name="feature_columnprogress_desc">Correct tiles in each board column</string>
     <string name="feature_centerprogress_title">Center Progress</string>
     <string name="feature_centerprogress_desc">Center tiles of the board already correct</string>
+    <string name="feature_moverhythm_title">Move Rhythm</string>
+    <string name="feature_moverhythm_desc">Rhythm grade from gaps between moves</string>
 </resources>
