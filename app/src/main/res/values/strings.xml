@@ -687,4 +687,6 @@
     <string name="feature_centerprogress_desc">Ubin tengah papan yang sudah benar</string>
     <string name="feature_moverhythm_title">Irama Langkah</string>
     <string name="feature_moverhythm_desc">Nilai irama dari jeda antar langkah</string>
+    <string name="feature_seedofday_title">Benih Hari Ini</string>
+    <string name="feature_seedofday_desc">Benih papan harian dari tanggal</string>
 </resources>

@@ -686,4 +686,6 @@
     <string name="feature_centerprogress_desc">Center tiles of the board already correct</string>
     <string name="feature_moverhythm_title">Move Rhythm</string>
     <string name="feature_moverhythm_desc">Rhythm grade from gaps between moves</string>
+    <string name="feature_seedofday_title">Seed of the Day</string>
+    <string name="feature_seedofday_desc">Daily board seed from the date</string>
 </resources>
