@@ -693,4 +693,6 @@
     <string name="feature_levelunlocks_desc">Level baru terbuka dari total bintang</string>
     <string name="feature_starthresholds_title">Ambang Bintang</string>
     <string name="feature_starthresholds_desc">Batas langkah untuk tiap bintang</string>
+    <string name="feature_trophyshelf_title">Rak Piala</string>
+    <string name="feature_trophyshelf_desc">Piala dari jumlah permainan selesai</string>
 </resources>

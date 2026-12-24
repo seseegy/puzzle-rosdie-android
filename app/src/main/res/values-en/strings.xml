@@ -692,4 +692,6 @@
     <string name="feature_levelunlocks_desc">New levels unlock from total stars</string>
     <string name="feature_starthresholds_title">Star Thresholds</string>
     <string name="feature_starthresholds_desc">Move limits for each star</string>
+    <string name="feature_trophyshelf_title">Trophy Shelf</string>
+    <string name="feature_trophyshelf_desc">Trophies from finished games</string>
 </resources>
