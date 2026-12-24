@@ -682,4 +682,6 @@
     <string name="feature_blankdistance_desc">Distance from the blank to a target tile</string>
     <string name="feature_columnprogress_title">Column Progress</string>
     <string name="feature_columnprogress_desc">Correct tiles in each board column</string>
+    <string name="feature_centerprogress_title">Center Progress</string>
+    <string name="feature_centerprogress_desc">Center tiles of the board already correct</string>
 </resources>

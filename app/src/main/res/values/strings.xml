@@ -683,4 +683,6 @@
     <string name="feature_blankdistance_desc">Jarak kotak kosong ke ubin tujuan</string>
     <string name="feature_columnprogress_title">Kemajuan Kolom</string>
     <string name="feature_columnprogress_desc">Ubin benar di tiap kolom papan</string>
+    <string name="feature_centerprogress_title">Kemajuan Tengah</string>
+    <string name="feature_centerprogress_desc">Ubin tengah papan yang sudah benar</string>
 </resources>
