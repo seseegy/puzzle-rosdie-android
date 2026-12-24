@@ -710,4 +710,6 @@
     <string name="feature_themeunlocks_desc">Tile themes unlock from finished games</string>
     <string name="feature_notesequence_title">Note Sequence</string>
     <string name="feature_notesequence_desc">Notes rise as tiles reach home</string>
+    <string name="feature_progressring_title">Progress Ring</string>
+    <string name="feature_progressring_desc">Board progress as a percent ring</string>
 </resources>

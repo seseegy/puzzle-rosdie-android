@@ -711,4 +711,6 @@
     <string name="feature_themeunlocks_desc">Tema ubin terbuka dari permainan selesai</string>
     <string name="feature_notesequence_title">Urutan Nada</string>
     <string name="feature_notesequence_desc">Nada naik saat ubin sampai rumah</string>
+    <string name="feature_progressring_title">Cincin Kemajuan</string>
+    <string name="feature_progressring_desc">Kemajuan papan sebagai cincin persen</string>
 </resources>
