@@ -719,4 +719,6 @@
     <string name="feature_undoratio_desc">Seberapa sering undo dipakai</string>
     <string name="feature_practicefocus_title">Fokus Latihan</string>
     <string name="feature_practicefocus_desc">Latihan fokus dari kelemahan terakhir</string>
+    <string name="feature_goalreminder_title">Pengingat Target</string>
+    <string name="feature_goalreminder_desc">Pengingat lembut untuk target harian</string>
 </resources>

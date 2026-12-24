@@ -718,4 +718,6 @@
     <string name="feature_undoratio_desc">How often undo is used</string>
     <string name="feature_practicefocus_title">Practice Focus</string>
     <string name="feature_practicefocus_desc">Practice focus from the latest weakness</string>
+    <string name="feature_goalreminder_title">Goal Reminder</string>
+    <string name="feature_goalreminder_desc">A gentle reminder for the daily goal</string>
 </resources>
