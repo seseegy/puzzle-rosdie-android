@@ -688,4 +688,6 @@
     <string name="feature_moverhythm_desc">Rhythm grade from gaps between moves</string>
     <string name="feature_seedofday_title">Seed of the Day</string>
     <string name="feature_seedofday_desc">Daily board seed from the date</string>
+    <string name="feature_levelunlocks_title">Level Unlocks</string>
+    <string name="feature_levelunlocks_desc">New levels unlock from total stars</string>
 </resources>
