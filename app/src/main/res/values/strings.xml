@@ -707,4 +707,6 @@
     <string name="feature_tilecyclelength_desc">Siklus ubin yang tertukar tempat</string>
     <string name="feature_hintcooldown_title">Jeda Petunjuk</string>
     <string name="feature_hintcooldown_desc">Tunggu sebentar antara dua petunjuk</string>
+    <string name="feature_themeunlocks_title">Buka Tema</string>
+    <string name="feature_themeunlocks_desc">Tema ubin terbuka dari permainan selesai</string>
 </resources>

@@ -706,4 +706,6 @@
     <string name="feature_tilecyclelength_desc">Cycles of tiles in wrong places</string>
     <string name="feature_hintcooldown_title">Hint Cooldown</string>
     <string name="feature_hintcooldown_desc">Wait a while between two hints</string>
+    <string name="feature_themeunlocks_title">Theme Unlocks</string>
+    <string name="feature_themeunlocks_desc">Tile themes unlock from finished games</string>
 </resources>
