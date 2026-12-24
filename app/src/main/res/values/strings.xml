@@ -715,4 +715,6 @@
     <string name="feature_progressring_desc">Kemajuan papan sebagai cincin persen</string>
     <string name="feature_victoryrank_title">Pangkat Kemenangan</string>
     <string name="feature_victoryrank_desc">Pangkat dari total kemenangan</string>
+    <string name="feature_undoratio_title">Rasio Undo</string>
+    <string name="feature_undoratio_desc">Seberapa sering undo dipakai</string>
 </resources>

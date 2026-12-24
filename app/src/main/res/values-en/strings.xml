@@ -714,4 +714,6 @@
     <string name="feature_progressring_desc">Board progress as a percent ring</string>
     <string name="feature_victoryrank_title">Victory Rank</string>
     <string name="feature_victoryrank_desc">Rank from total wins</string>
+    <string name="feature_undoratio_title">Undo Ratio</string>
+    <string name="feature_undoratio_desc">How often undo is used</string>
 </resources>
