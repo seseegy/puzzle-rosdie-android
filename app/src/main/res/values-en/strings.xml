@@ -690,4 +690,6 @@
     <string name="feature_seedofday_desc">Daily board seed from the date</string>
     <string name="feature_levelunlocks_title">Level Unlocks</string>
     <string name="feature_levelunlocks_desc">New levels unlock from total stars</string>
+    <string name="feature_starthresholds_title">Star Thresholds</string>
+    <string name="feature_starthresholds_desc">Move limits for each star</string>
 </resources>

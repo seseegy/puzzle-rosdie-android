@@ -691,4 +691,6 @@
     <string name="feature_seedofday_desc">Benih papan harian dari tanggal</string>
     <string name="feature_levelunlocks_title">Buka Level</string>
     <string name="feature_levelunlocks_desc">Level baru terbuka dari total bintang</string>
+    <string name="feature_starthresholds_title">Ambang Bintang</string>
+    <string name="feature_starthresholds_desc">Batas langkah untuk tiap bintang</string>
 </resources>
