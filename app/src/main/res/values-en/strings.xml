@@ -696,4 +696,6 @@
     <string name="feature_trophyshelf_desc">Trophies from finished games</string>
     <string name="feature_playtimegoal_title">Play Time Goal</string>
     <string name="feature_playtimegoal_desc">Daily play minutes target</string>
+    <string name="feature_weekendevent_title">Weekend Event</string>
+    <string name="feature_weekendevent_desc">Point bonus on Saturday and Sunday</string>
 </resources>

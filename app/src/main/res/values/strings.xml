@@ -697,4 +697,6 @@
     <string name="feature_trophyshelf_desc">Piala dari jumlah permainan selesai</string>
     <string name="feature_playtimegoal_title">Target Waktu Main</string>
     <string name="feature_playtimegoal_desc">Target menit main tiap hari</string>
+    <string name="feature_weekendevent_title">Acara Akhir Pekan</string>
+    <string name="feature_weekendevent_desc">Bonus poin pada Sabtu dan Minggu</string>
 </resources>
