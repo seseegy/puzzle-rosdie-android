@@ -694,4 +694,6 @@
     <string name="feature_starthresholds_desc">Move limits for each star</string>
     <string name="feature_trophyshelf_title">Trophy Shelf</string>
     <string name="feature_trophyshelf_desc">Trophies from finished games</string>
+    <string name="feature_playtimegoal_title">Play Time Goal</string>
+    <string name="feature_playtimegoal_desc">Daily play minutes target</string>
 </resources>

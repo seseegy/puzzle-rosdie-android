@@ -695,4 +695,6 @@
     <string name="feature_starthresholds_desc">Batas langkah untuk tiap bintang</string>
     <string name="feature_trophyshelf_title">Rak Piala</string>
     <string name="feature_trophyshelf_desc">Piala dari jumlah permainan selesai</string>
+    <string name="feature_playtimegoal_title">Target Waktu Main</string>
+    <string name="feature_playtimegoal_desc">Target menit main tiap hari</string>
 </resources>
