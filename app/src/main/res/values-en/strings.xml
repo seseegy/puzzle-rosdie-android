@@ -712,4 +712,6 @@
     <string name="feature_notesequence_desc">Notes rise as tiles reach home</string>
     <string name="feature_progressring_title">Progress Ring</string>
     <string name="feature_progressring_desc">Board progress as a percent ring</string>
+    <string name="feature_victoryrank_title">Victory Rank</string>
+    <string name="feature_victoryrank_desc">Rank from total wins</string>
 </resources>

@@ -713,4 +713,6 @@
     <string name="feature_notesequence_desc">Nada naik saat ubin sampai rumah</string>
     <string name="feature_progressring_title">Cincin Kemajuan</string>
     <string name="feature_progressring_desc">Kemajuan papan sebagai cincin persen</string>
+    <string name="feature_victoryrank_title">Pangkat Kemenangan</string>
+    <string name="feature_victoryrank_desc">Pangkat dari total kemenangan</string>
 </resources>
