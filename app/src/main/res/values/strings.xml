@@ -703,4 +703,6 @@
     <string name="feature_difficultycurve_desc">Kesulitan naik pelan dari kemenangan</string>
     <string name="feature_perfectgamebonus_title">Bonus Permainan Sempurna</string>
     <string name="feature_perfectgamebonus_desc">Bonus bila selesai tanpa undo dan petunjuk</string>
+    <string name="feature_tilecyclelength_title">Panjang Siklus Ubin</string>
+    <string name="feature_tilecyclelength_desc">Siklus ubin yang tertukar tempat</string>
 </resources>

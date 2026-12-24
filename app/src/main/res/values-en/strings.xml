@@ -702,4 +702,6 @@
     <string name="feature_difficultycurve_desc">Difficulty rises slowly with wins</string>
     <string name="feature_perfectgamebonus_title">Perfect Game Bonus</string>
     <string name="feature_perfectgamebonus_desc">Bonus for finishing with no undo and no hint</string>
+    <string name="feature_tilecyclelength_title">Tile Cycle Length</string>
+    <string name="feature_tilecyclelength_desc">Cycles of tiles in wrong places</string>
 </resources>
