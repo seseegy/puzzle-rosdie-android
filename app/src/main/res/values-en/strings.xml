@@ -716,4 +716,6 @@
     <string name="feature_victoryrank_desc">Rank from total wins</string>
     <string name="feature_undoratio_title">Undo Ratio</string>
     <string name="feature_undoratio_desc">How often undo is used</string>
+    <string name="feature_practicefocus_title">Practice Focus</string>
+    <string name="feature_practicefocus_desc">Practice focus from the latest weakness</string>
 </resources>
