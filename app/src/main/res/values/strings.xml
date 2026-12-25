@@ -733,4 +733,6 @@
     <string name="feature_comebackscore_desc">Poin untuk bangkit dari posisi buruk</string>
     <string name="feature_puzzlemood_title">Suasana Puzzle</string>
     <string name="feature_puzzlemood_desc">Suasana dari kecepatan dan kesalahan</string>
+    <string name="feature_focusstreak_title">Rangkaian Fokus</string>
+    <string name="feature_focusstreak_desc">Gerakan benar berturut tanpa salah</string>
 </resources>
