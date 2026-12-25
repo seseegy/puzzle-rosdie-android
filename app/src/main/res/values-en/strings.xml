@@ -748,4 +748,6 @@
     <string name="feature_edgetilefocus_desc">Edge tiles already home</string>
     <string name="feature_centertileplan_title">Center Tile Plan</string>
     <string name="feature_centertileplan_desc">State of the center tiles</string>
+    <string name="feature_solveforecast_title">Solve Forecast</string>
+    <string name="feature_solveforecast_desc">Estimated time to finish</string>
 </resources>

@@ -749,4 +749,6 @@
     <string name="feature_edgetilefocus_desc">Ubin tepi yang sudah di rumah</string>
     <string name="feature_centertileplan_title">Rencana Ubin Tengah</string>
     <string name="feature_centertileplan_desc">Keadaan ubin tengah papan</string>
+    <string name="feature_solveforecast_title">Ramalan Selesai</string>
+    <string name="feature_solveforecast_desc">Perkiraan waktu sampai selesai</string>
 </resources>
