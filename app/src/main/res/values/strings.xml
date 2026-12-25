@@ -771,4 +771,6 @@
     <string name="feature_iconsizeplan_desc">Ukuran ikon dari lebar layar</string>
     <string name="feature_gestureguide_title">Panduan Gerakan Jari</string>
     <string name="feature_gestureguide_desc">Arah geser dari gerak jari</string>
+    <string name="feature_podiumrank_title">Peringkat Podium</string>
+    <string name="feature_podiumrank_desc">Posisi podium dari skor dan rekor</string>
 </resources>

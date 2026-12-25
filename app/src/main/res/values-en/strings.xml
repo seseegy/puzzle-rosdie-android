@@ -770,4 +770,6 @@
     <string name="feature_iconsizeplan_desc">Icon size from screen width</string>
     <string name="feature_gestureguide_title">Gesture Guide</string>
     <string name="feature_gestureguide_desc">Swipe direction from finger movement</string>
+    <string name="feature_podiumrank_title">Podium Rank</string>
+    <string name="feature_podiumrank_desc">Podium place from score and records</string>
 </resources>
