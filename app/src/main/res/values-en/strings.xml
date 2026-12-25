@@ -722,4 +722,6 @@
     <string name="feature_goalreminder_desc">A gentle reminder for the daily goal</string>
     <string name="feature_boardresetplan_title">Board Reset Plan</string>
     <string name="feature_boardresetplan_desc">Options when the board feels stuck</string>
+    <string name="feature_rowlockplan_title">Finished Row Lock</string>
+    <string name="feature_rowlockplan_desc">Complete rows are ready to lock</string>
 </resources>

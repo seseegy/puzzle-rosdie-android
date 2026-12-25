@@ -723,4 +723,6 @@
     <string name="feature_goalreminder_desc">Pengingat lembut untuk target harian</string>
     <string name="feature_boardresetplan_title">Rencana Ulang Papan</string>
     <string name="feature_boardresetplan_desc">Pilihan saat papan terasa buntu</string>
+    <string name="feature_rowlockplan_title">Kunci Baris Selesai</string>
+    <string name="feature_rowlockplan_desc">Baris lengkap siap dikunci</string>
 </resources>
