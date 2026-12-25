@@ -766,4 +766,6 @@
     <string name="feature_restreminder_desc">Rest after a long session</string>
     <string name="feature_vibrationstrength_title">Vibration Strength</string>
     <string name="feature_vibrationstrength_desc">Vibration strength for each event</string>
+    <string name="feature_iconsizeplan_title">Icon Size Plan</string>
+    <string name="feature_iconsizeplan_desc">Icon size from screen width</string>
 </resources>
