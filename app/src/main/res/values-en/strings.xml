@@ -756,4 +756,6 @@
     <string name="feature_hintsavings_desc">Points saved by skipping hints</string>
     <string name="feature_undorecovery_title">Undo Recovery</string>
     <string name="feature_undorecovery_desc">Recover after many undos</string>
+    <string name="feature_patternhunt_title">Pattern Hunt</string>
+    <string name="feature_patternhunt_desc">Number runs on the board</string>
 </resources>
