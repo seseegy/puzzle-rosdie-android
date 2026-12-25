@@ -765,4 +765,6 @@
     <string name="feature_challengetier_desc">Tingkat tantangan dari ukuran dan batas</string>
     <string name="feature_restreminder_title">Pengingat Istirahat</string>
     <string name="feature_restreminder_desc">Istirahat setelah sesi panjang</string>
+    <string name="feature_vibrationstrength_title">Kekuatan Getar</string>
+    <string name="feature_vibrationstrength_desc">Kuat getar untuk tiap kejadian</string>
 </resources>
