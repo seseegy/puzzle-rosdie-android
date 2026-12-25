@@ -754,4 +754,6 @@
     <string name="feature_moveeconomy_desc">Moves used against ideal moves</string>
     <string name="feature_hintsavings_title">Hint Savings</string>
     <string name="feature_hintsavings_desc">Points saved by skipping hints</string>
+    <string name="feature_undorecovery_title">Undo Recovery</string>
+    <string name="feature_undorecovery_desc">Recover after many undos</string>
 </resources>
