@@ -746,4 +746,6 @@
     <string name="feature_quadrantprogress_desc">Progress of the four board parts</string>
     <string name="feature_edgetilefocus_title">Edge Tile Focus</string>
     <string name="feature_edgetilefocus_desc">Edge tiles already home</string>
+    <string name="feature_centertileplan_title">Center Tile Plan</string>
+    <string name="feature_centertileplan_desc">State of the center tiles</string>
 </resources>
