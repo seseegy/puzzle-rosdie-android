@@ -753,4 +753,6 @@
     <string name="feature_solveforecast_desc">Perkiraan waktu sampai selesai</string>
     <string name="feature_moveeconomy_title">Hemat Gerakan</string>
     <string name="feature_moveeconomy_desc">Gerakan dipakai lawan gerakan ideal</string>
+    <string name="feature_hintsavings_title">Hemat Petunjuk</string>
+    <string name="feature_hintsavings_desc">Poin disimpan saat tidak pakai petunjuk</string>
 </resources>
