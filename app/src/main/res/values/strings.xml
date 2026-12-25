@@ -769,4 +769,6 @@
     <string name="feature_vibrationstrength_desc">Kuat getar untuk tiap kejadian</string>
     <string name="feature_iconsizeplan_title">Ukuran Ikon</string>
     <string name="feature_iconsizeplan_desc">Ukuran ikon dari lebar layar</string>
+    <string name="feature_gestureguide_title">Panduan Gerakan Jari</string>
+    <string name="feature_gestureguide_desc">Arah geser dari gerak jari</string>
 </resources>

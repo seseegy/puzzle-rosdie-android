@@ -768,4 +768,6 @@
     <string name="feature_vibrationstrength_desc">Vibration strength for each event</string>
     <string name="feature_iconsizeplan_title">Icon Size Plan</string>
     <string name="feature_iconsizeplan_desc">Icon size from screen width</string>
+    <string name="feature_gestureguide_title">Gesture Guide</string>
+    <string name="feature_gestureguide_desc">Swipe direction from finger movement</string>
 </resources>
