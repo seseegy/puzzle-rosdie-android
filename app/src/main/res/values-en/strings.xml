@@ -734,4 +734,6 @@
     <string name="feature_puzzlemood_desc">Mood from pace and mistakes</string>
     <string name="feature_focusstreak_title">Focus Streak</string>
     <string name="feature_focusstreak_desc">Correct moves in a row without a mistake</string>
+    <string name="feature_tileheatdecay_title">Tile Heat Decay</string>
+    <string name="feature_tileheatdecay_desc">Hot tiles cool down over time</string>
 </resources>
