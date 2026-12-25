@@ -736,4 +736,6 @@
     <string name="feature_focusstreak_desc">Correct moves in a row without a mistake</string>
     <string name="feature_tileheatdecay_title">Tile Heat Decay</string>
     <string name="feature_tileheatdecay_desc">Hot tiles cool down over time</string>
+    <string name="feature_sessionenergy_title">Session Energy</string>
+    <string name="feature_sessionenergy_desc">Player energy drops in a long session</string>
 </resources>

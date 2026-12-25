@@ -737,4 +737,6 @@
     <string name="feature_focusstreak_desc">Gerakan benar berturut tanpa salah</string>
     <string name="feature_tileheatdecay_title">Panas Ubin Turun</string>
     <string name="feature_tileheatdecay_desc">Ubin panas mendingin seiring waktu</string>
+    <string name="feature_sessionenergy_title">Energi Sesi</string>
+    <string name="feature_sessionenergy_desc">Energi pemain turun saat sesi panjang</string>
 </resources>
