@@ -730,4 +730,6 @@
     <string name="feature_movevariety_desc">How many different tiles you moved</string>
     <string name="feature_comebackscore_title">Comeback Score</string>
     <string name="feature_comebackscore_desc">Points for recovering from a bad position</string>
+    <string name="feature_puzzlemood_title">Puzzle Mood</string>
+    <string name="feature_puzzlemood_desc">Mood from pace and mistakes</string>
 </resources>

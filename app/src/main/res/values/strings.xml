@@ -731,4 +731,6 @@
     <string name="feature_movevariety_desc">Berapa ubin berbeda yang digerakkan</string>
     <string name="feature_comebackscore_title">Skor Bangkit</string>
     <string name="feature_comebackscore_desc">Poin untuk bangkit dari posisi buruk</string>
+    <string name="feature_puzzlemood_title">Suasana Puzzle</string>
+    <string name="feature_puzzlemood_desc">Suasana dari kecepatan dan kesalahan</string>
 </resources>
