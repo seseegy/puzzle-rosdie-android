@@ -758,4 +758,6 @@
     <string name="feature_undorecovery_desc">Recover after many undos</string>
     <string name="feature_patternhunt_title">Pattern Hunt</string>
     <string name="feature_patternhunt_desc">Number runs on the board</string>
+    <string name="feature_luckytile_title">Lucky Tile</string>
+    <string name="feature_luckytile_desc">Today lucky tile from the seed</string>
 </resources>
