@@ -745,4 +745,6 @@
     <string name="feature_boardbalance_desc">Ubin benar sisi kiri dan kanan</string>
     <string name="feature_quadrantprogress_title">Kemajuan Kuadran</string>
     <string name="feature_quadrantprogress_desc">Kemajuan empat bagian papan</string>
+    <string name="feature_edgetilefocus_title">Fokus Ubin Tepi</string>
+    <string name="feature_edgetilefocus_desc">Ubin tepi yang sudah di rumah</string>
 </resources>

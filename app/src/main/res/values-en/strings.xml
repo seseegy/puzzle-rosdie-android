@@ -744,4 +744,6 @@
     <string name="feature_boardbalance_desc">Correct tiles on the left and right sides</string>
     <string name="feature_quadrantprogress_title">Quadrant Progress</string>
     <string name="feature_quadrantprogress_desc">Progress of the four board parts</string>
+    <string name="feature_edgetilefocus_title">Edge Tile Focus</string>
+    <string name="feature_edgetilefocus_desc">Edge tiles already home</string>
 </resources>
