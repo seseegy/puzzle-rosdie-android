@@ -728,4 +728,6 @@
     <string name="feature_blankcornerbonus_desc">Extra points when the blank ends in a corner</string>
     <string name="feature_movevariety_title">Move Variety</string>
     <string name="feature_movevariety_desc">How many different tiles you moved</string>
+    <string name="feature_comebackscore_title">Comeback Score</string>
+    <string name="feature_comebackscore_desc">Points for recovering from a bad position</string>
 </resources>
