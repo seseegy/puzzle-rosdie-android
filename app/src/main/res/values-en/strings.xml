@@ -740,4 +740,6 @@
     <string name="feature_sessionenergy_desc">Player energy drops in a long session</string>
     <string name="feature_weeklyseed_title">Weekly Seed</string>
     <string name="feature_weeklyseed_desc">One shared seed for one week</string>
+    <string name="feature_boardbalance_title">Board Balance</string>
+    <string name="feature_boardbalance_desc">Correct tiles on the left and right sides</string>
 </resources>

@@ -741,4 +741,6 @@
     <string name="feature_sessionenergy_desc">Energi pemain turun saat sesi panjang</string>
     <string name="feature_weeklyseed_title">Benih Mingguan</string>
     <string name="feature_weeklyseed_desc">Satu benih sama untuk satu minggu</string>
+    <string name="feature_boardbalance_title">Keseimbangan Papan</string>
+    <string name="feature_boardbalance_desc">Ubin benar sisi kiri dan kanan</string>
 </resources>
