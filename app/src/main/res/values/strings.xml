@@ -725,4 +725,6 @@
     <string name="feature_boardresetplan_desc">Pilihan saat papan terasa buntu</string>
     <string name="feature_rowlockplan_title">Kunci Baris Selesai</string>
     <string name="feature_rowlockplan_desc">Baris lengkap siap dikunci</string>
+    <string name="feature_blankcornerbonus_title">Bonus Kosong di Sudut</string>
+    <string name="feature_blankcornerbonus_desc">Poin ekstra saat kosong di sudut akhir</string>
 </resources>

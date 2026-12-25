@@ -724,4 +724,6 @@
     <string name="feature_boardresetplan_desc">Options when the board feels stuck</string>
     <string name="feature_rowlockplan_title">Finished Row Lock</string>
     <string name="feature_rowlockplan_desc">Complete rows are ready to lock</string>
+    <string name="feature_blankcornerbonus_title">Blank Corner Bonus</string>
+    <string name="feature_blankcornerbonus_desc">Extra points when the blank ends in a corner</string>
 </resources>
