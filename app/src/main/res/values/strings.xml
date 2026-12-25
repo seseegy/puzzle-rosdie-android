@@ -727,4 +727,6 @@
     <string name="feature_rowlockplan_desc">Baris lengkap siap dikunci</string>
     <string name="feature_blankcornerbonus_title">Bonus Kosong di Sudut</string>
     <string name="feature_blankcornerbonus_desc">Poin ekstra saat kosong di sudut akhir</string>
+    <string name="feature_movevariety_title">Variasi Gerakan</string>
+    <string name="feature_movevariety_desc">Berapa ubin berbeda yang digerakkan</string>
 </resources>

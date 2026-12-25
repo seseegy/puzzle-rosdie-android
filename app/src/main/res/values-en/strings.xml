@@ -726,4 +726,6 @@
     <string name="feature_rowlockplan_desc">Complete rows are ready to lock</string>
     <string name="feature_blankcornerbonus_title">Blank Corner Bonus</string>
     <string name="feature_blankcornerbonus_desc">Extra points when the blank ends in a corner</string>
+    <string name="feature_movevariety_title">Move Variety</string>
+    <string name="feature_movevariety_desc">How many different tiles you moved</string>
 </resources>
