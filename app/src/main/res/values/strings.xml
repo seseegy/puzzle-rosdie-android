@@ -743,4 +743,6 @@
     <string name="feature_weeklyseed_desc">Satu benih sama untuk satu minggu</string>
     <string name="feature_boardbalance_title">Keseimbangan Papan</string>
     <string name="feature_boardbalance_desc">Ubin benar sisi kiri dan kanan</string>
+    <string name="feature_quadrantprogress_title">Kemajuan Kuadran</string>
+    <string name="feature_quadrantprogress_desc">Kemajuan empat bagian papan</string>
 </resources>

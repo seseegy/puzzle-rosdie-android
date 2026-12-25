@@ -742,4 +742,6 @@
     <string name="feature_weeklyseed_desc">One shared seed for one week</string>
     <string name="feature_boardbalance_title">Board Balance</string>
     <string name="feature_boardbalance_desc">Correct tiles on the left and right sides</string>
+    <string name="feature_quadrantprogress_title">Quadrant Progress</string>
+    <string name="feature_quadrantprogress_desc">Progress of the four board parts</string>
 </resources>
