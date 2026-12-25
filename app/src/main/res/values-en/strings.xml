@@ -760,4 +760,6 @@
     <string name="feature_patternhunt_desc">Number runs on the board</string>
     <string name="feature_luckytile_title">Lucky Tile</string>
     <string name="feature_luckytile_desc">Today lucky tile from the seed</string>
+    <string name="feature_challengetier_title">Challenge Tier</string>
+    <string name="feature_challengetier_desc">Challenge tier from size and limits</string>
 </resources>

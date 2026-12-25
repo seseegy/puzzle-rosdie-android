@@ -761,4 +761,6 @@
     <string name="feature_patternhunt_desc">Deretan angka berurutan di papan</string>
     <string name="feature_luckytile_title">Ubin Beruntung</string>
     <string name="feature_luckytile_desc">Ubin beruntung hari ini dari benih</string>
+    <string name="feature_challengetier_title">Tingkat Tantangan</string>
+    <string name="feature_challengetier_desc">Tingkat tantangan dari ukuran dan batas</string>
 </resources>
