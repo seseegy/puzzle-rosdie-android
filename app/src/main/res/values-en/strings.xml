@@ -750,4 +750,6 @@
     <string name="feature_centertileplan_desc">State of the center tiles</string>
     <string name="feature_solveforecast_title">Solve Forecast</string>
     <string name="feature_solveforecast_desc">Estimated time to finish</string>
+    <string name="feature_moveeconomy_title">Move Economy</string>
+    <string name="feature_moveeconomy_desc">Moves used against ideal moves</string>
 </resources>
