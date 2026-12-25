@@ -763,4 +763,6 @@
     <string name="feature_luckytile_desc">Ubin beruntung hari ini dari benih</string>
     <string name="feature_challengetier_title">Tingkat Tantangan</string>
     <string name="feature_challengetier_desc">Tingkat tantangan dari ukuran dan batas</string>
+    <string name="feature_restreminder_title">Pengingat Istirahat</string>
+    <string name="feature_restreminder_desc">Istirahat setelah sesi panjang</string>
 </resources>

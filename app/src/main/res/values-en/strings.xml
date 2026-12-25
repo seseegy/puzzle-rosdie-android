@@ -762,4 +762,6 @@
     <string name="feature_luckytile_desc">Today lucky tile from the seed</string>
     <string name="feature_challengetier_title">Challenge Tier</string>
     <string name="feature_challengetier_desc">Challenge tier from size and limits</string>
+    <string name="feature_restreminder_title">Rest Reminder</string>
+    <string name="feature_restreminder_desc">Rest after a long session</string>
 </resources>
