@@ -811,4 +811,6 @@
     <string name="feature_stuckdetector_desc">Tanda saat gerakan berputar</string>
     <string name="feature_progressdelta_title">Selisih Kemajuan</string>
     <string name="feature_progressdelta_desc">Naik turun ubin benar</string>
+    <string name="feature_tilereturnbonus_title">Bonus Ubin Pulang</string>
+    <string name="feature_tilereturnbonus_desc">Ubin jauh yang pulang ke rumah</string>
 </resources>

@@ -810,4 +810,6 @@
     <string name="feature_stuckdetector_desc">Signal when moves loop</string>
     <string name="feature_progressdelta_title">Progress Delta</string>
     <string name="feature_progressdelta_desc">Change in correct tiles</string>
+    <string name="feature_tilereturnbonus_title">Tile Return Bonus</string>
+    <string name="feature_tilereturnbonus_desc">Far tiles that return home</string>
 </resources>
