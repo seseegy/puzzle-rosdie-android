@@ -808,4 +808,6 @@
     <string name="feature_nearsolvealert_desc">Signal when the board is near solved</string>
     <string name="feature_stuckdetector_title">Stuck Detector</string>
     <string name="feature_stuckdetector_desc">Signal when moves loop</string>
+    <string name="feature_progressdelta_title">Progress Delta</string>
+    <string name="feature_progressdelta_desc">Change in correct tiles</string>
 </resources>

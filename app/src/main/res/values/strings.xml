@@ -809,4 +809,6 @@
     <string name="feature_nearsolvealert_desc">Tanda saat papan hampir selesai</string>
     <string name="feature_stuckdetector_title">Detektor Macet</string>
     <string name="feature_stuckdetector_desc">Tanda saat gerakan berputar</string>
+    <string name="feature_progressdelta_title">Selisih Kemajuan</string>
+    <string name="feature_progressdelta_desc">Naik turun ubin benar</string>
 </resources>
