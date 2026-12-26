@@ -788,4 +788,6 @@
     <string name="feature_undostreak_desc">Moves in a row without undo</string>
     <string name="feature_tilepairbonus_title">Tile Pair Bonus</string>
     <string name="feature_tilepairbonus_desc">Correct neighboring tile pairs</string>
+    <string name="feature_sequentialrun_title">Sequential Run</string>
+    <string name="feature_sequentialrun_desc">Longest rising number run</string>
 </resources>

@@ -789,4 +789,6 @@
     <string name="feature_undostreak_desc">Gerakan tanpa urung berurutan</string>
     <string name="feature_tilepairbonus_title">Bonus Pasangan Ubin</string>
     <string name="feature_tilepairbonus_desc">Pasangan ubin bersebelahan yang benar</string>
+    <string name="feature_sequentialrun_title">Deretan Angka</string>
+    <string name="feature_sequentialrun_desc">Deretan angka naik terpanjang</string>
 </resources>
