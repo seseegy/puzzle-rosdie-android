@@ -819,4 +819,6 @@
     <string name="feature_championtitle_desc">Gelar dari total kemenangan</string>
     <string name="feature_boardsymmetrybonus_title">Bonus Simetri Papan</string>
     <string name="feature_boardsymmetrybonus_desc">Papan yang seimbang kiri kanan</string>
+    <string name="feature_tileageplan_title">Umur Ubin</string>
+    <string name="feature_tileageplan_desc">Lama ubin menunggu di rumah</string>
 </resources>

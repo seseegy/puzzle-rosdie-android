@@ -818,4 +818,6 @@
     <string name="feature_championtitle_desc">Title from total wins</string>
     <string name="feature_boardsymmetrybonus_title">Board Symmetry Bonus</string>
     <string name="feature_boardsymmetrybonus_desc">Left right balanced board</string>
+    <string name="feature_tileageplan_title">Tile Age Plan</string>
+    <string name="feature_tileageplan_desc">How long a tile waits at home</string>
 </resources>
