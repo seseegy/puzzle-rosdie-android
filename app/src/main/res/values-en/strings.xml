@@ -800,4 +800,6 @@
     <string name="feature_movewindow_desc">Good moves in the last moves</string>
     <string name="feature_morningbonus_title">Morning Bonus</string>
     <string name="feature_morningbonus_desc">Extra points for morning play</string>
+    <string name="feature_eveningbonus_title">Evening Bonus</string>
+    <string name="feature_eveningbonus_desc">Extra points for evening play</string>
 </resources>

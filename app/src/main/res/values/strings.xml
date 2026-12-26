@@ -801,4 +801,6 @@
     <string name="feature_movewindow_desc">Gerakan baik pada gerakan terakhir</string>
     <string name="feature_morningbonus_title">Bonus Pagi</string>
     <string name="feature_morningbonus_desc">Poin ekstra untuk main pagi</string>
+    <string name="feature_eveningbonus_title">Bonus Malam</string>
+    <string name="feature_eveningbonus_desc">Poin ekstra untuk main malam</string>
 </resources>
