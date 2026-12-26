@@ -782,4 +782,6 @@
     <string name="feature_homestreak_desc">Consecutive home tiles in a row</string>
     <string name="feature_solvespeedtier_title">Solve Speed Tier</string>
     <string name="feature_solvespeedtier_desc">Tier from solve time</string>
+    <string name="feature_hintstreak_title">Hint Free Streak</string>
+    <string name="feature_hintstreak_desc">Moves in a row without a hint</string>
 </resources>

@@ -783,4 +783,6 @@
     <string name="feature_homestreak_desc">Ubin rumah berurutan tanpa putus</string>
     <string name="feature_solvespeedtier_title">Tingkat Kecepatan</string>
     <string name="feature_solvespeedtier_desc">Tingkat dari waktu selesai</string>
+    <string name="feature_hintstreak_title">Deret Tanpa Petunjuk</string>
+    <string name="feature_hintstreak_desc">Gerakan tanpa petunjuk berurutan</string>
 </resources>
