@@ -780,4 +780,6 @@
     <string name="feature_blankorbit_desc">Blank distance from board center</string>
     <string name="feature_homestreak_title">Home Streak</string>
     <string name="feature_homestreak_desc">Consecutive home tiles in a row</string>
+    <string name="feature_solvespeedtier_title">Solve Speed Tier</string>
+    <string name="feature_solvespeedtier_desc">Tier from solve time</string>
 </resources>

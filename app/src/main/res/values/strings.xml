@@ -781,4 +781,6 @@
     <string name="feature_blankorbit_desc">Jarak kosong dari tengah papan</string>
     <string name="feature_homestreak_title">Deret Rumah</string>
     <string name="feature_homestreak_desc">Ubin rumah berurutan tanpa putus</string>
+    <string name="feature_solvespeedtier_title">Tingkat Kecepatan</string>
+    <string name="feature_solvespeedtier_desc">Tingkat dari waktu selesai</string>
 </resources>
