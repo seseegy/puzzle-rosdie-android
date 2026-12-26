@@ -785,4 +785,6 @@
     <string name="feature_solvespeedtier_desc">Tingkat dari waktu selesai</string>
     <string name="feature_hintstreak_title">Deret Tanpa Petunjuk</string>
     <string name="feature_hintstreak_desc">Gerakan tanpa petunjuk berurutan</string>
+    <string name="feature_undostreak_title">Deret Tanpa Urung</string>
+    <string name="feature_undostreak_desc">Gerakan tanpa urung berurutan</string>
 </resources>

@@ -784,4 +784,6 @@
     <string name="feature_solvespeedtier_desc">Tier from solve time</string>
     <string name="feature_hintstreak_title">Hint Free Streak</string>
     <string name="feature_hintstreak_desc">Moves in a row without a hint</string>
+    <string name="feature_undostreak_title">Undo Free Streak</string>
+    <string name="feature_undostreak_desc">Moves in a row without undo</string>
 </resources>
