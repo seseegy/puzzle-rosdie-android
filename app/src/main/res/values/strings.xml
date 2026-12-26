@@ -817,4 +817,6 @@
     <string name="feature_finalmoveplan_desc">Gerakan terakhir menuju selesai</string>
     <string name="feature_championtitle_title">Gelar Juara</string>
     <string name="feature_championtitle_desc">Gelar dari total kemenangan</string>
+    <string name="feature_boardsymmetrybonus_title">Bonus Simetri Papan</string>
+    <string name="feature_boardsymmetrybonus_desc">Papan yang seimbang kiri kanan</string>
 </resources>

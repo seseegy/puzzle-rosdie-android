@@ -816,4 +816,6 @@
     <string name="feature_finalmoveplan_desc">The last move to finish</string>
     <string name="feature_championtitle_title">Champion Title</string>
     <string name="feature_championtitle_desc">Title from total wins</string>
+    <string name="feature_boardsymmetrybonus_title">Board Symmetry Bonus</string>
+    <string name="feature_boardsymmetrybonus_desc">Left right balanced board</string>
 </resources>
