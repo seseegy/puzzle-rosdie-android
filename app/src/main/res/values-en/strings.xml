@@ -786,4 +786,6 @@
     <string name="feature_hintstreak_desc">Moves in a row without a hint</string>
     <string name="feature_undostreak_title">Undo Free Streak</string>
     <string name="feature_undostreak_desc">Moves in a row without undo</string>
+    <string name="feature_tilepairbonus_title">Tile Pair Bonus</string>
+    <string name="feature_tilepairbonus_desc">Correct neighboring tile pairs</string>
 </resources>
