@@ -802,4 +802,6 @@
     <string name="feature_morningbonus_desc">Extra points for morning play</string>
     <string name="feature_eveningbonus_title">Evening Bonus</string>
     <string name="feature_eveningbonus_desc">Extra points for evening play</string>
+    <string name="feature_perfectrowbonus_title">Perfect Row Bonus</string>
+    <string name="feature_perfectrowbonus_desc">Rows finished without a mistake</string>
 </resources>

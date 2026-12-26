@@ -803,4 +803,6 @@
     <string name="feature_morningbonus_desc">Poin ekstra untuk main pagi</string>
     <string name="feature_eveningbonus_title">Bonus Malam</string>
     <string name="feature_eveningbonus_desc">Poin ekstra untuk main malam</string>
+    <string name="feature_perfectrowbonus_title">Bonus Baris Sempurna</string>
+    <string name="feature_perfectrowbonus_desc">Baris selesai tanpa kesalahan</string>
 </resources>
