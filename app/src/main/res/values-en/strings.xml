@@ -778,4 +778,6 @@
     <string name="feature_middlerowplan_desc">Progress of the middle row</string>
     <string name="feature_blankorbit_title">Blank Orbit</string>
     <string name="feature_blankorbit_desc">Blank distance from board center</string>
+    <string name="feature_homestreak_title">Home Streak</string>
+    <string name="feature_homestreak_desc">Consecutive home tiles in a row</string>
 </resources>

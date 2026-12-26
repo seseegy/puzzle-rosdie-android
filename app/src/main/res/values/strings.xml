@@ -779,4 +779,6 @@
     <string name="feature_middlerowplan_desc">Kemajuan baris tengah papan</string>
     <string name="feature_blankorbit_title">Orbit Kosong</string>
     <string name="feature_blankorbit_desc">Jarak kosong dari tengah papan</string>
+    <string name="feature_homestreak_title">Deret Rumah</string>
+    <string name="feature_homestreak_desc">Ubin rumah berurutan tanpa putus</string>
 </resources>
