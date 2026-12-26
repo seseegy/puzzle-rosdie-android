@@ -777,4 +777,6 @@
     <string name="feature_cornerorderplan_desc">Sudut mana selesai lebih dulu</string>
     <string name="feature_middlerowplan_title">Baris Tengah</string>
     <string name="feature_middlerowplan_desc">Kemajuan baris tengah papan</string>
+    <string name="feature_blankorbit_title">Orbit Kosong</string>
+    <string name="feature_blankorbit_desc">Jarak kosong dari tengah papan</string>
 </resources>
