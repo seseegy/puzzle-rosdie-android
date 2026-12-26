@@ -796,4 +796,6 @@
     <string name="feature_homecluster_desc">Home tiles touching each other</string>
     <string name="feature_distancebudget_title">Distance Budget</string>
     <string name="feature_distancebudget_desc">Total distance against a move budget</string>
+    <string name="feature_movewindow_title">Move Window</string>
+    <string name="feature_movewindow_desc">Good moves in the last moves</string>
 </resources>

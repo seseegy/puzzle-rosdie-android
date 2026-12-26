@@ -797,4 +797,6 @@
     <string name="feature_homecluster_desc">Ubin rumah yang saling menyentuh</string>
     <string name="feature_distancebudget_title">Anggaran Jarak</string>
     <string name="feature_distancebudget_desc">Total jarak lawan anggaran gerakan</string>
+    <string name="feature_movewindow_title">Jendela Gerakan</string>
+    <string name="feature_movewindow_desc">Gerakan baik pada gerakan terakhir</string>
 </resources>
