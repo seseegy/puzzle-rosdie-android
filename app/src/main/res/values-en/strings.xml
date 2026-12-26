@@ -798,4 +798,6 @@
     <string name="feature_distancebudget_desc">Total distance against a move budget</string>
     <string name="feature_movewindow_title">Move Window</string>
     <string name="feature_movewindow_desc">Good moves in the last moves</string>
+    <string name="feature_morningbonus_title">Morning Bonus</string>
+    <string name="feature_morningbonus_desc">Extra points for morning play</string>
 </resources>
