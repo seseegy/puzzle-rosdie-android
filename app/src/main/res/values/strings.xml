@@ -795,4 +795,6 @@
     <string name="feature_reverserun_desc">Deretan angka turun terpanjang</string>
     <string name="feature_homecluster_title">Kelompok Rumah</string>
     <string name="feature_homecluster_desc">Ubin rumah yang saling menyentuh</string>
+    <string name="feature_distancebudget_title">Anggaran Jarak</string>
+    <string name="feature_distancebudget_desc">Total jarak lawan anggaran gerakan</string>
 </resources>

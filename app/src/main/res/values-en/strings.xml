@@ -794,4 +794,6 @@
     <string name="feature_reverserun_desc">Longest falling number run</string>
     <string name="feature_homecluster_title">Home Cluster</string>
     <string name="feature_homecluster_desc">Home tiles touching each other</string>
+    <string name="feature_distancebudget_title">Distance Budget</string>
+    <string name="feature_distancebudget_desc">Total distance against a move budget</string>
 </resources>
