@@ -790,4 +790,6 @@
     <string name="feature_tilepairbonus_desc">Correct neighboring tile pairs</string>
     <string name="feature_sequentialrun_title">Sequential Run</string>
     <string name="feature_sequentialrun_desc">Longest rising number run</string>
+    <string name="feature_reverserun_title">Reverse Run</string>
+    <string name="feature_reverserun_desc">Longest falling number run</string>
 </resources>

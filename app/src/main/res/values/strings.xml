@@ -791,4 +791,6 @@
     <string name="feature_tilepairbonus_desc">Pasangan ubin bersebelahan yang benar</string>
     <string name="feature_sequentialrun_title">Deretan Angka</string>
     <string name="feature_sequentialrun_desc">Deretan angka naik terpanjang</string>
+    <string name="feature_reverserun_title">Deretan Terbalik</string>
+    <string name="feature_reverserun_desc">Deretan angka turun terpanjang</string>
 </resources>
