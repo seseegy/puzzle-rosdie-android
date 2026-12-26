@@ -807,4 +807,6 @@
     <string name="feature_perfectrowbonus_desc">Baris selesai tanpa kesalahan</string>
     <string name="feature_nearsolvealert_title">Peringatan Hampir Selesai</string>
     <string name="feature_nearsolvealert_desc">Tanda saat papan hampir selesai</string>
+    <string name="feature_stuckdetector_title">Detektor Macet</string>
+    <string name="feature_stuckdetector_desc">Tanda saat gerakan berputar</string>
 </resources>

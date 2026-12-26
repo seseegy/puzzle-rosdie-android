@@ -806,4 +806,6 @@
     <string name="feature_perfectrowbonus_desc">Rows finished without a mistake</string>
     <string name="feature_nearsolvealert_title">Near Solve Alert</string>
     <string name="feature_nearsolvealert_desc">Signal when the board is near solved</string>
+    <string name="feature_stuckdetector_title">Stuck Detector</string>
+    <string name="feature_stuckdetector_desc">Signal when moves loop</string>
 </resources>
