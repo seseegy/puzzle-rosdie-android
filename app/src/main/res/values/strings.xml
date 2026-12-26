@@ -773,4 +773,6 @@
     <string name="feature_gestureguide_desc">Arah geser dari gerak jari</string>
     <string name="feature_podiumrank_title">Peringkat Podium</string>
     <string name="feature_podiumrank_desc">Posisi podium dari skor dan rekor</string>
+    <string name="feature_cornerorderplan_title">Urutan Sudut</string>
+    <string name="feature_cornerorderplan_desc">Sudut mana selesai lebih dulu</string>
 </resources>
