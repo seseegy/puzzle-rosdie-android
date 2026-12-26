@@ -775,4 +775,6 @@
     <string name="feature_podiumrank_desc">Posisi podium dari skor dan rekor</string>
     <string name="feature_cornerorderplan_title">Urutan Sudut</string>
     <string name="feature_cornerorderplan_desc">Sudut mana selesai lebih dulu</string>
+    <string name="feature_middlerowplan_title">Baris Tengah</string>
+    <string name="feature_middlerowplan_desc">Kemajuan baris tengah papan</string>
 </resources>

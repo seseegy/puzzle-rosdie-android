@@ -774,4 +774,6 @@
     <string name="feature_podiumrank_desc">Podium place from score and records</string>
     <string name="feature_cornerorderplan_title">Corner Order Plan</string>
     <string name="feature_cornerorderplan_desc">Which corners finish first</string>
+    <string name="feature_middlerowplan_title">Middle Row Plan</string>
+    <string name="feature_middlerowplan_desc">Progress of the middle row</string>
 </resources>
