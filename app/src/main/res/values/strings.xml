@@ -793,4 +793,6 @@
     <string name="feature_sequentialrun_desc">Deretan angka naik terpanjang</string>
     <string name="feature_reverserun_title">Deretan Terbalik</string>
     <string name="feature_reverserun_desc">Deretan angka turun terpanjang</string>
+    <string name="feature_homecluster_title">Kelompok Rumah</string>
+    <string name="feature_homecluster_desc">Ubin rumah yang saling menyentuh</string>
 </resources>
