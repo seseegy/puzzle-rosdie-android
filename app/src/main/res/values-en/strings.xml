@@ -812,4 +812,6 @@
     <string name="feature_progressdelta_desc">Change in correct tiles</string>
     <string name="feature_tilereturnbonus_title">Tile Return Bonus</string>
     <string name="feature_tilereturnbonus_desc">Far tiles that return home</string>
+    <string name="feature_finalmoveplan_title">Final Move Plan</string>
+    <string name="feature_finalmoveplan_desc">The last move to finish</string>
 </resources>
