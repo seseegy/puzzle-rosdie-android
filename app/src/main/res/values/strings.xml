@@ -821,4 +821,6 @@
     <string name="feature_boardsymmetrybonus_desc">Papan yang seimbang kiri kanan</string>
     <string name="feature_tileageplan_title">Umur Ubin</string>
     <string name="feature_tileageplan_desc">Lama ubin menunggu di rumah</string>
+    <string name="feature_victorymargin_title">Selisih Kemenangan</string>
+    <string name="feature_victorymargin_desc">Selisih skor lawan target</string>
 </resources>
