@@ -829,4 +829,6 @@
     <string name="feature_innerringplan_desc">Kemajuan ubin cincin dalam papan</string>
     <string name="feature_blankquadrantplan_title">Kuadran Kosong</string>
     <string name="feature_blankquadrantplan_desc">Kuadran kotak kosong di papan</string>
+    <string name="feature_rowpairbonus_title">Bonus Pasangan Baris</string>
+    <string name="feature_rowpairbonus_desc">Baris selesai yang bersebelahan</string>
 </resources>
