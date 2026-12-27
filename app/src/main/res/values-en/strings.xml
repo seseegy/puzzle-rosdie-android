@@ -868,4 +868,6 @@
     <string name="feature_columnfirstplan_desc">Finish the first column first</string>
     <string name="feature_lasttileplan_title">Last Tile Plan</string>
     <string name="feature_lasttileplan_desc">One tile left to finish</string>
+    <string name="feature_winstreakreward_title">Win Streak Reward</string>
+    <string name="feature_winstreakreward_desc">Reward for a winning streak</string>
 </resources>
