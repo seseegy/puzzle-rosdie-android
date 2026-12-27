@@ -847,4 +847,6 @@
     <string name="feature_boardcoverageplan_desc">Sel papan yang sudah dikunjungi</string>
     <string name="feature_blanktravelplan_title">Perjalanan Kosong</string>
     <string name="feature_blanktravelplan_desc">Efisiensi jalan kotak kosong</string>
+    <string name="feature_seasonpassplan_title">Tiket Musim</string>
+    <string name="feature_seasonpassplan_desc">Tingkat tiket musim dari poin</string>
 </resources>

@@ -846,4 +846,6 @@
     <string name="feature_boardcoverageplan_desc">Board cells already visited</string>
     <string name="feature_blanktravelplan_title">Blank Travel Plan</string>
     <string name="feature_blanktravelplan_desc">Efficiency of the blank path</string>
+    <string name="feature_seasonpassplan_title">Season Pass Plan</string>
+    <string name="feature_seasonpassplan_desc">Season pass tier from points</string>
 </resources>
