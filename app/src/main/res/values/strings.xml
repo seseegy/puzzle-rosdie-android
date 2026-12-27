@@ -823,4 +823,6 @@
     <string name="feature_tileageplan_desc">Lama ubin menunggu di rumah</string>
     <string name="feature_victorymargin_title">Selisih Kemenangan</string>
     <string name="feature_victorymargin_desc">Selisih skor lawan target</string>
+    <string name="feature_edgerunplan_title">Deret Tepi Atas</string>
+    <string name="feature_edgerunplan_desc">Ubin tepi atas yang sudah di rumah</string>
 </resources>

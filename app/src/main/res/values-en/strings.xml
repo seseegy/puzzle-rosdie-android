@@ -822,4 +822,6 @@
     <string name="feature_tileageplan_desc">How long a tile waits at home</string>
     <string name="feature_victorymargin_title">Victory Margin</string>
     <string name="feature_victorymargin_desc">Score margin against the target</string>
+    <string name="feature_edgerunplan_title">Top Edge Run</string>
+    <string name="feature_edgerunplan_desc">Top edge tiles already home</string>
 </resources>
