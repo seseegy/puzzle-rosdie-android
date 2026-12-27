@@ -871,4 +871,6 @@
     <string name="feature_lasttileplan_desc">Satu ubin lagi menuju selesai</string>
     <string name="feature_winstreakreward_title">Hadiah Deret Menang</string>
     <string name="feature_winstreakreward_desc">Hadiah deret menang berurutan</string>
+    <string name="feature_nightmodeschedule_title">Jadwal Mode Malam</string>
+    <string name="feature_nightmodeschedule_desc">Mode malam otomatis dari jam</string>
 </resources>

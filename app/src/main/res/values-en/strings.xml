@@ -870,4 +870,6 @@
     <string name="feature_lasttileplan_desc">One tile left to finish</string>
     <string name="feature_winstreakreward_title">Win Streak Reward</string>
     <string name="feature_winstreakreward_desc">Reward for a winning streak</string>
+    <string name="feature_nightmodeschedule_title">Night Mode Schedule</string>
+    <string name="feature_nightmodeschedule_desc">Automatic night mode by hour</string>
 </resources>
