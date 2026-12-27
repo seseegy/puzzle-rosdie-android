@@ -843,4 +843,6 @@
     <string name="feature_undoefficiencyplan_desc">Nilai urung per seratus gerakan</string>
     <string name="feature_dailyloginplan_title">Hadiah Masuk Harian</string>
     <string name="feature_dailyloginplan_desc">Hadiah masuk tujuh hari berputar</string>
+    <string name="feature_boardcoverageplan_title">Cakupan Papan</string>
+    <string name="feature_boardcoverageplan_desc">Sel papan yang sudah dikunjungi</string>
 </resources>
