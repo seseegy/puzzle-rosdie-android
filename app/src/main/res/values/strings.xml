@@ -827,4 +827,6 @@
     <string name="feature_edgerunplan_desc">Ubin tepi atas yang sudah di rumah</string>
     <string name="feature_innerringplan_title">Cincin Dalam</string>
     <string name="feature_innerringplan_desc">Kemajuan ubin cincin dalam papan</string>
+    <string name="feature_blankquadrantplan_title">Kuadran Kosong</string>
+    <string name="feature_blankquadrantplan_desc">Kuadran kotak kosong di papan</string>
 </resources>

@@ -826,4 +826,6 @@
     <string name="feature_edgerunplan_desc">Top edge tiles already home</string>
     <string name="feature_innerringplan_title">Inner Ring Plan</string>
     <string name="feature_innerringplan_desc">Progress of the inner ring tiles</string>
+    <string name="feature_blankquadrantplan_title">Blank Quadrant Plan</string>
+    <string name="feature_blankquadrantplan_desc">Quadrant of the blank cell</string>
 </resources>
