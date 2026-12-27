@@ -850,4 +850,6 @@
     <string name="feature_seasonpassplan_desc">Season pass tier from points</string>
     <string name="feature_badgecollectorplan_title">Badge Collector Plan</string>
     <string name="feature_badgecollectorplan_desc">Player badge collection progress</string>
+    <string name="feature_friendchallengeplan_title">Friend Challenge Plan</string>
+    <string name="feature_friendchallengeplan_desc">Result against a friend score</string>
 </resources>

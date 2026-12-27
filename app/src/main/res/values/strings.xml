@@ -851,4 +851,6 @@
     <string name="feature_seasonpassplan_desc">Tingkat tiket musim dari poin</string>
     <string name="feature_badgecollectorplan_title">Kolektor Lencana</string>
     <string name="feature_badgecollectorplan_desc">Kemajuan koleksi lencana pemain</string>
+    <string name="feature_friendchallengeplan_title">Tantangan Teman</string>
+    <string name="feature_friendchallengeplan_desc">Hasil lawan skor teman</string>
 </resources>
