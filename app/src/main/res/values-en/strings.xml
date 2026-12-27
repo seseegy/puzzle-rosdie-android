@@ -862,4 +862,6 @@
     <string name="feature_flawlessrowplan_desc">Finished rows without a mistake</string>
     <string name="feature_spiralorderplan_title">Spiral Order Plan</string>
     <string name="feature_spiralorderplan_desc">Progress in spiral board order</string>
+    <string name="feature_snakeorderplan_title">Snake Order Plan</string>
+    <string name="feature_snakeorderplan_desc">Progress in snake board order</string>
 </resources>

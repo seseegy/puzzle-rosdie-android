@@ -863,4 +863,6 @@
     <string name="feature_flawlessrowplan_desc">Baris selesai tanpa kesalahan</string>
     <string name="feature_spiralorderplan_title">Urutan Spiral</string>
     <string name="feature_spiralorderplan_desc">Kemajuan urutan spiral papan</string>
+    <string name="feature_snakeorderplan_title">Urutan Ular</string>
+    <string name="feature_snakeorderplan_desc">Kemajuan urutan ular papan</string>
 </resources>
