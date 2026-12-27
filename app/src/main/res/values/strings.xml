@@ -859,4 +859,6 @@
     <string name="feature_solverhintrank_desc">Mutu petunjuk solver dalam bintang</string>
     <string name="feature_perfectsolveplan_title">Selesai Sempurna</string>
     <string name="feature_perfectsolveplan_desc">Selesai tanpa urung dan petunjuk</string>
+    <string name="feature_flawlessrowplan_title">Baris Tanpa Salah</string>
+    <string name="feature_flawlessrowplan_desc">Baris selesai tanpa kesalahan</string>
 </resources>

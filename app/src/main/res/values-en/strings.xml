@@ -858,4 +858,6 @@
     <string name="feature_solverhintrank_desc">Solver hint quality in stars</string>
     <string name="feature_perfectsolveplan_title">Perfect Solve Plan</string>
     <string name="feature_perfectsolveplan_desc">Solve with no undo and no hint</string>
+    <string name="feature_flawlessrowplan_title">Flawless Row Plan</string>
+    <string name="feature_flawlessrowplan_desc">Finished rows without a mistake</string>
 </resources>
