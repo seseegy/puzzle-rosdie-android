@@ -857,4 +857,6 @@
     <string name="feature_replaybookmarkplan_desc">Penanda momen penting putar ulang</string>
     <string name="feature_solverhintrank_title">Peringkat Petunjuk Solver</string>
     <string name="feature_solverhintrank_desc">Mutu petunjuk solver dalam bintang</string>
+    <string name="feature_perfectsolveplan_title">Selesai Sempurna</string>
+    <string name="feature_perfectsolveplan_desc">Selesai tanpa urung dan petunjuk</string>
 </resources>

@@ -856,4 +856,6 @@
     <string name="feature_replaybookmarkplan_desc">Bookmarks for key replay moments</string>
     <string name="feature_solverhintrank_title">Solver Hint Rank</string>
     <string name="feature_solverhintrank_desc">Solver hint quality in stars</string>
+    <string name="feature_perfectsolveplan_title">Perfect Solve Plan</string>
+    <string name="feature_perfectsolveplan_desc">Solve with no undo and no hint</string>
 </resources>
