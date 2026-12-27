@@ -860,4 +860,6 @@
     <string name="feature_perfectsolveplan_desc">Solve with no undo and no hint</string>
     <string name="feature_flawlessrowplan_title">Flawless Row Plan</string>
     <string name="feature_flawlessrowplan_desc">Finished rows without a mistake</string>
+    <string name="feature_spiralorderplan_title">Spiral Order Plan</string>
+    <string name="feature_spiralorderplan_desc">Progress in spiral board order</string>
 </resources>

@@ -861,4 +861,6 @@
     <string name="feature_perfectsolveplan_desc">Selesai tanpa urung dan petunjuk</string>
     <string name="feature_flawlessrowplan_title">Baris Tanpa Salah</string>
     <string name="feature_flawlessrowplan_desc">Baris selesai tanpa kesalahan</string>
+    <string name="feature_spiralorderplan_title">Urutan Spiral</string>
+    <string name="feature_spiralorderplan_desc">Kemajuan urutan spiral papan</string>
 </resources>
