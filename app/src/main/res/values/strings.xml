@@ -841,4 +841,6 @@
     <string name="feature_hintefficiencyplan_desc">Nilai petunjuk per seratus gerakan</string>
     <string name="feature_undoefficiencyplan_title">Efisiensi Urung</string>
     <string name="feature_undoefficiencyplan_desc">Nilai urung per seratus gerakan</string>
+    <string name="feature_dailyloginplan_title">Hadiah Masuk Harian</string>
+    <string name="feature_dailyloginplan_desc">Hadiah masuk tujuh hari berputar</string>
 </resources>

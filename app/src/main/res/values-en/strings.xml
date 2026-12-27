@@ -840,4 +840,6 @@
     <string name="feature_hintefficiencyplan_desc">Hint grade per hundred moves</string>
     <string name="feature_undoefficiencyplan_title">Undo Efficiency Plan</string>
     <string name="feature_undoefficiencyplan_desc">Undo grade per hundred moves</string>
+    <string name="feature_dailyloginplan_title">Daily Login Plan</string>
+    <string name="feature_dailyloginplan_desc">Seven day rotating login rewards</string>
 </resources>
