@@ -834,4 +834,6 @@
     <string name="feature_columnpairbonus_desc">Finished columns next to each other</string>
     <string name="feature_speedrunsplit_title">Speedrun Split Plan</string>
     <string name="feature_speedrunsplit_desc">Split delta against the best record</string>
+    <string name="feature_cleanstreakplan_title">Clean Move Streak</string>
+    <string name="feature_cleanstreakplan_desc">Moves in a row without a mistake</string>
 </resources>
