@@ -855,4 +855,6 @@
     <string name="feature_friendchallengeplan_desc">Hasil lawan skor teman</string>
     <string name="feature_replaybookmarkplan_title">Penanda Putar Ulang</string>
     <string name="feature_replaybookmarkplan_desc">Penanda momen penting putar ulang</string>
+    <string name="feature_solverhintrank_title">Peringkat Petunjuk Solver</string>
+    <string name="feature_solverhintrank_desc">Mutu petunjuk solver dalam bintang</string>
 </resources>

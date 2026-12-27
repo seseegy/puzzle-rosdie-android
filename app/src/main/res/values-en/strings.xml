@@ -854,4 +854,6 @@
     <string name="feature_friendchallengeplan_desc">Result against a friend score</string>
     <string name="feature_replaybookmarkplan_title">Replay Bookmark Plan</string>
     <string name="feature_replaybookmarkplan_desc">Bookmarks for key replay moments</string>
+    <string name="feature_solverhintrank_title">Solver Hint Rank</string>
+    <string name="feature_solverhintrank_desc">Solver hint quality in stars</string>
 </resources>
