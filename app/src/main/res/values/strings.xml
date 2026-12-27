@@ -849,4 +849,6 @@
     <string name="feature_blanktravelplan_desc">Efisiensi jalan kotak kosong</string>
     <string name="feature_seasonpassplan_title">Tiket Musim</string>
     <string name="feature_seasonpassplan_desc">Tingkat tiket musim dari poin</string>
+    <string name="feature_badgecollectorplan_title">Kolektor Lencana</string>
+    <string name="feature_badgecollectorplan_desc">Kemajuan koleksi lencana pemain</string>
 </resources>

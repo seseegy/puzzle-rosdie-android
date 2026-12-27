@@ -848,4 +848,6 @@
     <string name="feature_blanktravelplan_desc">Efficiency of the blank path</string>
     <string name="feature_seasonpassplan_title">Season Pass Plan</string>
     <string name="feature_seasonpassplan_desc">Season pass tier from points</string>
+    <string name="feature_badgecollectorplan_title">Badge Collector Plan</string>
+    <string name="feature_badgecollectorplan_desc">Player badge collection progress</string>
 </resources>
