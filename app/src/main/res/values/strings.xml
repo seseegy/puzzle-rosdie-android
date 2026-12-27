@@ -865,4 +865,6 @@
     <string name="feature_spiralorderplan_desc">Kemajuan urutan spiral papan</string>
     <string name="feature_snakeorderplan_title">Urutan Ular</string>
     <string name="feature_snakeorderplan_desc">Kemajuan urutan ular papan</string>
+    <string name="feature_columnfirstplan_title">Kolom Dulu</string>
+    <string name="feature_columnfirstplan_desc">Selesai kolom pertama lebih dulu</string>
 </resources>

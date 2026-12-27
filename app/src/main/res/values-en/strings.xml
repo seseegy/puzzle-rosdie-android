@@ -864,4 +864,6 @@
     <string name="feature_spiralorderplan_desc">Progress in spiral board order</string>
     <string name="feature_snakeorderplan_title">Snake Order Plan</string>
     <string name="feature_snakeorderplan_desc">Progress in snake board order</string>
+    <string name="feature_columnfirstplan_title">Column First Plan</string>
+    <string name="feature_columnfirstplan_desc">Finish the first column first</string>
 </resources>
