@@ -838,4 +838,6 @@
     <string name="feature_cleanstreakplan_desc">Moves in a row without a mistake</string>
     <string name="feature_hintefficiencyplan_title">Hint Efficiency Plan</string>
     <string name="feature_hintefficiencyplan_desc">Hint grade per hundred moves</string>
+    <string name="feature_undoefficiencyplan_title">Undo Efficiency Plan</string>
+    <string name="feature_undoefficiencyplan_desc">Undo grade per hundred moves</string>
 </resources>

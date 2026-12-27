@@ -839,4 +839,6 @@
     <string name="feature_cleanstreakplan_desc">Gerakan tanpa salah berurutan</string>
     <string name="feature_hintefficiencyplan_title">Efisiensi Petunjuk</string>
     <string name="feature_hintefficiencyplan_desc">Nilai petunjuk per seratus gerakan</string>
+    <string name="feature_undoefficiencyplan_title">Efisiensi Urung</string>
+    <string name="feature_undoefficiencyplan_desc">Nilai urung per seratus gerakan</string>
 </resources>
