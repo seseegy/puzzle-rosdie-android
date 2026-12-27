@@ -845,4 +845,6 @@
     <string name="feature_dailyloginplan_desc">Hadiah masuk tujuh hari berputar</string>
     <string name="feature_boardcoverageplan_title">Cakupan Papan</string>
     <string name="feature_boardcoverageplan_desc">Sel papan yang sudah dikunjungi</string>
+    <string name="feature_blanktravelplan_title">Perjalanan Kosong</string>
+    <string name="feature_blanktravelplan_desc">Efisiensi jalan kotak kosong</string>
 </resources>
