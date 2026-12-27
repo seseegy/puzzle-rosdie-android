@@ -867,4 +867,6 @@
     <string name="feature_snakeorderplan_desc">Kemajuan urutan ular papan</string>
     <string name="feature_columnfirstplan_title">Kolom Dulu</string>
     <string name="feature_columnfirstplan_desc">Selesai kolom pertama lebih dulu</string>
+    <string name="feature_lasttileplan_title">Ubin Terakhir</string>
+    <string name="feature_lasttileplan_desc">Satu ubin lagi menuju selesai</string>
 </resources>
