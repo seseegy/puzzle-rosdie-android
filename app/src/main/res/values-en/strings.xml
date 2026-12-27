@@ -830,4 +830,6 @@
     <string name="feature_blankquadrantplan_desc">Quadrant of the blank cell</string>
     <string name="feature_rowpairbonus_title">Row Pair Bonus</string>
     <string name="feature_rowpairbonus_desc">Finished rows next to each other</string>
+    <string name="feature_columnpairbonus_title">Column Pair Bonus</string>
+    <string name="feature_columnpairbonus_desc">Finished columns next to each other</string>
 </resources>

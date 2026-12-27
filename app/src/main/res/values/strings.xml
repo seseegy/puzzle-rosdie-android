@@ -831,4 +831,6 @@
     <string name="feature_blankquadrantplan_desc">Kuadran kotak kosong di papan</string>
     <string name="feature_rowpairbonus_title">Bonus Pasangan Baris</string>
     <string name="feature_rowpairbonus_desc">Baris selesai yang bersebelahan</string>
+    <string name="feature_columnpairbonus_title">Bonus Pasangan Kolom</string>
+    <string name="feature_columnpairbonus_desc">Kolom selesai yang bersebelahan</string>
 </resources>
