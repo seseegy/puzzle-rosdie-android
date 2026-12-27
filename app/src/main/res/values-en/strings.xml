@@ -852,4 +852,6 @@
     <string name="feature_badgecollectorplan_desc">Player badge collection progress</string>
     <string name="feature_friendchallengeplan_title">Friend Challenge Plan</string>
     <string name="feature_friendchallengeplan_desc">Result against a friend score</string>
+    <string name="feature_replaybookmarkplan_title">Replay Bookmark Plan</string>
+    <string name="feature_replaybookmarkplan_desc">Bookmarks for key replay moments</string>
 </resources>

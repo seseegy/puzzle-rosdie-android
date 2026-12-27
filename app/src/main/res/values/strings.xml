@@ -853,4 +853,6 @@
     <string name="feature_badgecollectorplan_desc">Kemajuan koleksi lencana pemain</string>
     <string name="feature_friendchallengeplan_title">Tantangan Teman</string>
     <string name="feature_friendchallengeplan_desc">Hasil lawan skor teman</string>
+    <string name="feature_replaybookmarkplan_title">Penanda Putar Ulang</string>
+    <string name="feature_replaybookmarkplan_desc">Penanda momen penting putar ulang</string>
 </resources>
