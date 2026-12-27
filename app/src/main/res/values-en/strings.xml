@@ -836,4 +836,6 @@
     <string name="feature_speedrunsplit_desc">Split delta against the best record</string>
     <string name="feature_cleanstreakplan_title">Clean Move Streak</string>
     <string name="feature_cleanstreakplan_desc">Moves in a row without a mistake</string>
+    <string name="feature_hintefficiencyplan_title">Hint Efficiency Plan</string>
+    <string name="feature_hintefficiencyplan_desc">Hint grade per hundred moves</string>
 </resources>

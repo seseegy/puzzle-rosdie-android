@@ -837,4 +837,6 @@
     <string name="feature_speedrunsplit_desc">Selisih split lawan rekor terbaik</string>
     <string name="feature_cleanstreakplan_title">Deret Gerakan Bersih</string>
     <string name="feature_cleanstreakplan_desc">Gerakan tanpa salah berurutan</string>
+    <string name="feature_hintefficiencyplan_title">Efisiensi Petunjuk</string>
+    <string name="feature_hintefficiencyplan_desc">Nilai petunjuk per seratus gerakan</string>
 </resources>
