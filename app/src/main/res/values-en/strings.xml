@@ -904,4 +904,6 @@
     <string name="feature_cornerpairplan_desc">Corner pairs already home</string>
     <string name="feature_solvebudgetplan_title">Solve Budget Plan</string>
     <string name="feature_solvebudgetplan_desc">Move budget from board size</string>
+    <string name="feature_timebudgetplan_title">Time Budget Plan</string>
+    <string name="feature_timebudgetplan_desc">Time budget from board size</string>
 </resources>

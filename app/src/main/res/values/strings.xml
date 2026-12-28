@@ -905,4 +905,6 @@
     <string name="feature_cornerpairplan_desc">Pasangan sudut yang sudah di rumah</string>
     <string name="feature_solvebudgetplan_title">Anggaran Langkah</string>
     <string name="feature_solvebudgetplan_desc">Batas langkah dari ukuran papan</string>
+    <string name="feature_timebudgetplan_title">Anggaran Waktu</string>
+    <string name="feature_timebudgetplan_desc">Batas waktu dari ukuran papan</string>
 </resources>
