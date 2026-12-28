@@ -888,4 +888,6 @@
     <string name="feature_xpatternplan_desc">Both diagonals already home</string>
     <string name="feature_checkerpatternscore_title">Checker Pattern Score</string>
     <string name="feature_checkerpatternscore_desc">Home tiles on checker squares</string>
+    <string name="feature_blankmanhattanplan_title">Blank Manhattan Plan</string>
+    <string name="feature_blankmanhattanplan_desc">Blank distance to its home corner</string>
 </resources>

@@ -889,4 +889,6 @@
     <string name="feature_xpatternplan_desc">Kedua diagonal yang sudah di rumah</string>
     <string name="feature_checkerpatternscore_title">Skor Pola Catur</string>
     <string name="feature_checkerpatternscore_desc">Ubin rumah pada kotak pola catur</string>
+    <string name="feature_blankmanhattanplan_title">Jarak Kosong</string>
+    <string name="feature_blankmanhattanplan_desc">Jarak kotak kosong ke sudut rumah</string>
 </resources>
