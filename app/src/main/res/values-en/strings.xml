@@ -886,4 +886,6 @@
     <string name="feature_crossprogressplan_desc">Middle row and column already home</string>
     <string name="feature_xpatternplan_title">X Pattern Plan</string>
     <string name="feature_xpatternplan_desc">Both diagonals already home</string>
+    <string name="feature_checkerpatternscore_title">Checker Pattern Score</string>
+    <string name="feature_checkerpatternscore_desc">Home tiles on checker squares</string>
 </resources>

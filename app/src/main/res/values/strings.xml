@@ -887,4 +887,6 @@
     <string name="feature_crossprogressplan_desc">Baris dan kolom tengah yang sudah di rumah</string>
     <string name="feature_xpatternplan_title">Pola X</string>
     <string name="feature_xpatternplan_desc">Kedua diagonal yang sudah di rumah</string>
+    <string name="feature_checkerpatternscore_title">Skor Pola Catur</string>
+    <string name="feature_checkerpatternscore_desc">Ubin rumah pada kotak pola catur</string>
 </resources>
