@@ -876,4 +876,6 @@
     <string name="feature_bottomedgerun_desc">Bottom row tiles already home</string>
     <string name="feature_leftedgerun_title">Left Edge Run</string>
     <string name="feature_leftedgerun_desc">Left column tiles already home</string>
+    <string name="feature_rightedgerun_title">Right Edge Run</string>
+    <string name="feature_rightedgerun_desc">Right column tiles already home</string>
 </resources>

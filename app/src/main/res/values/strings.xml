@@ -877,4 +877,6 @@
     <string name="feature_bottomedgerun_desc">Ubin baris bawah yang sudah di rumah</string>
     <string name="feature_leftedgerun_title">Deret Tepi Kiri</string>
     <string name="feature_leftedgerun_desc">Ubin kolom kiri yang sudah di rumah</string>
+    <string name="feature_rightedgerun_title">Deret Tepi Kanan</string>
+    <string name="feature_rightedgerun_desc">Ubin kolom kanan yang sudah di rumah</string>
 </resources>
