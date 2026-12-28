@@ -897,4 +897,6 @@
     <string name="feature_ascendingpairsplan_desc">Pasangan ubin bersebelahan yang naik</string>
     <string name="feature_roworderscore_title">Skor Urutan Baris</string>
     <string name="feature_roworderscore_desc">Baris dengan urutan ubin yang benar</string>
+    <string name="feature_columnorderscore_title">Skor Urutan Kolom</string>
+    <string name="feature_columnorderscore_desc">Kolom dengan urutan ubin yang benar</string>
 </resources>

@@ -896,4 +896,6 @@
     <string name="feature_ascendingpairsplan_desc">Adjacent tile pairs in rising order</string>
     <string name="feature_roworderscore_title">Row Order Score</string>
     <string name="feature_roworderscore_desc">Rows with tiles in correct order</string>
+    <string name="feature_columnorderscore_title">Column Order Score</string>
+    <string name="feature_columnorderscore_desc">Columns with tiles in correct order</string>
 </resources>
