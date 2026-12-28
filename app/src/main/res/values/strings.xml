@@ -893,4 +893,6 @@
     <string name="feature_blankmanhattanplan_desc">Jarak kotak kosong ke sudut rumah</string>
     <string name="feature_homerunlength_title">Deret Rumah Terpanjang</string>
     <string name="feature_homerunlength_desc">Deret ubin rumah berurutan terpanjang</string>
+    <string name="feature_ascendingpairsplan_title">Pasangan Naik</string>
+    <string name="feature_ascendingpairsplan_desc">Pasangan ubin bersebelahan yang naik</string>
 </resources>

@@ -892,4 +892,6 @@
     <string name="feature_blankmanhattanplan_desc">Blank distance to its home corner</string>
     <string name="feature_homerunlength_title">Home Run Length</string>
     <string name="feature_homerunlength_desc">Longest run of home tiles in order</string>
+    <string name="feature_ascendingpairsplan_title">Ascending Pairs Plan</string>
+    <string name="feature_ascendingpairsplan_desc">Adjacent tile pairs in rising order</string>
 </resources>
