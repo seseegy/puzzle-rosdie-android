@@ -872,4 +872,6 @@
     <string name="feature_winstreakreward_desc">Reward for a winning streak</string>
     <string name="feature_nightmodeschedule_title">Night Mode Schedule</string>
     <string name="feature_nightmodeschedule_desc">Automatic night mode by hour</string>
+    <string name="feature_bottomedgerun_title">Bottom Edge Run</string>
+    <string name="feature_bottomedgerun_desc">Bottom row tiles already home</string>
 </resources>
