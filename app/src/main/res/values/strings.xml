@@ -917,4 +917,6 @@
     <string name="feature_fastfinishbonus_desc">Bonus dari waktu selesai yang cepat</string>
     <string name="feature_movemilestoneplan_title">Tonggak Langkah</string>
     <string name="feature_movemilestoneplan_desc">Tonggak jumlah langkah berikutnya</string>
+    <string name="feature_gemrewardplan_title">Hadiah Permata</string>
+    <string name="feature_gemrewardplan_desc">Permata dari bintang dan deret menang</string>
 </resources>

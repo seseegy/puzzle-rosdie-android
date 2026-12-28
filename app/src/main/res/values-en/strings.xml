@@ -916,4 +916,6 @@
     <string name="feature_fastfinishbonus_desc">Bonus from a fast finish time</string>
     <string name="feature_movemilestoneplan_title">Move Milestone Plan</string>
     <string name="feature_movemilestoneplan_desc">Next move count milestone</string>
+    <string name="feature_gemrewardplan_title">Gem Reward Plan</string>
+    <string name="feature_gemrewardplan_desc">Gems from stars and win streak</string>
 </resources>
