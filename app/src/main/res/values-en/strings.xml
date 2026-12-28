@@ -906,4 +906,6 @@
     <string name="feature_solvebudgetplan_desc">Move budget from board size</string>
     <string name="feature_timebudgetplan_title">Time Budget Plan</string>
     <string name="feature_timebudgetplan_desc">Time budget from board size</string>
+    <string name="feature_dailystreakbonus_title">Daily Streak Bonus</string>
+    <string name="feature_dailystreakbonus_desc">Bonus points from the daily play streak</string>
 </resources>

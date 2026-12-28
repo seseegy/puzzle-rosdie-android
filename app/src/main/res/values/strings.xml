@@ -907,4 +907,6 @@
     <string name="feature_solvebudgetplan_desc">Batas langkah dari ukuran papan</string>
     <string name="feature_timebudgetplan_title">Anggaran Waktu</string>
     <string name="feature_timebudgetplan_desc">Batas waktu dari ukuran papan</string>
+    <string name="feature_dailystreakbonus_title">Bonus Deret Harian</string>
+    <string name="feature_dailystreakbonus_desc">Bonus poin dari deret hari bermain</string>
 </resources>
