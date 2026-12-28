@@ -911,4 +911,6 @@
     <string name="feature_dailystreakbonus_desc">Bonus poin dari deret hari bermain</string>
     <string name="feature_noundobonus_title">Bonus Tanpa Urung</string>
     <string name="feature_noundobonus_desc">Bonus selesai tanpa urung langkah</string>
+    <string name="feature_nohintbonus_title">Bonus Tanpa Petunjuk</string>
+    <string name="feature_nohintbonus_desc">Bonus selesai tanpa petunjuk</string>
 </resources>
