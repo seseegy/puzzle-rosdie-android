@@ -875,4 +875,6 @@
     <string name="feature_nightmodeschedule_desc">Mode malam otomatis dari jam</string>
     <string name="feature_bottomedgerun_title">Deret Tepi Bawah</string>
     <string name="feature_bottomedgerun_desc">Ubin baris bawah yang sudah di rumah</string>
+    <string name="feature_leftedgerun_title">Deret Tepi Kiri</string>
+    <string name="feature_leftedgerun_desc">Ubin kolom kiri yang sudah di rumah</string>
 </resources>
