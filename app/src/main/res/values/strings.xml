@@ -901,4 +901,6 @@
     <string name="feature_columnorderscore_desc">Kolom dengan urutan ubin yang benar</string>
     <string name="feature_blockbonusplan_title">Bonus Blok</string>
     <string name="feature_blockbonusplan_desc">Blok dua kali dua yang sudah di rumah</string>
+    <string name="feature_cornerpairplan_title">Bonus Pasangan Sudut</string>
+    <string name="feature_cornerpairplan_desc">Pasangan sudut yang sudah di rumah</string>
 </resources>

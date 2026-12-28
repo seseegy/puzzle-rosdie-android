@@ -900,4 +900,6 @@
     <string name="feature_columnorderscore_desc">Columns with tiles in correct order</string>
     <string name="feature_blockbonusplan_title">Block Bonus Plan</string>
     <string name="feature_blockbonusplan_desc">Two by two blocks already home</string>
+    <string name="feature_cornerpairplan_title">Corner Pair Plan</string>
+    <string name="feature_cornerpairplan_desc">Corner pairs already home</string>
 </resources>
