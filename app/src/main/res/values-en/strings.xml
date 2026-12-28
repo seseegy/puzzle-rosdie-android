@@ -894,4 +894,6 @@
     <string name="feature_homerunlength_desc">Longest run of home tiles in order</string>
     <string name="feature_ascendingpairsplan_title">Ascending Pairs Plan</string>
     <string name="feature_ascendingpairsplan_desc">Adjacent tile pairs in rising order</string>
+    <string name="feature_roworderscore_title">Row Order Score</string>
+    <string name="feature_roworderscore_desc">Rows with tiles in correct order</string>
 </resources>

@@ -895,4 +895,6 @@
     <string name="feature_homerunlength_desc">Deret ubin rumah berurutan terpanjang</string>
     <string name="feature_ascendingpairsplan_title">Pasangan Naik</string>
     <string name="feature_ascendingpairsplan_desc">Pasangan ubin bersebelahan yang naik</string>
+    <string name="feature_roworderscore_title">Skor Urutan Baris</string>
+    <string name="feature_roworderscore_desc">Baris dengan urutan ubin yang benar</string>
 </resources>
