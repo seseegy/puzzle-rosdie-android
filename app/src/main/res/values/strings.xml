@@ -879,4 +879,6 @@
     <string name="feature_leftedgerun_desc">Ubin kolom kiri yang sudah di rumah</string>
     <string name="feature_rightedgerun_title">Deret Tepi Kanan</string>
     <string name="feature_rightedgerun_desc">Ubin kolom kanan yang sudah di rumah</string>
+    <string name="feature_maindiagonalplan_title">Diagonal Utama</string>
+    <string name="feature_maindiagonalplan_desc">Ubin diagonal utama yang sudah di rumah</string>
 </resources>
