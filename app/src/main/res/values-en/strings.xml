@@ -882,4 +882,6 @@
     <string name="feature_maindiagonalplan_desc">Main diagonal tiles already home</string>
     <string name="feature_antidiagonalplan_title">Anti Diagonal Plan</string>
     <string name="feature_antidiagonalplan_desc">Anti diagonal tiles already home</string>
+    <string name="feature_crossprogressplan_title">Cross Progress Plan</string>
+    <string name="feature_crossprogressplan_desc">Middle row and column already home</string>
 </resources>
