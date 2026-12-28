@@ -890,4 +890,6 @@
     <string name="feature_checkerpatternscore_desc">Home tiles on checker squares</string>
     <string name="feature_blankmanhattanplan_title">Blank Manhattan Plan</string>
     <string name="feature_blankmanhattanplan_desc">Blank distance to its home corner</string>
+    <string name="feature_homerunlength_title">Home Run Length</string>
+    <string name="feature_homerunlength_desc">Longest run of home tiles in order</string>
 </resources>
