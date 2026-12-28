@@ -919,4 +919,6 @@
     <string name="feature_movemilestoneplan_desc">Tonggak jumlah langkah berikutnya</string>
     <string name="feature_gemrewardplan_title">Hadiah Permata</string>
     <string name="feature_gemrewardplan_desc">Permata dari bintang dan deret menang</string>
+    <string name="feature_coinrewardplan_title">Hadiah Koin</string>
+    <string name="feature_coinrewardplan_desc">Koin dari poin dan langkah hemat</string>
 </resources>

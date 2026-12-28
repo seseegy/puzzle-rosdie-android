@@ -918,4 +918,6 @@
     <string name="feature_movemilestoneplan_desc">Next move count milestone</string>
     <string name="feature_gemrewardplan_title">Gem Reward Plan</string>
     <string name="feature_gemrewardplan_desc">Gems from stars and win streak</string>
+    <string name="feature_coinrewardplan_title">Coin Reward Plan</string>
+    <string name="feature_coinrewardplan_desc">Coins from score and saved moves</string>
 </resources>
