@@ -880,4 +880,6 @@
     <string name="feature_rightedgerun_desc">Right column tiles already home</string>
     <string name="feature_maindiagonalplan_title">Main Diagonal Plan</string>
     <string name="feature_maindiagonalplan_desc">Main diagonal tiles already home</string>
+    <string name="feature_antidiagonalplan_title">Anti Diagonal Plan</string>
+    <string name="feature_antidiagonalplan_desc">Anti diagonal tiles already home</string>
 </resources>

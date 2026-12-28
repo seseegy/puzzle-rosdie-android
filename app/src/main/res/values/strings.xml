@@ -881,4 +881,6 @@
     <string name="feature_rightedgerun_desc">Ubin kolom kanan yang sudah di rumah</string>
     <string name="feature_maindiagonalplan_title">Diagonal Utama</string>
     <string name="feature_maindiagonalplan_desc">Ubin diagonal utama yang sudah di rumah</string>
+    <string name="feature_antidiagonalplan_title">Diagonal Balik</string>
+    <string name="feature_antidiagonalplan_desc">Ubin diagonal balik yang sudah di rumah</string>
 </resources>
