@@ -898,4 +898,6 @@
     <string name="feature_roworderscore_desc">Rows with tiles in correct order</string>
     <string name="feature_columnorderscore_title">Column Order Score</string>
     <string name="feature_columnorderscore_desc">Columns with tiles in correct order</string>
+    <string name="feature_blockbonusplan_title">Block Bonus Plan</string>
+    <string name="feature_blockbonusplan_desc">Two by two blocks already home</string>
 </resources>

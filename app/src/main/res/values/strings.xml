@@ -899,4 +899,6 @@
     <string name="feature_roworderscore_desc">Baris dengan urutan ubin yang benar</string>
     <string name="feature_columnorderscore_title">Skor Urutan Kolom</string>
     <string name="feature_columnorderscore_desc">Kolom dengan urutan ubin yang benar</string>
+    <string name="feature_blockbonusplan_title">Bonus Blok</string>
+    <string name="feature_blockbonusplan_desc">Blok dua kali dua yang sudah di rumah</string>
 </resources>
