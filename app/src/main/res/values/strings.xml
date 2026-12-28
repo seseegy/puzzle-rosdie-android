@@ -913,4 +913,6 @@
     <string name="feature_noundobonus_desc">Bonus selesai tanpa urung langkah</string>
     <string name="feature_nohintbonus_title">Bonus Tanpa Petunjuk</string>
     <string name="feature_nohintbonus_desc">Bonus selesai tanpa petunjuk</string>
+    <string name="feature_fastfinishbonus_title">Bonus Selesai Cepat</string>
+    <string name="feature_fastfinishbonus_desc">Bonus dari waktu selesai yang cepat</string>
 </resources>

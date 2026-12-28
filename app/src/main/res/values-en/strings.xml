@@ -912,4 +912,6 @@
     <string name="feature_noundobonus_desc">Bonus for finishing with no undos</string>
     <string name="feature_nohintbonus_title">No Hint Bonus</string>
     <string name="feature_nohintbonus_desc">Bonus for finishing with no hints</string>
+    <string name="feature_fastfinishbonus_title">Fast Finish Bonus</string>
+    <string name="feature_fastfinishbonus_desc">Bonus from a fast finish time</string>
 </resources>
