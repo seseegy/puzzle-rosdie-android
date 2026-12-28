@@ -885,4 +885,6 @@
     <string name="feature_antidiagonalplan_desc">Ubin diagonal balik yang sudah di rumah</string>
     <string name="feature_crossprogressplan_title">Kemajuan Silang</string>
     <string name="feature_crossprogressplan_desc">Baris dan kolom tengah yang sudah di rumah</string>
+    <string name="feature_xpatternplan_title">Pola X</string>
+    <string name="feature_xpatternplan_desc">Kedua diagonal yang sudah di rumah</string>
 </resources>
