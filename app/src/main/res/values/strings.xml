@@ -963,4 +963,6 @@
     <string name="feature_morningquestplan_desc">Misi kecil di pagi hari</string>
     <string name="feature_eveningquestplan_title">Misi Malam</string>
     <string name="feature_eveningquestplan_desc">Misi kecil di malam hari</string>
+    <string name="feature_diamondpatternplan_title">Pola Berlian</string>
+    <string name="feature_diamondpatternplan_desc">Ubin pola berlian yang sudah di rumah</string>
 </resources>
