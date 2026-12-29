@@ -953,4 +953,6 @@
     <string name="feature_friendrankplan_desc">Peringkat dari skor dibanding teman</string>
     <string name="feature_seasonrewardplan_title">Hadiah Musim</string>
     <string name="feature_seasonrewardplan_desc">Hadiah dari poin musim</string>
+    <string name="feature_badgeprogressplan_title">Kemajuan Lencana</string>
+    <string name="feature_badgeprogressplan_desc">Kemajuan menuju lencana berikut</string>
 </resources>

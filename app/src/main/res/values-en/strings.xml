@@ -952,4 +952,6 @@
     <string name="feature_friendrankplan_desc">Rank from score against friends</string>
     <string name="feature_seasonrewardplan_title">Season Reward Plan</string>
     <string name="feature_seasonrewardplan_desc">Reward from season points</string>
+    <string name="feature_badgeprogressplan_title">Badge Progress Plan</string>
+    <string name="feature_badgeprogressplan_desc">Progress toward the next badge</string>
 </resources>
