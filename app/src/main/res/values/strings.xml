@@ -931,4 +931,6 @@
     <string name="feature_weeklygoalplan_desc">Target selesai puzzle minggu ini</string>
     <string name="feature_starprogressplan_title">Kemajuan Bintang</string>
     <string name="feature_starprogressplan_desc">Total bintang menuju tonggak berikut</string>
+    <string name="feature_combobonusplan_title">Bonus Kombo</string>
+    <string name="feature_combobonusplan_desc">Bonus dari langkah benar berurutan</string>
 </resources>

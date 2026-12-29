@@ -930,4 +930,6 @@
     <string name="feature_weeklygoalplan_desc">Puzzle finish target for this week</string>
     <string name="feature_starprogressplan_title">Star Progress Plan</string>
     <string name="feature_starprogressplan_desc">Total stars toward the next milestone</string>
+    <string name="feature_combobonusplan_title">Combo Bonus Plan</string>
+    <string name="feature_combobonusplan_desc">Bonus from correct moves in a row</string>
 </resources>
