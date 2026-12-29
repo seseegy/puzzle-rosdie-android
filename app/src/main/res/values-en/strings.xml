@@ -956,4 +956,6 @@
     <string name="feature_badgeprogressplan_desc">Progress toward the next badge</string>
     <string name="feature_energyrefillplan_title">Energy Refill Plan</string>
     <string name="feature_energyrefillplan_desc">Play energy refill time</string>
+    <string name="feature_restbonusplan_title">Rest Bonus Plan</string>
+    <string name="feature_restbonusplan_desc">Bonus for returning after a rest</string>
 </resources>

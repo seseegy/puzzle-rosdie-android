@@ -957,4 +957,6 @@
     <string name="feature_badgeprogressplan_desc">Kemajuan menuju lencana berikut</string>
     <string name="feature_energyrefillplan_title">Isi Energi</string>
     <string name="feature_energyrefillplan_desc">Waktu isi ulang energi bermain</string>
+    <string name="feature_restbonusplan_title">Bonus Istirahat</string>
+    <string name="feature_restbonusplan_desc">Bonus kembali setelah istirahat</string>
 </resources>
