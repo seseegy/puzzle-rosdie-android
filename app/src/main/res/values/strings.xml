@@ -925,4 +925,6 @@
     <string name="feature_queststreakplan_desc">Deret hari misi selesai berurutan</string>
     <string name="feature_levelprogressplan_title">Kemajuan Level</string>
     <string name="feature_levelprogressplan_desc">XP menuju level berikutnya</string>
+    <string name="feature_dailygoalplan_title">Target Harian</string>
+    <string name="feature_dailygoalplan_desc">Target selesai puzzle hari ini</string>
 </resources>
