@@ -966,4 +966,6 @@
     <string name="feature_diamondpatternplan_desc">Diamond pattern tiles already home</string>
     <string name="feature_trianglepatternplan_title">Triangle Pattern Plan</string>
     <string name="feature_trianglepatternplan_desc">Triangle pattern tiles already home</string>
+    <string name="feature_wavepatternplan_title">Wave Pattern Plan</string>
+    <string name="feature_wavepatternplan_desc">Wave pattern tiles already home</string>
 </resources>

@@ -967,4 +967,6 @@
     <string name="feature_diamondpatternplan_desc">Ubin pola berlian yang sudah di rumah</string>
     <string name="feature_trianglepatternplan_title">Pola Segitiga</string>
     <string name="feature_trianglepatternplan_desc">Ubin pola segitiga yang sudah di rumah</string>
+    <string name="feature_wavepatternplan_title">Pola Gelombang</string>
+    <string name="feature_wavepatternplan_desc">Ubin pola gelombang yang sudah di rumah</string>
 </resources>
