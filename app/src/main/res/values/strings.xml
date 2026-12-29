@@ -969,4 +969,6 @@
     <string name="feature_trianglepatternplan_desc">Ubin pola segitiga yang sudah di rumah</string>
     <string name="feature_wavepatternplan_title">Pola Gelombang</string>
     <string name="feature_wavepatternplan_desc">Ubin pola gelombang yang sudah di rumah</string>
+    <string name="feature_outerringplan_title">Cincin Luar</string>
+    <string name="feature_outerringplan_desc">Ubin tepi papan yang sudah di rumah</string>
 </resources>
