@@ -959,4 +959,6 @@
     <string name="feature_energyrefillplan_desc">Waktu isi ulang energi bermain</string>
     <string name="feature_restbonusplan_title">Bonus Istirahat</string>
     <string name="feature_restbonusplan_desc">Bonus kembali setelah istirahat</string>
+    <string name="feature_morningquestplan_title">Misi Pagi</string>
+    <string name="feature_morningquestplan_desc">Misi kecil di pagi hari</string>
 </resources>
