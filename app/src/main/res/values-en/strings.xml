@@ -960,4 +960,6 @@
     <string name="feature_restbonusplan_desc">Bonus for returning after a rest</string>
     <string name="feature_morningquestplan_title">Morning Quest Plan</string>
     <string name="feature_morningquestplan_desc">Small quest in the morning</string>
+    <string name="feature_eveningquestplan_title">Evening Quest Plan</string>
+    <string name="feature_eveningquestplan_desc">Small quest in the evening</string>
 </resources>
