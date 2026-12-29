@@ -946,4 +946,6 @@
     <string name="feature_soundpackplan_desc">Sound packs unlocked by level</string>
     <string name="feature_accessibilityplan_title">Accessibility Plan</string>
     <string name="feature_accessibilityplan_desc">Safe touch and text sizes</string>
+    <string name="feature_backupplan_title">Backup Plan</string>
+    <string name="feature_backupplan_desc">Game data backup schedule</string>
 </resources>

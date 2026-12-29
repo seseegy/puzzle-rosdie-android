@@ -947,4 +947,6 @@
     <string name="feature_soundpackplan_desc">Paket suara yang terbuka dari level</string>
     <string name="feature_accessibilityplan_title">Rencana Akses</string>
     <string name="feature_accessibilityplan_desc">Ukuran sentuh dan teks yang aman</string>
+    <string name="feature_backupplan_title">Rencana Cadangan</string>
+    <string name="feature_backupplan_desc">Jadwal cadangan data permainan</string>
 </resources>
