@@ -926,4 +926,6 @@
     <string name="feature_levelprogressplan_desc">XP toward the next level</string>
     <string name="feature_dailygoalplan_title">Daily Goal Plan</string>
     <string name="feature_dailygoalplan_desc">Puzzle finish target for today</string>
+    <string name="feature_weeklygoalplan_title">Weekly Goal Plan</string>
+    <string name="feature_weeklygoalplan_desc">Puzzle finish target for this week</string>
 </resources>

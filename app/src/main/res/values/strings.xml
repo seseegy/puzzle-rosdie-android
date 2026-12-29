@@ -927,4 +927,6 @@
     <string name="feature_levelprogressplan_desc">XP menuju level berikutnya</string>
     <string name="feature_dailygoalplan_title">Target Harian</string>
     <string name="feature_dailygoalplan_desc">Target selesai puzzle hari ini</string>
+    <string name="feature_weeklygoalplan_title">Target Mingguan</string>
+    <string name="feature_weeklygoalplan_desc">Target selesai puzzle minggu ini</string>
 </resources>
