@@ -943,4 +943,6 @@
     <string name="feature_galleryunlockplan_desc">Gambar galeri yang terbuka dari bintang</string>
     <string name="feature_themepriceplan_title">Harga Tema</string>
     <string name="feature_themepriceplan_desc">Harga koin untuk tema ubin</string>
+    <string name="feature_soundpackplan_title">Paket Suara</string>
+    <string name="feature_soundpackplan_desc">Paket suara yang terbuka dari level</string>
 </resources>

@@ -942,4 +942,6 @@
     <string name="feature_galleryunlockplan_desc">Gallery pictures unlocked by stars</string>
     <string name="feature_themepriceplan_title">Theme Price Plan</string>
     <string name="feature_themepriceplan_desc">Coin price for tile themes</string>
+    <string name="feature_soundpackplan_title">Sound Pack Plan</string>
+    <string name="feature_soundpackplan_desc">Sound packs unlocked by level</string>
 </resources>
