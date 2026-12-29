@@ -936,4 +936,6 @@
     <string name="feature_perfectmoveplan_desc">Moves that place a tile home</string>
     <string name="feature_zenscoreplan_title">Zen Score Plan</string>
     <string name="feature_zenscoreplan_desc">Calm score with no time limit</string>
+    <string name="feature_pictureprogressplan_title">Picture Progress Plan</string>
+    <string name="feature_pictureprogressplan_desc">Part of the picture already whole</string>
 </resources>

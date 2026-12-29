@@ -937,4 +937,6 @@
     <string name="feature_perfectmoveplan_desc">Langkah yang menaruh ubin di rumah</string>
     <string name="feature_zenscoreplan_title">Skor Zen</string>
     <string name="feature_zenscoreplan_desc">Skor tenang tanpa batas waktu</string>
+    <string name="feature_pictureprogressplan_title">Kemajuan Gambar</string>
+    <string name="feature_pictureprogressplan_desc">Bagian gambar yang sudah utuh</string>
 </resources>
