@@ -964,4 +964,6 @@
     <string name="feature_eveningquestplan_desc">Small quest in the evening</string>
     <string name="feature_diamondpatternplan_title">Diamond Pattern Plan</string>
     <string name="feature_diamondpatternplan_desc">Diamond pattern tiles already home</string>
+    <string name="feature_trianglepatternplan_title">Triangle Pattern Plan</string>
+    <string name="feature_trianglepatternplan_desc">Triangle pattern tiles already home</string>
 </resources>
