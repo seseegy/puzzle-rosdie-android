@@ -923,4 +923,6 @@
     <string name="feature_coinrewardplan_desc">Koin dari poin dan langkah hemat</string>
     <string name="feature_queststreakplan_title">Deret Misi</string>
     <string name="feature_queststreakplan_desc">Deret hari misi selesai berurutan</string>
+    <string name="feature_levelprogressplan_title">Kemajuan Level</string>
+    <string name="feature_levelprogressplan_desc">XP menuju level berikutnya</string>
 </resources>

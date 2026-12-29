@@ -922,4 +922,6 @@
     <string name="feature_coinrewardplan_desc">Coins from score and saved moves</string>
     <string name="feature_queststreakplan_title">Quest Streak Plan</string>
     <string name="feature_queststreakplan_desc">Streak of days with quests done</string>
+    <string name="feature_levelprogressplan_title">Level Progress Plan</string>
+    <string name="feature_levelprogressplan_desc">XP toward the next level</string>
 </resources>
