@@ -945,4 +945,6 @@
     <string name="feature_themepriceplan_desc">Harga koin untuk tema ubin</string>
     <string name="feature_soundpackplan_title">Paket Suara</string>
     <string name="feature_soundpackplan_desc">Paket suara yang terbuka dari level</string>
+    <string name="feature_accessibilityplan_title">Rencana Akses</string>
+    <string name="feature_accessibilityplan_desc">Ukuran sentuh dan teks yang aman</string>
 </resources>
