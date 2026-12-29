@@ -928,4 +928,6 @@
     <string name="feature_dailygoalplan_desc">Puzzle finish target for today</string>
     <string name="feature_weeklygoalplan_title">Weekly Goal Plan</string>
     <string name="feature_weeklygoalplan_desc">Puzzle finish target for this week</string>
+    <string name="feature_starprogressplan_title">Star Progress Plan</string>
+    <string name="feature_starprogressplan_desc">Total stars toward the next milestone</string>
 </resources>
