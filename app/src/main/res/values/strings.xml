@@ -949,4 +949,6 @@
     <string name="feature_accessibilityplan_desc">Ukuran sentuh dan teks yang aman</string>
     <string name="feature_backupplan_title">Rencana Cadangan</string>
     <string name="feature_backupplan_desc">Jadwal cadangan data permainan</string>
+    <string name="feature_friendrankplan_title">Peringkat Teman</string>
+    <string name="feature_friendrankplan_desc">Peringkat dari skor dibanding teman</string>
 </resources>

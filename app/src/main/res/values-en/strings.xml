@@ -948,4 +948,6 @@
     <string name="feature_accessibilityplan_desc">Safe touch and text sizes</string>
     <string name="feature_backupplan_title">Backup Plan</string>
     <string name="feature_backupplan_desc">Game data backup schedule</string>
+    <string name="feature_friendrankplan_title">Friend Rank Plan</string>
+    <string name="feature_friendrankplan_desc">Rank from score against friends</string>
 </resources>
