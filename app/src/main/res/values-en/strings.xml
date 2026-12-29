@@ -932,4 +932,6 @@
     <string name="feature_starprogressplan_desc">Total stars toward the next milestone</string>
     <string name="feature_combobonusplan_title">Combo Bonus Plan</string>
     <string name="feature_combobonusplan_desc">Bonus from correct moves in a row</string>
+    <string name="feature_perfectmoveplan_title">Perfect Move Plan</string>
+    <string name="feature_perfectmoveplan_desc">Moves that place a tile home</string>
 </resources>
