@@ -954,4 +954,6 @@
     <string name="feature_seasonrewardplan_desc">Reward from season points</string>
     <string name="feature_badgeprogressplan_title">Badge Progress Plan</string>
     <string name="feature_badgeprogressplan_desc">Progress toward the next badge</string>
+    <string name="feature_energyrefillplan_title">Energy Refill Plan</string>
+    <string name="feature_energyrefillplan_desc">Play energy refill time</string>
 </resources>

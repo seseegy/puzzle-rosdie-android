@@ -955,4 +955,6 @@
     <string name="feature_seasonrewardplan_desc">Hadiah dari poin musim</string>
     <string name="feature_badgeprogressplan_title">Kemajuan Lencana</string>
     <string name="feature_badgeprogressplan_desc">Kemajuan menuju lencana berikut</string>
+    <string name="feature_energyrefillplan_title">Isi Energi</string>
+    <string name="feature_energyrefillplan_desc">Waktu isi ulang energi bermain</string>
 </resources>
