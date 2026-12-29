@@ -950,4 +950,6 @@
     <string name="feature_backupplan_desc">Game data backup schedule</string>
     <string name="feature_friendrankplan_title">Friend Rank Plan</string>
     <string name="feature_friendrankplan_desc">Rank from score against friends</string>
+    <string name="feature_seasonrewardplan_title">Season Reward Plan</string>
+    <string name="feature_seasonrewardplan_desc">Reward from season points</string>
 </resources>

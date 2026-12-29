@@ -951,4 +951,6 @@
     <string name="feature_backupplan_desc">Jadwal cadangan data permainan</string>
     <string name="feature_friendrankplan_title">Peringkat Teman</string>
     <string name="feature_friendrankplan_desc">Peringkat dari skor dibanding teman</string>
+    <string name="feature_seasonrewardplan_title">Hadiah Musim</string>
+    <string name="feature_seasonrewardplan_desc">Hadiah dari poin musim</string>
 </resources>
