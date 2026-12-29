@@ -938,4 +938,6 @@
     <string name="feature_zenscoreplan_desc">Calm score with no time limit</string>
     <string name="feature_pictureprogressplan_title">Picture Progress Plan</string>
     <string name="feature_pictureprogressplan_desc">Part of the picture already whole</string>
+    <string name="feature_galleryunlockplan_title">Gallery Unlock Plan</string>
+    <string name="feature_galleryunlockplan_desc">Gallery pictures unlocked by stars</string>
 </resources>

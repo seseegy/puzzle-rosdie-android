@@ -939,4 +939,6 @@
     <string name="feature_zenscoreplan_desc">Skor tenang tanpa batas waktu</string>
     <string name="feature_pictureprogressplan_title">Kemajuan Gambar</string>
     <string name="feature_pictureprogressplan_desc">Bagian gambar yang sudah utuh</string>
+    <string name="feature_galleryunlockplan_title">Buka Galeri</string>
+    <string name="feature_galleryunlockplan_desc">Gambar galeri yang terbuka dari bintang</string>
 </resources>
