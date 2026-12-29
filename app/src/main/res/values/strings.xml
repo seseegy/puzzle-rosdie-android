@@ -941,4 +941,6 @@
     <string name="feature_pictureprogressplan_desc">Bagian gambar yang sudah utuh</string>
     <string name="feature_galleryunlockplan_title">Buka Galeri</string>
     <string name="feature_galleryunlockplan_desc">Gambar galeri yang terbuka dari bintang</string>
+    <string name="feature_themepriceplan_title">Harga Tema</string>
+    <string name="feature_themepriceplan_desc">Harga koin untuk tema ubin</string>
 </resources>
