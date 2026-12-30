@@ -1017,4 +1017,6 @@
     <string name="feature_rowshiftplan_desc">Geser ubin melingkar dalam baris</string>
     <string name="feature_columnshiftplan_title">Geser Kolom</string>
     <string name="feature_columnshiftplan_desc">Geser ubin melingkar dalam kolom</string>
+    <string name="feature_blankloopplan_title">Putaran Kosong</string>
+    <string name="feature_blankloopplan_desc">Sel kosong kembali ke tempat lama</string>
 </resources>

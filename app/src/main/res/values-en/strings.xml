@@ -1016,4 +1016,6 @@
     <string name="feature_rowshiftplan_desc">Shift tiles around inside a row</string>
     <string name="feature_columnshiftplan_title">Column Shift Plan</string>
     <string name="feature_columnshiftplan_desc">Shift tiles around inside a column</string>
+    <string name="feature_blankloopplan_title">Blank Loop Plan</string>
+    <string name="feature_blankloopplan_desc">Blank cell returns to an old place</string>
 </resources>
