@@ -1007,4 +1007,6 @@
     <string name="feature_offlinemodeplan_desc">Fitur yang tetap jalan tanpa jaringan</string>
     <string name="feature_tutorialskipplan_title">Lewati Tutorial</string>
     <string name="feature_tutorialskipplan_desc">Lewati tutorial sesudah cukup langkah</string>
+    <string name="feature_adaptivedifficultyplan_title">Sulit Menyesuaikan</string>
+    <string name="feature_adaptivedifficultyplan_desc">Ukuran papan menyesuaikan hasil main</string>
 </resources>

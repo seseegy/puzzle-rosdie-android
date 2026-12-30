@@ -1006,4 +1006,6 @@
     <string name="feature_offlinemodeplan_desc">Features that still work with no network</string>
     <string name="feature_tutorialskipplan_title">Tutorial Skip Plan</string>
     <string name="feature_tutorialskipplan_desc">Skip the tutorial after enough steps</string>
+    <string name="feature_adaptivedifficultyplan_title">Adaptive Difficulty Plan</string>
+    <string name="feature_adaptivedifficultyplan_desc">Board size adapts to play results</string>
 </resources>
