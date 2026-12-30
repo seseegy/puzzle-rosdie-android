@@ -1015,4 +1015,6 @@
     <string name="feature_tileblockplan_desc">Blok dua kali dua yang sudah di rumah</string>
     <string name="feature_rowshiftplan_title">Geser Baris</string>
     <string name="feature_rowshiftplan_desc">Geser ubin melingkar dalam baris</string>
+    <string name="feature_columnshiftplan_title">Geser Kolom</string>
+    <string name="feature_columnshiftplan_desc">Geser ubin melingkar dalam kolom</string>
 </resources>

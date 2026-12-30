@@ -1014,4 +1014,6 @@
     <string name="feature_tileblockplan_desc">Two by two block already home</string>
     <string name="feature_rowshiftplan_title">Row Shift Plan</string>
     <string name="feature_rowshiftplan_desc">Shift tiles around inside a row</string>
+    <string name="feature_columnshiftplan_title">Column Shift Plan</string>
+    <string name="feature_columnshiftplan_desc">Shift tiles around inside a column</string>
 </resources>
