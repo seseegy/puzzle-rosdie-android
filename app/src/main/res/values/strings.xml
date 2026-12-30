@@ -985,4 +985,6 @@
     <string name="feature_midnightbonusplan_desc">Bonus main dekat tengah malam</string>
     <string name="feature_tiletrailfadeplan_title">Jejak Ubin Memudar</string>
     <string name="feature_tiletrailfadeplan_desc">Jejak ubin memudar tiap langkah</string>
+    <string name="feature_boardzoomplan_title">Perbesar Papan</string>
+    <string name="feature_boardzoomplan_desc">Ukuran papan lebih besar untuk mata</string>
 </resources>

@@ -984,4 +984,6 @@
     <string name="feature_midnightbonusplan_desc">Bonus for play near midnight</string>
     <string name="feature_tiletrailfadeplan_title">Tile Trail Fade Plan</string>
     <string name="feature_tiletrailfadeplan_desc">Tile trail fades each move</string>
+    <string name="feature_boardzoomplan_title">Board Zoom Plan</string>
+    <string name="feature_boardzoomplan_desc">Bigger board size for the eyes</string>
 </resources>
