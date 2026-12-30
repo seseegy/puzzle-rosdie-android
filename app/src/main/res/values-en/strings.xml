@@ -976,4 +976,6 @@
     <string name="feature_yearendrecapplan_desc">One year play summary</string>
     <string name="feature_countdownquestplan_title">Countdown Quest Plan</string>
     <string name="feature_countdownquestplan_desc">Quest before the new year</string>
+    <string name="feature_fireworksrewardplan_title">Fireworks Reward Plan</string>
+    <string name="feature_fireworksrewardplan_desc">Firework bursts from stars</string>
 </resources>

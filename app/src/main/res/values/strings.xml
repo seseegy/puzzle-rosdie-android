@@ -977,4 +977,6 @@
     <string name="feature_yearendrecapplan_desc">Ringkasan main satu tahun</string>
     <string name="feature_countdownquestplan_title">Misi Hitung Mundur</string>
     <string name="feature_countdownquestplan_desc">Misi menjelang tahun baru</string>
+    <string name="feature_fireworksrewardplan_title">Hadiah Kembang Api</string>
+    <string name="feature_fireworksrewardplan_desc">Ledakan kembang api dari bintang</string>
 </resources>
