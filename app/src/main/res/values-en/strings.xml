@@ -980,4 +980,6 @@
     <string name="feature_fireworksrewardplan_desc">Firework bursts from stars</string>
     <string name="feature_resolutiongoalplan_title">Resolution Goal Plan</string>
     <string name="feature_resolutiongoalplan_desc">Puzzle finish target each month</string>
+    <string name="feature_midnightbonusplan_title">Midnight Bonus Plan</string>
+    <string name="feature_midnightbonusplan_desc">Bonus for play near midnight</string>
 </resources>

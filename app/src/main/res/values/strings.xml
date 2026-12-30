@@ -981,4 +981,6 @@
     <string name="feature_fireworksrewardplan_desc">Ledakan kembang api dari bintang</string>
     <string name="feature_resolutiongoalplan_title">Target Resolusi</string>
     <string name="feature_resolutiongoalplan_desc">Target selesai puzzle tiap bulan</string>
+    <string name="feature_midnightbonusplan_title">Bonus Tengah Malam</string>
+    <string name="feature_midnightbonusplan_desc">Bonus main dekat tengah malam</string>
 </resources>
