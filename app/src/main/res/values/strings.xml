@@ -983,4 +983,6 @@
     <string name="feature_resolutiongoalplan_desc">Target selesai puzzle tiap bulan</string>
     <string name="feature_midnightbonusplan_title">Bonus Tengah Malam</string>
     <string name="feature_midnightbonusplan_desc">Bonus main dekat tengah malam</string>
+    <string name="feature_tiletrailfadeplan_title">Jejak Ubin Memudar</string>
+    <string name="feature_tiletrailfadeplan_desc">Jejak ubin memudar tiap langkah</string>
 </resources>

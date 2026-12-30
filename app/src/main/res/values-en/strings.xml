@@ -982,4 +982,6 @@
     <string name="feature_resolutiongoalplan_desc">Puzzle finish target each month</string>
     <string name="feature_midnightbonusplan_title">Midnight Bonus Plan</string>
     <string name="feature_midnightbonusplan_desc">Bonus for play near midnight</string>
+    <string name="feature_tiletrailfadeplan_title">Tile Trail Fade Plan</string>
+    <string name="feature_tiletrailfadeplan_desc">Tile trail fades each move</string>
 </resources>
