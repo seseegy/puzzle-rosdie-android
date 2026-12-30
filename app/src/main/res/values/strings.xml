@@ -993,4 +993,6 @@
     <string name="feature_fontchoiceplan_desc">Pilihan huruf angka ubin</string>
     <string name="feature_boardborderplan_title">Bingkai Papan</string>
     <string name="feature_boardborderplan_desc">Tebal bingkai di tepi papan</string>
+    <string name="feature_tilecornerplan_title">Sudut Ubin</string>
+    <string name="feature_tilecornerplan_desc">Lengkung sudut ubin dari ukuran</string>
 </resources>

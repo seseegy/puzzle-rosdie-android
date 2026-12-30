@@ -992,4 +992,6 @@
     <string name="feature_fontchoiceplan_desc">Tile number font choice</string>
     <string name="feature_boardborderplan_title">Board Border Plan</string>
     <string name="feature_boardborderplan_desc">Border thickness at the board edge</string>
+    <string name="feature_tilecornerplan_title">Tile Corner Plan</string>
+    <string name="feature_tilecornerplan_desc">Tile corner curve from size</string>
 </resources>
