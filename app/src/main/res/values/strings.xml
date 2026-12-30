@@ -1001,4 +1001,6 @@
     <string name="feature_pauseplan_desc">Jeda main dan hitung mundur lanjut</string>
     <string name="feature_autosaveplan_title">Simpan Otomatis</string>
     <string name="feature_autosaveplan_desc">Simpan permainan tiap beberapa langkah</string>
+    <string name="feature_cloudsyncplan_title">Sinkron Awan</string>
+    <string name="feature_cloudsyncplan_desc">Kirim data ke awan saat daring</string>
 </resources>

@@ -1000,4 +1000,6 @@
     <string name="feature_pauseplan_desc">Pause play and resume countdown</string>
     <string name="feature_autosaveplan_title">Auto Save Plan</string>
     <string name="feature_autosaveplan_desc">Save the game every few moves</string>
+    <string name="feature_cloudsyncplan_title">Cloud Sync Plan</string>
+    <string name="feature_cloudsyncplan_desc">Send data to the cloud while online</string>
 </resources>
