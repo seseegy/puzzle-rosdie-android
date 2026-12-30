@@ -997,4 +997,6 @@
     <string name="feature_tilecornerplan_desc">Lengkung sudut ubin dari ukuran</string>
     <string name="feature_retryplan_title">Rencana Coba Lagi</string>
     <string name="feature_retryplan_desc">Jeda dan batas coba lagi sesudah gagal</string>
+    <string name="feature_pauseplan_title">Rencana Jeda</string>
+    <string name="feature_pauseplan_desc">Jeda main dan hitung mundur lanjut</string>
 </resources>

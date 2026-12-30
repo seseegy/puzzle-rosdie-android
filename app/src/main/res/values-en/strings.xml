@@ -996,4 +996,6 @@
     <string name="feature_tilecornerplan_desc">Tile corner curve from size</string>
     <string name="feature_retryplan_title">Retry Plan</string>
     <string name="feature_retryplan_desc">Delay and limit for retry after a fail</string>
+    <string name="feature_pauseplan_title">Pause Plan</string>
+    <string name="feature_pauseplan_desc">Pause play and resume countdown</string>
 </resources>
