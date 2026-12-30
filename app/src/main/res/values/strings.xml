@@ -1003,4 +1003,6 @@
     <string name="feature_autosaveplan_desc">Simpan permainan tiap beberapa langkah</string>
     <string name="feature_cloudsyncplan_title">Sinkron Awan</string>
     <string name="feature_cloudsyncplan_desc">Kirim data ke awan saat daring</string>
+    <string name="feature_offlinemodeplan_title">Mode Luring</string>
+    <string name="feature_offlinemodeplan_desc">Fitur yang tetap jalan tanpa jaringan</string>
 </resources>
