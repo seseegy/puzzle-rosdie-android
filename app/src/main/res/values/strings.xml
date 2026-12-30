@@ -973,4 +973,6 @@
     <string name="feature_outerringplan_desc">Ubin tepi papan yang sudah di rumah</string>
     <string name="feature_zigzagpatternplan_title">Pola Zigzag</string>
     <string name="feature_zigzagpatternplan_desc">Ubin pola zigzag yang sudah di rumah</string>
+    <string name="feature_yearendrecapplan_title">Rekap Akhir Tahun</string>
+    <string name="feature_yearendrecapplan_desc">Ringkasan main satu tahun</string>
 </resources>

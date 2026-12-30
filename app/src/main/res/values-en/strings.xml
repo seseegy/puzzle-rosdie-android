@@ -972,4 +972,6 @@
     <string name="feature_outerringplan_desc">Edge tiles of the board already home</string>
     <string name="feature_zigzagpatternplan_title">Zigzag Pattern Plan</string>
     <string name="feature_zigzagpatternplan_desc">Zigzag pattern tiles already home</string>
+    <string name="feature_yearendrecapplan_title">Year End Recap Plan</string>
+    <string name="feature_yearendrecapplan_desc">One year play summary</string>
 </resources>
