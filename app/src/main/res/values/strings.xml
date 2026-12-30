@@ -987,4 +987,6 @@
     <string name="feature_tiletrailfadeplan_desc">Jejak ubin memudar tiap langkah</string>
     <string name="feature_boardzoomplan_title">Perbesar Papan</string>
     <string name="feature_boardzoomplan_desc">Ukuran papan lebih besar untuk mata</string>
+    <string name="feature_soundmuteplan_title">Bisukan Suara</string>
+    <string name="feature_soundmuteplan_desc">Atur suara mati dan volume akhir</string>
 </resources>

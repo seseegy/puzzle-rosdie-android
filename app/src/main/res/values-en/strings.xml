@@ -986,4 +986,6 @@
     <string name="feature_tiletrailfadeplan_desc">Tile trail fades each move</string>
     <string name="feature_boardzoomplan_title">Board Zoom Plan</string>
     <string name="feature_boardzoomplan_desc">Bigger board size for the eyes</string>
+    <string name="feature_soundmuteplan_title">Sound Mute Plan</string>
+    <string name="feature_soundmuteplan_desc">Set mute and final volume</string>
 </resources>
