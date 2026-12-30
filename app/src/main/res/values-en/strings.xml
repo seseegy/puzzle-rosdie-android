@@ -994,4 +994,6 @@
     <string name="feature_boardborderplan_desc">Border thickness at the board edge</string>
     <string name="feature_tilecornerplan_title">Tile Corner Plan</string>
     <string name="feature_tilecornerplan_desc">Tile corner curve from size</string>
+    <string name="feature_retryplan_title">Retry Plan</string>
+    <string name="feature_retryplan_desc">Delay and limit for retry after a fail</string>
 </resources>

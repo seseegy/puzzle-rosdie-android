@@ -995,4 +995,6 @@
     <string name="feature_boardborderplan_desc">Tebal bingkai di tepi papan</string>
     <string name="feature_tilecornerplan_title">Sudut Ubin</string>
     <string name="feature_tilecornerplan_desc">Lengkung sudut ubin dari ukuran</string>
+    <string name="feature_retryplan_title">Rencana Coba Lagi</string>
+    <string name="feature_retryplan_desc">Jeda dan batas coba lagi sesudah gagal</string>
 </resources>
