@@ -989,4 +989,6 @@
     <string name="feature_boardzoomplan_desc">Ukuran papan lebih besar untuk mata</string>
     <string name="feature_soundmuteplan_title">Bisukan Suara</string>
     <string name="feature_soundmuteplan_desc">Atur suara mati dan volume akhir</string>
+    <string name="feature_fontchoiceplan_title">Pilih Huruf</string>
+    <string name="feature_fontchoiceplan_desc">Pilihan huruf angka ubin</string>
 </resources>
