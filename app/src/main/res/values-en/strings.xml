@@ -974,4 +974,6 @@
     <string name="feature_zigzagpatternplan_desc">Zigzag pattern tiles already home</string>
     <string name="feature_yearendrecapplan_title">Year End Recap Plan</string>
     <string name="feature_yearendrecapplan_desc">One year play summary</string>
+    <string name="feature_countdownquestplan_title">Countdown Quest Plan</string>
+    <string name="feature_countdownquestplan_desc">Quest before the new year</string>
 </resources>
