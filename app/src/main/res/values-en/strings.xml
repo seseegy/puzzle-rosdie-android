@@ -990,4 +990,6 @@
     <string name="feature_soundmuteplan_desc">Set mute and final volume</string>
     <string name="feature_fontchoiceplan_title">Font Choice Plan</string>
     <string name="feature_fontchoiceplan_desc">Tile number font choice</string>
+    <string name="feature_boardborderplan_title">Board Border Plan</string>
+    <string name="feature_boardborderplan_desc">Border thickness at the board edge</string>
 </resources>

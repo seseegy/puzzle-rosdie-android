@@ -991,4 +991,6 @@
     <string name="feature_soundmuteplan_desc">Atur suara mati dan volume akhir</string>
     <string name="feature_fontchoiceplan_title">Pilih Huruf</string>
     <string name="feature_fontchoiceplan_desc">Pilihan huruf angka ubin</string>
+    <string name="feature_boardborderplan_title">Bingkai Papan</string>
+    <string name="feature_boardborderplan_desc">Tebal bingkai di tepi papan</string>
 </resources>
