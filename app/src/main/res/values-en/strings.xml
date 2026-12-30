@@ -1012,4 +1012,6 @@
     <string name="feature_undopreviewplan_desc">See the board before undoing moves</string>
     <string name="feature_tileblockplan_title">Tile Block Plan</string>
     <string name="feature_tileblockplan_desc">Two by two block already home</string>
+    <string name="feature_rowshiftplan_title">Row Shift Plan</string>
+    <string name="feature_rowshiftplan_desc">Shift tiles around inside a row</string>
 </resources>
