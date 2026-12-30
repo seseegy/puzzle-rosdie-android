@@ -1020,4 +1020,6 @@
     <string name="feature_blankloopplan_desc">Blank cell returns to an old place</string>
     <string name="feature_homerowstreakplan_title">Home Row Streak Plan</string>
     <string name="feature_homerowstreakplan_desc">Top rows in a row already whole</string>
+    <string name="feature_dailymarkerplan_title">Daily Marker Plan</string>
+    <string name="feature_dailymarkerplan_desc">Mark for done, today, and missed days</string>
 </resources>

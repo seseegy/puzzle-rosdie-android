@@ -1021,4 +1021,6 @@
     <string name="feature_blankloopplan_desc">Sel kosong kembali ke tempat lama</string>
     <string name="feature_homerowstreakplan_title">Rentetan Baris Rumah</string>
     <string name="feature_homerowstreakplan_desc">Baris atas berurutan yang sudah utuh</string>
+    <string name="feature_dailymarkerplan_title">Penanda Harian</string>
+    <string name="feature_dailymarkerplan_desc">Tanda hari selesai, hari ini, dan lewat</string>
 </resources>
