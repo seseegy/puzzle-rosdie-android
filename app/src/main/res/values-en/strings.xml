@@ -1018,4 +1018,6 @@
     <string name="feature_columnshiftplan_desc">Shift tiles around inside a column</string>
     <string name="feature_blankloopplan_title">Blank Loop Plan</string>
     <string name="feature_blankloopplan_desc">Blank cell returns to an old place</string>
+    <string name="feature_homerowstreakplan_title">Home Row Streak Plan</string>
+    <string name="feature_homerowstreakplan_desc">Top rows in a row already whole</string>
 </resources>

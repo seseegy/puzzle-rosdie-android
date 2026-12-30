@@ -1019,4 +1019,6 @@
     <string name="feature_columnshiftplan_desc">Geser ubin melingkar dalam kolom</string>
     <string name="feature_blankloopplan_title">Putaran Kosong</string>
     <string name="feature_blankloopplan_desc">Sel kosong kembali ke tempat lama</string>
+    <string name="feature_homerowstreakplan_title">Rentetan Baris Rumah</string>
+    <string name="feature_homerowstreakplan_desc">Baris atas berurutan yang sudah utuh</string>
 </resources>
