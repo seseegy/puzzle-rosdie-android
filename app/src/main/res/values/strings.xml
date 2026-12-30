@@ -1005,4 +1005,6 @@
     <string name="feature_cloudsyncplan_desc">Kirim data ke awan saat daring</string>
     <string name="feature_offlinemodeplan_title">Mode Luring</string>
     <string name="feature_offlinemodeplan_desc">Fitur yang tetap jalan tanpa jaringan</string>
+    <string name="feature_tutorialskipplan_title">Lewati Tutorial</string>
+    <string name="feature_tutorialskipplan_desc">Lewati tutorial sesudah cukup langkah</string>
 </resources>

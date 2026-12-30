@@ -1004,4 +1004,6 @@
     <string name="feature_cloudsyncplan_desc">Send data to the cloud while online</string>
     <string name="feature_offlinemodeplan_title">Offline Mode Plan</string>
     <string name="feature_offlinemodeplan_desc">Features that still work with no network</string>
+    <string name="feature_tutorialskipplan_title">Tutorial Skip Plan</string>
+    <string name="feature_tutorialskipplan_desc">Skip the tutorial after enough steps</string>
 </resources>
