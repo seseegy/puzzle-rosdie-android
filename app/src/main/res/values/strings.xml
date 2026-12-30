@@ -1011,4 +1011,6 @@
     <string name="feature_adaptivedifficultyplan_desc">Ukuran papan menyesuaikan hasil main</string>
     <string name="feature_undopreviewplan_title">Pratinjau Urung</string>
     <string name="feature_undopreviewplan_desc">Lihat papan sebelum urung langkah</string>
+    <string name="feature_tileblockplan_title">Blok Ubin</string>
+    <string name="feature_tileblockplan_desc">Blok dua kali dua yang sudah di rumah</string>
 </resources>

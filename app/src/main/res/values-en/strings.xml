@@ -1010,4 +1010,6 @@
     <string name="feature_adaptivedifficultyplan_desc">Board size adapts to play results</string>
     <string name="feature_undopreviewplan_title">Undo Preview Plan</string>
     <string name="feature_undopreviewplan_desc">See the board before undoing moves</string>
+    <string name="feature_tileblockplan_title">Tile Block Plan</string>
+    <string name="feature_tileblockplan_desc">Two by two block already home</string>
 </resources>
