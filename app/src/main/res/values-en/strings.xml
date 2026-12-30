@@ -1008,4 +1008,6 @@
     <string name="feature_tutorialskipplan_desc">Skip the tutorial after enough steps</string>
     <string name="feature_adaptivedifficultyplan_title">Adaptive Difficulty Plan</string>
     <string name="feature_adaptivedifficultyplan_desc">Board size adapts to play results</string>
+    <string name="feature_undopreviewplan_title">Undo Preview Plan</string>
+    <string name="feature_undopreviewplan_desc">See the board before undoing moves</string>
 </resources>

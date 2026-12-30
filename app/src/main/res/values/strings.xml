@@ -1009,4 +1009,6 @@
     <string name="feature_tutorialskipplan_desc">Lewati tutorial sesudah cukup langkah</string>
     <string name="feature_adaptivedifficultyplan_title">Sulit Menyesuaikan</string>
     <string name="feature_adaptivedifficultyplan_desc">Ukuran papan menyesuaikan hasil main</string>
+    <string name="feature_undopreviewplan_title">Pratinjau Urung</string>
+    <string name="feature_undopreviewplan_desc">Lihat papan sebelum urung langkah</string>
 </resources>
