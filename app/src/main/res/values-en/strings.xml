@@ -1040,4 +1040,6 @@
     <string name="feature_hintgiftplan_desc">Free hints from collected stars</string>
     <string name="feature_undogiftplan_title">Undo Gift Plan</string>
     <string name="feature_undogiftplan_desc">Free undos from clean solves</string>
+    <string name="feature_starburstplan_title">Star Burst Plan</string>
+    <string name="feature_starburstplan_desc">Small star count on a win</string>
 </resources>

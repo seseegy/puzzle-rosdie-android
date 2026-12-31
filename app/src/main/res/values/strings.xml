@@ -1041,4 +1041,6 @@
     <string name="feature_hintgiftplan_desc">Petunjuk gratis dari bintang terkumpul</string>
     <string name="feature_undogiftplan_title">Hadiah Urung</string>
     <string name="feature_undogiftplan_desc">Urung gratis dari selesai bersih</string>
+    <string name="feature_starburstplan_title">Ledakan Bintang</string>
+    <string name="feature_starburstplan_desc">Jumlah bintang kecil saat menang</string>
 </resources>
