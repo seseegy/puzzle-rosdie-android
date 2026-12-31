@@ -1038,4 +1038,6 @@
     <string name="feature_streakshieldplan_desc">Shield guards the streak on a rest day</string>
     <string name="feature_hintgiftplan_title">Hint Gift Plan</string>
     <string name="feature_hintgiftplan_desc">Free hints from collected stars</string>
+    <string name="feature_undogiftplan_title">Undo Gift Plan</string>
+    <string name="feature_undogiftplan_desc">Free undos from clean solves</string>
 </resources>

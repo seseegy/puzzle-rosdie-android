@@ -1039,4 +1039,6 @@
     <string name="feature_streakshieldplan_desc">Perisai jaga rentetan saat libur</string>
     <string name="feature_hintgiftplan_title">Hadiah Petunjuk</string>
     <string name="feature_hintgiftplan_desc">Petunjuk gratis dari bintang terkumpul</string>
+    <string name="feature_undogiftplan_title">Hadiah Urung</string>
+    <string name="feature_undogiftplan_desc">Urung gratis dari selesai bersih</string>
 </resources>
