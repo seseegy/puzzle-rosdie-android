@@ -1053,4 +1053,6 @@
     <string name="feature_rowglowplan_desc">Baris utuh menyala sesaat</string>
     <string name="feature_columnglowplan_title">Cahaya Kolom</string>
     <string name="feature_columnglowplan_desc">Kolom utuh menyala sesaat</string>
+    <string name="feature_diagonalglowplan_title">Cahaya Diagonal</string>
+    <string name="feature_diagonalglowplan_desc">Diagonal utuh menyala terang</string>
 </resources>

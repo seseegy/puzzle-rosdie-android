@@ -1052,4 +1052,6 @@
     <string name="feature_rowglowplan_desc">Whole row glows for a moment</string>
     <string name="feature_columnglowplan_title">Column Glow Plan</string>
     <string name="feature_columnglowplan_desc">Whole column glows for a moment</string>
+    <string name="feature_diagonalglowplan_title">Diagonal Glow Plan</string>
+    <string name="feature_diagonalglowplan_desc">Whole diagonal glows bright</string>
 </resources>
