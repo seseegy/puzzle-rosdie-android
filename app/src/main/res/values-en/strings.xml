@@ -1032,4 +1032,6 @@
     <string name="feature_tilesparkleplan_desc">Home tiles sparkle for a moment</string>
     <string name="feature_boardfreshstartplan_title">Board Fresh Start Plan</string>
     <string name="feature_boardfreshstartplan_desc">Start scramble value from tile distance</string>
+    <string name="feature_goalpaceyearplan_title">Year Goal Pace Plan</string>
+    <string name="feature_goalpaceyearplan_desc">Solve pace against the year goal</string>
 </resources>

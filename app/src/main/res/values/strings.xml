@@ -1033,4 +1033,6 @@
     <string name="feature_tilesparkleplan_desc">Ubin rumah berkilau sesaat</string>
     <string name="feature_boardfreshstartplan_title">Papan Awal Segar</string>
     <string name="feature_boardfreshstartplan_desc">Nilai acakan awal dari jarak ubin</string>
+    <string name="feature_goalpaceyearplan_title">Laju Target Tahun</string>
+    <string name="feature_goalpaceyearplan_desc">Laju selesai lawan target tahun</string>
 </resources>
