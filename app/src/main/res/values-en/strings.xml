@@ -1026,4 +1026,6 @@
     <string name="feature_newyearkickoffplan_desc">Start of year quest from first solves</string>
     <string name="feature_firstsolveyearplan_title">First Solve Of Year Plan</string>
     <string name="feature_firstsolveyearplan_desc">Mark for the first solve in the new year</string>
+    <string name="feature_januaryquestplan_title">January Quest Plan</string>
+    <string name="feature_januaryquestplan_desc">Solve target across January</string>
 </resources>
