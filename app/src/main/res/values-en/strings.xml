@@ -1028,4 +1028,6 @@
     <string name="feature_firstsolveyearplan_desc">Mark for the first solve in the new year</string>
     <string name="feature_januaryquestplan_title">January Quest Plan</string>
     <string name="feature_januaryquestplan_desc">Solve target across January</string>
+    <string name="feature_tilesparkleplan_title">Tile Sparkle Plan</string>
+    <string name="feature_tilesparkleplan_desc">Home tiles sparkle for a moment</string>
 </resources>

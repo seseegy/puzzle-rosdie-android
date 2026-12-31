@@ -1029,4 +1029,6 @@
     <string name="feature_firstsolveyearplan_desc">Tanda selesai pertama di tahun baru</string>
     <string name="feature_januaryquestplan_title">Misi Januari</string>
     <string name="feature_januaryquestplan_desc">Target selesai sepanjang bulan Januari</string>
+    <string name="feature_tilesparkleplan_title">Kilau Ubin</string>
+    <string name="feature_tilesparkleplan_desc">Ubin rumah berkilau sesaat</string>
 </resources>
