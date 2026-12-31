@@ -1031,4 +1031,6 @@
     <string name="feature_januaryquestplan_desc">Target selesai sepanjang bulan Januari</string>
     <string name="feature_tilesparkleplan_title">Kilau Ubin</string>
     <string name="feature_tilesparkleplan_desc">Ubin rumah berkilau sesaat</string>
+    <string name="feature_boardfreshstartplan_title">Papan Awal Segar</string>
+    <string name="feature_boardfreshstartplan_desc">Nilai acakan awal dari jarak ubin</string>
 </resources>

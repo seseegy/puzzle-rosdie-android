@@ -1030,4 +1030,6 @@
     <string name="feature_januaryquestplan_desc">Solve target across January</string>
     <string name="feature_tilesparkleplan_title">Tile Sparkle Plan</string>
     <string name="feature_tilesparkleplan_desc">Home tiles sparkle for a moment</string>
+    <string name="feature_boardfreshstartplan_title">Board Fresh Start Plan</string>
+    <string name="feature_boardfreshstartplan_desc">Start scramble value from tile distance</string>
 </resources>
