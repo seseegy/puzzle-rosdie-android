@@ -1057,4 +1057,6 @@
     <string name="feature_diagonalglowplan_desc">Diagonal utuh menyala terang</string>
     <string name="feature_winfanfareplan_title">Fanfare Menang</string>
     <string name="feature_winfanfareplan_desc">Nada naik saat papan selesai</string>
+    <string name="feature_tapechoplan_title">Gema Ketuk</string>
+    <string name="feature_tapechoplan_desc">Gema lembut sesudah ketuk ubin</string>
 </resources>
