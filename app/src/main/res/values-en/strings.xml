@@ -1070,4 +1070,6 @@
     <string name="feature_blankmoveoptionsplan_desc">Count of tiles that can move to blank</string>
     <string name="feature_hintarrowplan_title">Hint Arrow Plan</string>
     <string name="feature_hintarrowplan_desc">Arrow direction for the next hint move</string>
+    <string name="feature_dailycrownplan_title">Daily Crown Plan</string>
+    <string name="feature_dailycrownplan_desc">Crown from solves and stars today</string>
 </resources>
