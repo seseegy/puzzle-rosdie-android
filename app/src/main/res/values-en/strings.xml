@@ -1068,4 +1068,6 @@
     <string name="feature_solvablecheckplan_desc">Check board can finish from parity</string>
     <string name="feature_blankmoveoptionsplan_title">Blank Move Options Plan</string>
     <string name="feature_blankmoveoptionsplan_desc">Count of tiles that can move to blank</string>
+    <string name="feature_hintarrowplan_title">Hint Arrow Plan</string>
+    <string name="feature_hintarrowplan_desc">Arrow direction for the next hint move</string>
 </resources>

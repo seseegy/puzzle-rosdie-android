@@ -1069,4 +1069,6 @@
     <string name="feature_solvablecheckplan_desc">Cek papan bisa selesai dari paritas</string>
     <string name="feature_blankmoveoptionsplan_title">Pilihan Gerak Kosong</string>
     <string name="feature_blankmoveoptionsplan_desc">Jumlah ubin yang bisa gerak ke kosong</string>
+    <string name="feature_hintarrowplan_title">Panah Petunjuk</string>
+    <string name="feature_hintarrowplan_desc">Arah panah petunjuk langkah berikut</string>
 </resources>
