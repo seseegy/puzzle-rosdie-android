@@ -1023,4 +1023,6 @@
     <string name="feature_homerowstreakplan_desc">Baris atas berurutan yang sudah utuh</string>
     <string name="feature_dailymarkerplan_title">Penanda Harian</string>
     <string name="feature_dailymarkerplan_desc">Tanda hari selesai, hari ini, dan lewat</string>
+    <string name="feature_newyearkickoffplan_title">Mulai Tahun Baru</string>
+    <string name="feature_newyearkickoffplan_desc">Misi awal tahun dari selesai pertama</string>
 </resources>

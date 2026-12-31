@@ -1022,4 +1022,6 @@
     <string name="feature_homerowstreakplan_desc">Top rows in a row already whole</string>
     <string name="feature_dailymarkerplan_title">Daily Marker Plan</string>
     <string name="feature_dailymarkerplan_desc">Mark for done, today, and missed days</string>
+    <string name="feature_newyearkickoffplan_title">New Year Kickoff Plan</string>
+    <string name="feature_newyearkickoffplan_desc">Start of year quest from first solves</string>
 </resources>
