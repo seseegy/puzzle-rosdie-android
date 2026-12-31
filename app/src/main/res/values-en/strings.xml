@@ -1054,4 +1054,6 @@
     <string name="feature_columnglowplan_desc">Whole column glows for a moment</string>
     <string name="feature_diagonalglowplan_title">Diagonal Glow Plan</string>
     <string name="feature_diagonalglowplan_desc">Whole diagonal glows bright</string>
+    <string name="feature_winfanfareplan_title">Win Fanfare Plan</string>
+    <string name="feature_winfanfareplan_desc">Rising notes when the board is done</string>
 </resources>

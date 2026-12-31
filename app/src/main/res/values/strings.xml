@@ -1055,4 +1055,6 @@
     <string name="feature_columnglowplan_desc">Kolom utuh menyala sesaat</string>
     <string name="feature_diagonalglowplan_title">Cahaya Diagonal</string>
     <string name="feature_diagonalglowplan_desc">Diagonal utuh menyala terang</string>
+    <string name="feature_winfanfareplan_title">Fanfare Menang</string>
+    <string name="feature_winfanfareplan_desc">Nada naik saat papan selesai</string>
 </resources>
