@@ -1034,4 +1034,6 @@
     <string name="feature_boardfreshstartplan_desc">Start scramble value from tile distance</string>
     <string name="feature_goalpaceyearplan_title">Year Goal Pace Plan</string>
     <string name="feature_goalpaceyearplan_desc">Solve pace against the year goal</string>
+    <string name="feature_streakshieldplan_title">Streak Shield Plan</string>
+    <string name="feature_streakshieldplan_desc">Shield guards the streak on a rest day</string>
 </resources>

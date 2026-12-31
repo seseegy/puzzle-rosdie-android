@@ -1035,4 +1035,6 @@
     <string name="feature_boardfreshstartplan_desc">Nilai acakan awal dari jarak ubin</string>
     <string name="feature_goalpaceyearplan_title">Laju Target Tahun</string>
     <string name="feature_goalpaceyearplan_desc">Laju selesai lawan target tahun</string>
+    <string name="feature_streakshieldplan_title">Perisai Rentetan</string>
+    <string name="feature_streakshieldplan_desc">Perisai jaga rentetan saat libur</string>
 </resources>
