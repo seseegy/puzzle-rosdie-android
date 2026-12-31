@@ -1064,4 +1064,6 @@
     <string name="feature_boardtiltplan_desc">Board tilts with the move direction</string>
     <string name="feature_shufflestrengthplan_title">Shuffle Strength Plan</string>
     <string name="feature_shufflestrengthplan_desc">Shuffle level from random move count</string>
+    <string name="feature_solvablecheckplan_title">Solvable Check Plan</string>
+    <string name="feature_solvablecheckplan_desc">Check board can finish from parity</string>
 </resources>
