@@ -1062,4 +1062,6 @@
     <string name="feature_tilebounceplan_desc">Tile bounces small when it reaches home</string>
     <string name="feature_boardtiltplan_title">Board Tilt Plan</string>
     <string name="feature_boardtiltplan_desc">Board tilts with the move direction</string>
+    <string name="feature_shufflestrengthplan_title">Shuffle Strength Plan</string>
+    <string name="feature_shufflestrengthplan_desc">Shuffle level from random move count</string>
 </resources>

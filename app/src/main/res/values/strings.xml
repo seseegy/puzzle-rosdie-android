@@ -1063,4 +1063,6 @@
     <string name="feature_tilebounceplan_desc">Ubin memantul kecil saat sampai rumah</string>
     <string name="feature_boardtiltplan_title">Miring Papan</string>
     <string name="feature_boardtiltplan_desc">Papan miring ikut arah gerak</string>
+    <string name="feature_shufflestrengthplan_title">Kuat Acakan</string>
+    <string name="feature_shufflestrengthplan_desc">Tingkat acakan dari jumlah langkah acak</string>
 </resources>
