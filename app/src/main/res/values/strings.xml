@@ -1067,4 +1067,6 @@
     <string name="feature_shufflestrengthplan_desc">Tingkat acakan dari jumlah langkah acak</string>
     <string name="feature_solvablecheckplan_title">Cek Bisa Selesai</string>
     <string name="feature_solvablecheckplan_desc">Cek papan bisa selesai dari paritas</string>
+    <string name="feature_blankmoveoptionsplan_title">Pilihan Gerak Kosong</string>
+    <string name="feature_blankmoveoptionsplan_desc">Jumlah ubin yang bisa gerak ke kosong</string>
 </resources>

@@ -1066,4 +1066,6 @@
     <string name="feature_shufflestrengthplan_desc">Shuffle level from random move count</string>
     <string name="feature_solvablecheckplan_title">Solvable Check Plan</string>
     <string name="feature_solvablecheckplan_desc">Check board can finish from parity</string>
+    <string name="feature_blankmoveoptionsplan_title">Blank Move Options Plan</string>
+    <string name="feature_blankmoveoptionsplan_desc">Count of tiles that can move to blank</string>
 </resources>
