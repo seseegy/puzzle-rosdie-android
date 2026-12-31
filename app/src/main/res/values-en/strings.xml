@@ -1044,4 +1044,6 @@
     <string name="feature_starburstplan_desc">Small star count on a win</string>
     <string name="feature_cornerglowplan_title">Corner Glow Plan</string>
     <string name="feature_cornerglowplan_desc">Home corners glow bright</string>
+    <string name="feature_edgeglowplan_title">Edge Glow Plan</string>
+    <string name="feature_edgeglowplan_desc">Board edge glows when whole</string>
 </resources>

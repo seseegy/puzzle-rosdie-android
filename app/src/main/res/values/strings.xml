@@ -1045,4 +1045,6 @@
     <string name="feature_starburstplan_desc">Jumlah bintang kecil saat menang</string>
     <string name="feature_cornerglowplan_title">Cahaya Sudut</string>
     <string name="feature_cornerglowplan_desc">Sudut rumah menyala terang</string>
+    <string name="feature_edgeglowplan_title">Cahaya Tepi</string>
+    <string name="feature_edgeglowplan_desc">Tepi papan menyala saat utuh</string>
 </resources>
