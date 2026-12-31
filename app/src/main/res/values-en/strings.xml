@@ -1060,4 +1060,6 @@
     <string name="feature_tapechoplan_desc">Soft echo after a tile tap</string>
     <string name="feature_tilebounceplan_title">Tile Bounce Plan</string>
     <string name="feature_tilebounceplan_desc">Tile bounces small when it reaches home</string>
+    <string name="feature_boardtiltplan_title">Board Tilt Plan</string>
+    <string name="feature_boardtiltplan_desc">Board tilts with the move direction</string>
 </resources>

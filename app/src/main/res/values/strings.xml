@@ -1061,4 +1061,6 @@
     <string name="feature_tapechoplan_desc">Gema lembut sesudah ketuk ubin</string>
     <string name="feature_tilebounceplan_title">Pantulan Ubin</string>
     <string name="feature_tilebounceplan_desc">Ubin memantul kecil saat sampai rumah</string>
+    <string name="feature_boardtiltplan_title">Miring Papan</string>
+    <string name="feature_boardtiltplan_desc">Papan miring ikut arah gerak</string>
 </resources>
