@@ -1058,4 +1058,6 @@
     <string name="feature_winfanfareplan_desc">Rising notes when the board is done</string>
     <string name="feature_tapechoplan_title">Tap Echo Plan</string>
     <string name="feature_tapechoplan_desc">Soft echo after a tile tap</string>
+    <string name="feature_tilebounceplan_title">Tile Bounce Plan</string>
+    <string name="feature_tilebounceplan_desc">Tile bounces small when it reaches home</string>
 </resources>

@@ -1059,4 +1059,6 @@
     <string name="feature_winfanfareplan_desc">Nada naik saat papan selesai</string>
     <string name="feature_tapechoplan_title">Gema Ketuk</string>
     <string name="feature_tapechoplan_desc">Gema lembut sesudah ketuk ubin</string>
+    <string name="feature_tilebounceplan_title">Pantulan Ubin</string>
+    <string name="feature_tilebounceplan_desc">Ubin memantul kecil saat sampai rumah</string>
 </resources>
