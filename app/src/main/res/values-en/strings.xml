@@ -1042,4 +1042,6 @@
     <string name="feature_undogiftplan_desc">Free undos from clean solves</string>
     <string name="feature_starburstplan_title">Star Burst Plan</string>
     <string name="feature_starburstplan_desc">Small star count on a win</string>
+    <string name="feature_cornerglowplan_title">Corner Glow Plan</string>
+    <string name="feature_cornerglowplan_desc">Home corners glow bright</string>
 </resources>

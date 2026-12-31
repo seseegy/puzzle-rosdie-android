@@ -1043,4 +1043,6 @@
     <string name="feature_undogiftplan_desc">Urung gratis dari selesai bersih</string>
     <string name="feature_starburstplan_title">Ledakan Bintang</string>
     <string name="feature_starburstplan_desc">Jumlah bintang kecil saat menang</string>
+    <string name="feature_cornerglowplan_title">Cahaya Sudut</string>
+    <string name="feature_cornerglowplan_desc">Sudut rumah menyala terang</string>
 </resources>
