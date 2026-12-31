@@ -1051,4 +1051,6 @@
     <string name="feature_blankglowplan_desc">Sel kosong punya cahaya penanda</string>
     <string name="feature_rowglowplan_title">Cahaya Baris</string>
     <string name="feature_rowglowplan_desc">Baris utuh menyala sesaat</string>
+    <string name="feature_columnglowplan_title">Cahaya Kolom</string>
+    <string name="feature_columnglowplan_desc">Kolom utuh menyala sesaat</string>
 </resources>
