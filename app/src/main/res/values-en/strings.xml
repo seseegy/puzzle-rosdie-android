@@ -1048,4 +1048,6 @@
     <string name="feature_edgeglowplan_desc">Board edge glows when whole</string>
     <string name="feature_blankglowplan_title">Blank Glow Plan</string>
     <string name="feature_blankglowplan_desc">Blank cell has a marker glow</string>
+    <string name="feature_rowglowplan_title">Row Glow Plan</string>
+    <string name="feature_rowglowplan_desc">Whole row glows for a moment</string>
 </resources>
