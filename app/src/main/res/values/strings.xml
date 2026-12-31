@@ -1025,4 +1025,6 @@
     <string name="feature_dailymarkerplan_desc">Tanda hari selesai, hari ini, dan lewat</string>
     <string name="feature_newyearkickoffplan_title">Mulai Tahun Baru</string>
     <string name="feature_newyearkickoffplan_desc">Misi awal tahun dari selesai pertama</string>
+    <string name="feature_firstsolveyearplan_title">Selesai Pertama Tahun Ini</string>
+    <string name="feature_firstsolveyearplan_desc">Tanda selesai pertama di tahun baru</string>
 </resources>
