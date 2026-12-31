@@ -1047,4 +1047,6 @@
     <string name="feature_cornerglowplan_desc">Sudut rumah menyala terang</string>
     <string name="feature_edgeglowplan_title">Cahaya Tepi</string>
     <string name="feature_edgeglowplan_desc">Tepi papan menyala saat utuh</string>
+    <string name="feature_blankglowplan_title">Cahaya Sel Kosong</string>
+    <string name="feature_blankglowplan_desc">Sel kosong punya cahaya penanda</string>
 </resources>
