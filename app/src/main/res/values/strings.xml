@@ -1101,4 +1101,6 @@
     <string name="feature_gemsaverplan_desc">Permata tersimpan jadi petunjuk gratis</string>
     <string name="feature_energysaverplan_title">Hemat Energi</string>
     <string name="feature_energysaverplan_desc">Efek turun saat baterai rendah</string>
+    <string name="feature_focustimerplan_title">Pengatur Waktu Fokus</string>
+    <string name="feature_focustimerplan_desc">Sisa waktu sesi fokus main</string>
 </resources>

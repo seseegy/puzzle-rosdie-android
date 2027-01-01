@@ -1100,4 +1100,6 @@
     <string name="feature_gemsaverplan_desc">Saved gems become free hints</string>
     <string name="feature_energysaverplan_title">Energy Saver Plan</string>
     <string name="feature_energysaverplan_desc">Effects drop on low battery</string>
+    <string name="feature_focustimerplan_title">Focus Timer Plan</string>
+    <string name="feature_focustimerplan_desc">Time left in a focus play session</string>
 </resources>
