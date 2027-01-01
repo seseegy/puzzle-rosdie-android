@@ -1096,4 +1096,6 @@
     <string name="feature_starsaverplan_desc">Saved stars become a weekly reward</string>
     <string name="feature_coinsaverplan_title">Coin Saver Plan</string>
     <string name="feature_coinsaverplan_desc">Saved coins raise the saver tier</string>
+    <string name="feature_gemsaverplan_title">Gem Saver Plan</string>
+    <string name="feature_gemsaverplan_desc">Saved gems become free hints</string>
 </resources>

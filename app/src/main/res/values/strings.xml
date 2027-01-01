@@ -1097,4 +1097,6 @@
     <string name="feature_starsaverplan_desc">Bintang tersimpan jadi hadiah mingguan</string>
     <string name="feature_coinsaverplan_title">Tabungan Koin</string>
     <string name="feature_coinsaverplan_desc">Koin tersimpan naik tingkat tabungan</string>
+    <string name="feature_gemsaverplan_title">Tabungan Permata</string>
+    <string name="feature_gemsaverplan_desc">Permata tersimpan jadi petunjuk gratis</string>
 </resources>
