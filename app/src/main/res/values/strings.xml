@@ -1079,4 +1079,6 @@
     <string name="feature_tiletapfeedbackplan_desc">Getar dan bunyi dari ketuk ubin</string>
     <string name="feature_blankreturnplan_title">Sel Kosong Pulang</string>
     <string name="feature_blankreturnplan_desc">Bonus saat sel kosong pulang ke sudut</string>
+    <string name="feature_rowfinishbonusplan_title">Bonus Baris Selesai</string>
+    <string name="feature_rowfinishbonusplan_desc">Bonus tiap baris yang utuh</string>
 </resources>
