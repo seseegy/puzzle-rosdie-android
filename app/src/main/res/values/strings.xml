@@ -1077,4 +1077,6 @@
     <string name="feature_weekendwarmupplan_desc">Misi pemanasan di hari Sabtu</string>
     <string name="feature_tiletapfeedbackplan_title">Umpan Balik Ketuk Ubin</string>
     <string name="feature_tiletapfeedbackplan_desc">Getar dan bunyi dari ketuk ubin</string>
+    <string name="feature_blankreturnplan_title">Sel Kosong Pulang</string>
+    <string name="feature_blankreturnplan_desc">Bonus saat sel kosong pulang ke sudut</string>
 </resources>

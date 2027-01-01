@@ -1076,4 +1076,6 @@
     <string name="feature_weekendwarmupplan_desc">Warmup quest on Saturday</string>
     <string name="feature_tiletapfeedbackplan_title">Tile Tap Feedback Plan</string>
     <string name="feature_tiletapfeedbackplan_desc">Vibration and sound from a tile tap</string>
+    <string name="feature_blankreturnplan_title">Blank Return Plan</string>
+    <string name="feature_blankreturnplan_desc">Bonus when the blank returns to its corner</string>
 </resources>
