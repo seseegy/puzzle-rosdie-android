@@ -1110,4 +1110,6 @@
     <string name="feature_dailytargetringplan_desc">Progress ring for today target</string>
     <string name="feature_weeklytargetringplan_title">Weekly Target Ring Plan</string>
     <string name="feature_weeklytargetringplan_desc">Progress ring for this week target</string>
+    <string name="feature_tilehomeringplan_title">Tile Home Ring Plan</string>
+    <string name="feature_tilehomeringplan_desc">Ring from tiles already home</string>
 </resources>
