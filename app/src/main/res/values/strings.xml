@@ -1089,4 +1089,6 @@
     <string name="feature_perfectboardbonusplan_desc">Bonus besar untuk papan utuh</string>
     <string name="feature_movechainplan_title">Rantai Gerak</string>
     <string name="feature_movechainplan_desc">Pengali skor dari gerak baik beruntun</string>
+    <string name="feature_hintchainplan_title">Rantai Petunjuk</string>
+    <string name="feature_hintchainplan_desc">Biaya petunjuk naik saat dipakai beruntun</string>
 </resources>

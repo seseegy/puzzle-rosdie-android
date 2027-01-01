@@ -1088,4 +1088,6 @@
     <string name="feature_perfectboardbonusplan_desc">Big bonus for a whole board</string>
     <string name="feature_movechainplan_title">Move Chain Plan</string>
     <string name="feature_movechainplan_desc">Score multiplier from good moves in a row</string>
+    <string name="feature_hintchainplan_title">Hint Chain Plan</string>
+    <string name="feature_hintchainplan_desc">Hint cost rises with chained use</string>
 </resources>
