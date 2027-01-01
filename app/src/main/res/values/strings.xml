@@ -1115,4 +1115,6 @@
     <string name="feature_tilehomeringplan_desc">Cincin dari ubin yang sudah rumah</string>
     <string name="feature_boardorderringplan_title">Cincin Urutan Papan</string>
     <string name="feature_boardorderringplan_desc">Cincin dari pasangan urut di papan</string>
+    <string name="feature_speedzoneplan_title">Zona Kecepatan</string>
+    <string name="feature_speedzoneplan_desc">Zona kecepatan dari gerak per menit</string>
 </resources>
