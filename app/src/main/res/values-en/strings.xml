@@ -1072,4 +1072,6 @@
     <string name="feature_hintarrowplan_desc">Arrow direction for the next hint move</string>
     <string name="feature_dailycrownplan_title">Daily Crown Plan</string>
     <string name="feature_dailycrownplan_desc">Crown from solves and stars today</string>
+    <string name="feature_weekendwarmupplan_title">Weekend Warmup Plan</string>
+    <string name="feature_weekendwarmupplan_desc">Warmup quest on Saturday</string>
 </resources>

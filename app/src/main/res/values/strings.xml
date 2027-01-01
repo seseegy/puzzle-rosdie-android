@@ -1073,4 +1073,6 @@
     <string name="feature_hintarrowplan_desc">Arah panah petunjuk langkah berikut</string>
     <string name="feature_dailycrownplan_title">Mahkota Harian</string>
     <string name="feature_dailycrownplan_desc">Mahkota dari selesai dan bintang hari ini</string>
+    <string name="feature_weekendwarmupplan_title">Pemanasan Akhir Pekan</string>
+    <string name="feature_weekendwarmupplan_desc">Misi pemanasan di hari Sabtu</string>
 </resources>
