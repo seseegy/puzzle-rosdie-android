@@ -1082,4 +1082,6 @@
     <string name="feature_rowfinishbonusplan_desc">Bonus for each whole row</string>
     <string name="feature_columnfinishbonusplan_title">Column Finish Bonus Plan</string>
     <string name="feature_columnfinishbonusplan_desc">Bonus for each whole column</string>
+    <string name="feature_diagonalfinishbonusplan_title">Diagonal Finish Bonus Plan</string>
+    <string name="feature_diagonalfinishbonusplan_desc">Bonus for a whole main diagonal</string>
 </resources>

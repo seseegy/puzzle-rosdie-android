@@ -1083,4 +1083,6 @@
     <string name="feature_rowfinishbonusplan_desc">Bonus tiap baris yang utuh</string>
     <string name="feature_columnfinishbonusplan_title">Bonus Kolom Selesai</string>
     <string name="feature_columnfinishbonusplan_desc">Bonus tiap kolom yang utuh</string>
+    <string name="feature_diagonalfinishbonusplan_title">Bonus Diagonal Selesai</string>
+    <string name="feature_diagonalfinishbonusplan_desc">Bonus diagonal utama yang utuh</string>
 </resources>
