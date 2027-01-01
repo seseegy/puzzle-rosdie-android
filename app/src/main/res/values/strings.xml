@@ -1107,4 +1107,6 @@
     <string name="feature_breaktimerplan_desc">Saran istirahat sesudah main lama</string>
     <string name="feature_solvestreakrewardplan_title">Hadiah Rentetan Selesai</string>
     <string name="feature_solvestreakrewardplan_desc">Hadiah naik tiap selesai beruntun</string>
+    <string name="feature_dailytargetringplan_title">Cincin Target Harian</string>
+    <string name="feature_dailytargetringplan_desc">Cincin kemajuan target hari ini</string>
 </resources>

@@ -1106,4 +1106,6 @@
     <string name="feature_breaktimerplan_desc">Break advice after long play</string>
     <string name="feature_solvestreakrewardplan_title">Solve Streak Reward Plan</string>
     <string name="feature_solvestreakrewardplan_desc">Reward rises with each solve in a row</string>
+    <string name="feature_dailytargetringplan_title">Daily Target Ring Plan</string>
+    <string name="feature_dailytargetringplan_desc">Progress ring for today target</string>
 </resources>
