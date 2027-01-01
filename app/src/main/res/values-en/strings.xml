@@ -1108,4 +1108,6 @@
     <string name="feature_solvestreakrewardplan_desc">Reward rises with each solve in a row</string>
     <string name="feature_dailytargetringplan_title">Daily Target Ring Plan</string>
     <string name="feature_dailytargetringplan_desc">Progress ring for today target</string>
+    <string name="feature_weeklytargetringplan_title">Weekly Target Ring Plan</string>
+    <string name="feature_weeklytargetringplan_desc">Progress ring for this week target</string>
 </resources>

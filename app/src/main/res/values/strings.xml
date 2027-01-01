@@ -1109,4 +1109,6 @@
     <string name="feature_solvestreakrewardplan_desc">Hadiah naik tiap selesai beruntun</string>
     <string name="feature_dailytargetringplan_title">Cincin Target Harian</string>
     <string name="feature_dailytargetringplan_desc">Cincin kemajuan target hari ini</string>
+    <string name="feature_weeklytargetringplan_title">Cincin Target Mingguan</string>
+    <string name="feature_weeklytargetringplan_desc">Cincin kemajuan target minggu ini</string>
 </resources>
