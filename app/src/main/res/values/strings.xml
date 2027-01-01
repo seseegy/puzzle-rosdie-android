@@ -1093,4 +1093,6 @@
     <string name="feature_hintchainplan_desc">Biaya petunjuk naik saat dipakai beruntun</string>
     <string name="feature_undochainplan_title">Rantai Urung</string>
     <string name="feature_undochainplan_desc">Potongan skor dari urung beruntun</string>
+    <string name="feature_starsaverplan_title">Tabungan Bintang</string>
+    <string name="feature_starsaverplan_desc">Bintang tersimpan jadi hadiah mingguan</string>
 </resources>
