@@ -1074,4 +1074,6 @@
     <string name="feature_dailycrownplan_desc">Crown from solves and stars today</string>
     <string name="feature_weekendwarmupplan_title">Weekend Warmup Plan</string>
     <string name="feature_weekendwarmupplan_desc">Warmup quest on Saturday</string>
+    <string name="feature_tiletapfeedbackplan_title">Tile Tap Feedback Plan</string>
+    <string name="feature_tiletapfeedbackplan_desc">Vibration and sound from a tile tap</string>
 </resources>

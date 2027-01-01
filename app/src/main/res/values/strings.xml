@@ -1075,4 +1075,6 @@
     <string name="feature_dailycrownplan_desc">Mahkota dari selesai dan bintang hari ini</string>
     <string name="feature_weekendwarmupplan_title">Pemanasan Akhir Pekan</string>
     <string name="feature_weekendwarmupplan_desc">Misi pemanasan di hari Sabtu</string>
+    <string name="feature_tiletapfeedbackplan_title">Umpan Balik Ketuk Ubin</string>
+    <string name="feature_tiletapfeedbackplan_desc">Getar dan bunyi dari ketuk ubin</string>
 </resources>
