@@ -1112,4 +1112,6 @@
     <string name="feature_weeklytargetringplan_desc">Progress ring for this week target</string>
     <string name="feature_tilehomeringplan_title">Tile Home Ring Plan</string>
     <string name="feature_tilehomeringplan_desc">Ring from tiles already home</string>
+    <string name="feature_boardorderringplan_title">Board Order Ring Plan</string>
+    <string name="feature_boardorderringplan_desc">Ring from ordered pairs on the board</string>
 </resources>
