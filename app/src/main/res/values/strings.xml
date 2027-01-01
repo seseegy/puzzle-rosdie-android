@@ -1085,4 +1085,6 @@
     <string name="feature_columnfinishbonusplan_desc">Bonus tiap kolom yang utuh</string>
     <string name="feature_diagonalfinishbonusplan_title">Bonus Diagonal Selesai</string>
     <string name="feature_diagonalfinishbonusplan_desc">Bonus diagonal utama yang utuh</string>
+    <string name="feature_perfectboardbonusplan_title">Bonus Papan Sempurna</string>
+    <string name="feature_perfectboardbonusplan_desc">Bonus besar untuk papan utuh</string>
 </resources>
