@@ -1103,4 +1103,6 @@
     <string name="feature_energysaverplan_desc">Efek turun saat baterai rendah</string>
     <string name="feature_focustimerplan_title">Pengatur Waktu Fokus</string>
     <string name="feature_focustimerplan_desc">Sisa waktu sesi fokus main</string>
+    <string name="feature_breaktimerplan_title">Pengatur Waktu Istirahat</string>
+    <string name="feature_breaktimerplan_desc">Saran istirahat sesudah main lama</string>
 </resources>

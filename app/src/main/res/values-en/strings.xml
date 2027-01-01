@@ -1102,4 +1102,6 @@
     <string name="feature_energysaverplan_desc">Effects drop on low battery</string>
     <string name="feature_focustimerplan_title">Focus Timer Plan</string>
     <string name="feature_focustimerplan_desc">Time left in a focus play session</string>
+    <string name="feature_breaktimerplan_title">Break Timer Plan</string>
+    <string name="feature_breaktimerplan_desc">Break advice after long play</string>
 </resources>
