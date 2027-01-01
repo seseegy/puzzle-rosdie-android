@@ -1117,4 +1117,6 @@
     <string name="feature_boardorderringplan_desc">Cincin dari pasangan urut di papan</string>
     <string name="feature_speedzoneplan_title">Zona Kecepatan</string>
     <string name="feature_speedzoneplan_desc">Zona kecepatan dari gerak per menit</string>
+    <string name="feature_accuracyzoneplan_title">Zona Ketepatan</string>
+    <string name="feature_accuracyzoneplan_desc">Zona ketepatan dari gerak baik</string>
 </resources>

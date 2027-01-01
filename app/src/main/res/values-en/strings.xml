@@ -1116,4 +1116,6 @@
     <string name="feature_boardorderringplan_desc">Ring from ordered pairs on the board</string>
     <string name="feature_speedzoneplan_title">Speed Zone Plan</string>
     <string name="feature_speedzoneplan_desc">Speed zone from moves per minute</string>
+    <string name="feature_accuracyzoneplan_title">Accuracy Zone Plan</string>
+    <string name="feature_accuracyzoneplan_desc">Accuracy zone from good moves</string>
 </resources>
