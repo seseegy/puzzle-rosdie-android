@@ -1098,4 +1098,6 @@
     <string name="feature_coinsaverplan_desc">Saved coins raise the saver tier</string>
     <string name="feature_gemsaverplan_title">Gem Saver Plan</string>
     <string name="feature_gemsaverplan_desc">Saved gems become free hints</string>
+    <string name="feature_energysaverplan_title">Energy Saver Plan</string>
+    <string name="feature_energysaverplan_desc">Effects drop on low battery</string>
 </resources>
