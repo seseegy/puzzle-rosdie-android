@@ -1121,4 +1121,6 @@
     <string name="feature_accuracyzoneplan_desc">Zona ketepatan dari gerak baik</string>
     <string name="feature_calmplayplan_title">Main Tenang</string>
     <string name="feature_calmplayplan_desc">Mode tenang tanpa target waktu</string>
+    <string name="feature_saturdaycrownplan_title">Mahkota Sabtu</string>
+    <string name="feature_saturdaycrownplan_desc">Mahkota akhir pekan dari selesai Sabtu</string>
 </resources>

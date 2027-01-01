@@ -1120,4 +1120,6 @@
     <string name="feature_accuracyzoneplan_desc">Accuracy zone from good moves</string>
     <string name="feature_calmplayplan_title">Calm Play Plan</string>
     <string name="feature_calmplayplan_desc">Calm mode with no time target</string>
+    <string name="feature_saturdaycrownplan_title">Saturday Crown Plan</string>
+    <string name="feature_saturdaycrownplan_desc">Weekend crown from Saturday solves</string>
 </resources>
