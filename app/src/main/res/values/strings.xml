@@ -1095,4 +1095,6 @@
     <string name="feature_undochainplan_desc">Potongan skor dari urung beruntun</string>
     <string name="feature_starsaverplan_title">Tabungan Bintang</string>
     <string name="feature_starsaverplan_desc">Bintang tersimpan jadi hadiah mingguan</string>
+    <string name="feature_coinsaverplan_title">Tabungan Koin</string>
+    <string name="feature_coinsaverplan_desc">Koin tersimpan naik tingkat tabungan</string>
 </resources>

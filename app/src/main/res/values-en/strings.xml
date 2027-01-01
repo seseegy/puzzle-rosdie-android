@@ -1094,4 +1094,6 @@
     <string name="feature_undochainplan_desc">Score cut from chained undos</string>
     <string name="feature_starsaverplan_title">Star Saver Plan</string>
     <string name="feature_starsaverplan_desc">Saved stars become a weekly reward</string>
+    <string name="feature_coinsaverplan_title">Coin Saver Plan</string>
+    <string name="feature_coinsaverplan_desc">Saved coins raise the saver tier</string>
 </resources>
