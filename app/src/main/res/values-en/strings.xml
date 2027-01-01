@@ -1118,4 +1118,6 @@
     <string name="feature_speedzoneplan_desc">Speed zone from moves per minute</string>
     <string name="feature_accuracyzoneplan_title">Accuracy Zone Plan</string>
     <string name="feature_accuracyzoneplan_desc">Accuracy zone from good moves</string>
+    <string name="feature_calmplayplan_title">Calm Play Plan</string>
+    <string name="feature_calmplayplan_desc">Calm mode with no time target</string>
 </resources>

@@ -1119,4 +1119,6 @@
     <string name="feature_speedzoneplan_desc">Zona kecepatan dari gerak per menit</string>
     <string name="feature_accuracyzoneplan_title">Zona Ketepatan</string>
     <string name="feature_accuracyzoneplan_desc">Zona ketepatan dari gerak baik</string>
+    <string name="feature_calmplayplan_title">Main Tenang</string>
+    <string name="feature_calmplayplan_desc">Mode tenang tanpa target waktu</string>
 </resources>
