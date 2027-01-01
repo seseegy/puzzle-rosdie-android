@@ -1086,4 +1086,6 @@
     <string name="feature_diagonalfinishbonusplan_desc">Bonus for a whole main diagonal</string>
     <string name="feature_perfectboardbonusplan_title">Perfect Board Bonus Plan</string>
     <string name="feature_perfectboardbonusplan_desc">Big bonus for a whole board</string>
+    <string name="feature_movechainplan_title">Move Chain Plan</string>
+    <string name="feature_movechainplan_desc">Score multiplier from good moves in a row</string>
 </resources>
