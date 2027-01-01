@@ -1091,4 +1091,6 @@
     <string name="feature_movechainplan_desc">Pengali skor dari gerak baik beruntun</string>
     <string name="feature_hintchainplan_title">Rantai Petunjuk</string>
     <string name="feature_hintchainplan_desc">Biaya petunjuk naik saat dipakai beruntun</string>
+    <string name="feature_undochainplan_title">Rantai Urung</string>
+    <string name="feature_undochainplan_desc">Potongan skor dari urung beruntun</string>
 </resources>
