@@ -1105,4 +1105,6 @@
     <string name="feature_focustimerplan_desc">Sisa waktu sesi fokus main</string>
     <string name="feature_breaktimerplan_title">Pengatur Waktu Istirahat</string>
     <string name="feature_breaktimerplan_desc">Saran istirahat sesudah main lama</string>
+    <string name="feature_solvestreakrewardplan_title">Hadiah Rentetan Selesai</string>
+    <string name="feature_solvestreakrewardplan_desc">Hadiah naik tiap selesai beruntun</string>
 </resources>
